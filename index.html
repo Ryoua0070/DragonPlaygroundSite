@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>익놀 시즌2 가이드</title>
+  <meta name="description" content="익놀 시즌2 마인크래프트 서버 공식/팬메이드 가이드 — 기본 시스템, 직업, 퀘스트, 아티팩트, 전투·강화, 콘텐츠·스킨 총정리" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" id="brand-link" aria-label="익놀 가이드 홈">
+        <span class="brand-badge">익</span>
+        <span class="brand-name">익놀 가이드</span>
+      </a>
+      <nav class="nav-tabs" id="nav-tabs" aria-label="카테고리 메뉴"></nav>
+    </div>
+  </header>
+
+  <!-- Hero + Live Search -->
+  <section class="hero" id="hero-section">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-pill">
+        <i data-lucide="sparkles" class="icon-xs"></i>
+        <span>시즌2</span>
+      </div>
+      <h1 class="hero-title">익놀 시즌2 가이드</h1>
+      <p class="hero-subtitle">익룡팩 시즌2의 모든 시스템과 공략을 한눈에</p>
+
+      <div class="search-wrap">
+        <i data-lucide="search" class="search-icon"></i>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="직업, 퀘스트, 아티팩트, 아이템 검색..."
+          autocomplete="off"
+          aria-label="가이드 검색"
+        />
+        <button type="button" id="search-clear" class="search-clear" aria-label="검색어 지우기" hidden>
+          <i data-lucide="x" class="icon-sm"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container main-content" id="main-content" aria-live="polite"></main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">익놀 시즌2 가이드 · 익룡팩 시즌2 기반 정보 위키</div>
+      <div class="family-links" aria-label="패밀리 링크">
+        <span class="family-label">패밀리 링크</span>
+        <a
+          href="https://discord.gg/ySKFdBbqxs"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="family-link-btn"
+        >
+          <i data-lucide="message-circle" class="icon-xs"></i>
+          <span>공식 디스코드</span>
+          <i data-lucide="external-link" class="icon-xs"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/guides.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

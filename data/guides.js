@@ -1,0 +1,794 @@
+window.GUIDE_DATA = [
+  {
+    id: "basics",
+    label: "기본 시스템",
+    icon: "compass",
+    description: "네잎클로버 메뉴, 모험가 티어 승급, 재화·환전, 가방과 편의 기능을 정리했습니다.",
+    subsections: [
+      {
+        title: "핵심 메뉴 & 편의 기능",
+        icon: "clover",
+        cards: [
+          {
+            id: "clover-menu",
+            title: "네잎클로버 메뉴 & 개인 가방",
+            excerpt: "서버의 모든 핵심 기능과 162칸 개인 가방, 유저 간 거래·송금을 여는 필수 아이템입니다.",
+            essential: true,
+            readTime: "3분",
+            keywords: ["네잎클로버", "pa:clover", "가방", "개인 가방", "송금", "거래", "프로필", "TPA"],
+            content: `
+              <div>
+                <h3>조작 방법</h3>
+                <ul>
+                  <li><strong>우클릭</strong>: 메인 허브 메뉴 오픈 (프로필, 티어·EXP, 아티팩트 3슬롯, 직업 현황, 보너스 스탯, 퀘스트북, 마을, 홈/TPA)</li>
+                  <li><strong>쉬프트 + 우클릭</strong>: <strong>개인 가방(162칸)</strong> 바로 열기</li>
+                  <li><strong>다른 플레이어 우클릭</strong>: 상대방 프로필 확인, <strong>송금하기</strong>, <strong>거래하기</strong></li>
+                </ul>
+              </div>
+              <div class="tip-box">
+                <strong>팁:</strong> 네잎클로버(<code>pa:clover</code>)는 인벤토리에서 가장 자주 쓰는 허브 아이템이므로 핫바에 고정해 두는 것을 추천합니다.
+              </div>
+            `
+          },
+          {
+            id: "currency-exchange",
+            title: "재화 종류 & 환전소 (릴리 NPC)",
+            excerpt: "골드, 젬, 코인, 카지노 칩의 용도와 릴리 NPC 환전 비율을 안내합니다.",
+            essential: true,
+            readTime: "3분",
+            keywords: ["골드", "젬", "코인", "환전", "릴리", "카지노", "칩"],
+            content: `
+              <div>
+                <h3>서버 재화 종류</h3>
+                <ul>
+                  <li><strong>골드 (Money)</strong>: 상점 거래, 티어 승급, 장비 강화·수리 등 기본 화폐</li>
+                  <li><strong>젬 (Gem)</strong>: 상위 티어 승급, 특수 상점 등에 사용하는 고급 재화</li>
+                  <li><strong>코인 (<code>pa:coin</code>)</strong>: 실물 화폐 아이템. 소원 분수대 투척 및 골드 환전 가능</li>
+                  <li><strong>카지노 칩</strong>: 1 / 5 / 10 / 50 / 100 단위 칩 (<code>/custom:casino</code> 차원 이용)</li>
+                </ul>
+              </div>
+              <div>
+                <h3>릴리 NPC 환전 비율</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>구분</th><th>교환 비율</th></tr></thead>
+                    <tbody>
+                      <tr><td>코인 ↔ 골드</td><td>코인 1개 ↔ 1,000 골드</td></tr>
+                      <tr><td>젬 → 골드</td><td>젬 10개 → 1,000 골드</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            `
+          },
+          {
+            id: "utility-systems",
+            title: "마을 · 갑옷 숨기기 · 내구도 HUD",
+            excerpt: "마을 시스템, 착용 갑옷 투명화, 실시간 장비 내구도 HUD 등 편의 기능 모음입니다.",
+            essential: false,
+            readTime: "2분",
+            keywords: ["마을", "갑옷 숨기기", "내구도", "HUD", "카지노"],
+            content: `
+              <div>
+                <h3>지원 편의 기능</h3>
+                <ul>
+                  <li><strong>마을 시스템</strong>: 네잎클로버 메뉴에서 마을 생성/가입 및 이동 기능을 이용할 수 있습니다.</li>
+                  <li><strong>갑옷 숨기기</strong>: 착용 중인 갑옷의 능력치는 유지하면서 외형만 투명하게 숨길 수 있습니다.</li>
+                  <li><strong>내구도 HUD</strong>: 장착 중인 도구와 방어구의 남은 내구도를 화면에서 실시간으로 확인할 수 있습니다.</li>
+                </ul>
+              </div>
+            `
+          }
+        ]
+      },
+      {
+        title: "모험가 티어 시스템",
+        icon: "award",
+        cards: [
+          {
+            id: "adventurer-tier",
+            title: "모험가 티어 승급 조건 & 누적 보너스",
+            excerpt: "새싹부터 마스터까지 7단계 티어의 승급 조건과 영구 능력치 보너스 표입니다.",
+            essential: true,
+            readTime: "5분",
+            keywords: ["티어", "새싹", "나무", "브론즈", "실버", "골드", "다이아", "마스터", "시험의 인장", "치명타", "최대 체력"],
+            content: `
+              <div>
+                <h3>티어별 승급 조건 및 보상</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead>
+                      <tr><th>티어</th><th>요구 EXP</th><th>요구 재화 / 조건</th><th>영구 보너스 & 보상</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>1. 새싹</strong></td><td>-</td><td>기본 시작</td><td>-</td></tr>
+                      <tr><td><strong>2. 나무</strong></td><td>500</td><td>5,000 G + 튜토리얼 완료</td><td>치명타 확률 +5%, 직업 해금 티켓 2장</td></tr>
+                      <tr><td><strong>3. 브론즈</strong></td><td>5,000</td><td>10,000 G + 초급 시험의 인장</td><td>최대 체력 영구 +4</td></tr>
+                      <tr><td><strong>4. 실버</strong></td><td>10,000</td><td>150,000 G + 10 젬</td><td>치명타 피해 +10%</td></tr>
+                      <tr><td><strong>5. 골드</strong></td><td>30,000</td><td>500,000 G + 25 젬 + 중급 시험의 인장</td><td>최대 체력 영구 +4</td></tr>
+                      <tr><td><strong>6. 다이아</strong></td><td>50,000</td><td>1,000,000 G + 50 젬</td><td>치명타 확률 +5%, 치명타 피해 +10%</td></tr>
+                      <tr><td><strong>7. 마스터</strong></td><td>100,000</td><td>5,000,000 G + 500 젬 + 상급 시험의 인장</td><td>최대 체력 영구 +4</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="tip-box">
+                <strong>최종 누적 보너스 (마스터 달성 시):</strong> 치명타 확률 <strong>+10%</strong>, 치명타 피해 <strong>+20%</strong>, 최대 체력 <strong>+12</strong>가 영구 적용됩니다.
+              </div>
+            `
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id: "jobs",
+    label: "직업",
+    icon: "briefcase",
+    description: "농부·광부·요리사·연금술사 4대 직업의 소개, 기본 지급 아이템, 레벨별 효과를 정리했습니다.",
+    subsections: [
+      {
+        title: "4대 직업 가이드",
+        icon: "pickaxe",
+        cards: [
+          {
+            id: "job-farmer",
+            title: "🌾 농부",
+            banner: "assets/job-farmer.jpg",
+            excerpt: "복잡한 경쟁은 잠시 내려두고, 나만의 밭을 가꾸며 느긋하게 힐링하는 농업 전문가!",
+            essential: true,
+            readTime: "2분",
+            keywords: ["농부", "테오", "광역 수확", "골든", "레인보우", "특수 작물", "숙련가"],
+            content: `
+              <div class="quote-box">
+                "복잡한 경쟁은 잠시 내려두고, 나만의 밭을 가꾸며 느긋하게 즐기고 싶다면?"
+              </div>
+              <div>
+                <p>농부는 안정적인 밸런스를 바탕으로 여유롭게 힐링하며 플레이하고 싶은 분들에게 딱 맞는 직업이에요! 직접 땅을 일구고 작물을 수확하는 소소한 재미는 물론, 차곡차곡 성장해 나가는 뿌듯함까지 느낄 수 있답니다.</p>
+              </div>
+              <div>
+                <h3>🌱 해금 방법</h3>
+                <p>농부(<strong>테오</strong>)에게 찾아가 말을 걸어보세요! 테오와 대화를 나누고 직업 해금 티켓을 제출하면 바로 농부로 첫발을 내디딜 수 있어요.</p>
+              </div>
+              <div>
+                <h3>✨ 이런 분께 추천해요</h3>
+                <ul>
+                  <li>치열한 경쟁보다는 평화로운 힐링 플레이를 선호하는 분</li>
+                  <li>큰 기복 없이 안정적이고 균형 잡힌 성장을 원하는 분</li>
+                  <li>정성껏 작물을 키우고 수확하는 아기자기한 재미를 좋아하는 분</li>
+                </ul>
+              </div>
+              <div>
+                <h3>🎁 기본 지급 아이템</h3>
+                <ul>
+                  <li><strong>철 괭이</strong> ×1</li>
+                  <li><strong>밀 씨앗</strong> ×16</li>
+                  <li><strong>당근</strong> ×16</li>
+                  <li><strong>감자</strong> ×16</li>
+                </ul>
+              </div>
+              <div>
+                <h3>📈 레벨별 효과</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>레벨</th><th>효과</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>Lv.1</strong></td><td>농부 직업 해금, 작물 수확 EXP 획득 및 농부 상점 이용</td></tr>
+                      <tr><td><strong>Lv.2</strong></td><td><strong>초보 숙련가</strong> — 수확물 판매 시 <strong>+20% 추가 수익</strong></td></tr>
+                      <tr><td><strong>Lv.3</strong></td><td><strong>중급 숙련가</strong> — 수확 시 <strong>30% 확률</strong>로 같은 작물 1개 추가 드롭</td></tr>
+                      <tr><td><strong>Lv.4</strong></td><td><strong>고급 숙련가</strong> — 괭이를 들고 수확 시 <strong>5×5 광역 수확</strong></td></tr>
+                      <tr><td><strong>Lv.5</strong></td><td><strong>직업 장인</strong> — 수확 시 낮은 확률로 특수 작물 1개 추가 획득 (<strong>골든</strong> 50배 / <strong>레인보우</strong> 100배 판매가)</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="tip-box">
+                <strong>🌾 특수 작물이란?</strong><br />
+                농부 <strong>Lv.5</strong> 달성 후 밀·당근·감자·비트를 수확하면 기본 드롭에 더해 낮은 확률로 특수 작물이 추가로 등장합니다.<br />
+                • <strong>✨ 골든 작물</strong>: 3% 확률 획득 · 기본 판매가의 <strong>50배</strong><br />
+                • <strong>🌈 레인보우 작물</strong>: 0.3% 확률 획득 · 기본 판매가의 <strong>100배</strong>
+              </div>
+            `
+          },
+          {
+            id: "job-miner",
+            title: "⛏️ 광부",
+            banner: "assets/job-miner.jpg",
+            excerpt: "깊은 지하의 광맥을 누비며 짜릿한 피버타임과 희귀 광석을 노리는 채굴 전문가!",
+            essential: true,
+            readTime: "2분",
+            keywords: ["광부", "알프레드", "피버타임", "시간제 광산", "광물 골렘", "숙련 보너스"],
+            content: `
+              <div class="quote-box">
+                "어두운 동굴 속에서 반짝이는 희귀 광맥을 발견하는 짜릿한 손맛을 느끼고 싶다면?"
+              </div>
+              <div>
+                <p>광부는 곡괭이 하나로 땅속 보물을 캐내며 시원시원하게 성장하고 싶은 분들에게 딱 맞는 직업이에요! 광물을 캘수록 차오르는 피버타임과 전용 광산, 그리고 대박을 노릴 수 있는 광물 골렘까지 묵직한 성취감을 느낄 수 있답니다.</p>
+              </div>
+              <div>
+                <h3>⛏️ 해금 방법</h3>
+                <p>광부(<strong>알프레드</strong>)에게 찾아가 말을 걸어보세요! 직업 해금 티켓을 제출하면 바로 광부로 첫발을 내디딜 수 있어요.</p>
+              </div>
+              <div>
+                <h3>✨ 이런 분께 추천해요</h3>
+                <ul>
+                  <li>동굴 탐험과 채굴 특유의 시원한 손맛을 좋아하는 분</li>
+                  <li>피버타임과 광물 골렘 등 터지는 재미를 즐기고 싶은 분</li>
+                  <li>희귀 광석을 모아 든든하게 골드를 벌고 싶은 분</li>
+                </ul>
+              </div>
+              <div>
+                <h3>🎁 기본 지급 아이템</h3>
+                <ul>
+                  <li><strong>철 곡괭이</strong> ×1</li>
+                  <li><strong>화로</strong> ×1</li>
+                  <li><strong>석탄</strong> ×16</li>
+                </ul>
+              </div>
+              <div>
+                <h3>📈 레벨별 효과</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>레벨</th><th>효과</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>Lv.1</strong></td><td>광부 직업 해금, 광물 채굴 EXP 획득 및 광부 상점 이용</td></tr>
+                      <tr><td><strong>Lv.2</strong></td><td><strong>피버타임</strong> 해금 (곡괭이 채굴 시 게이지 누적 → 100 도달 시 발동)</td></tr>
+                      <tr><td><strong>Lv.3</strong></td><td><strong>숙련 보너스</strong> 해금 (광부 상점 광물 판매가 <strong>+20%</strong>)</td></tr>
+                      <tr><td><strong>Lv.4</strong></td><td><strong>시간제 전용 광산</strong> 해금 (전용 광산 입장권 구매 및 입장 가능)</td></tr>
+                      <tr><td><strong>Lv.5</strong></td><td><strong>광물 골렘</strong> 해금 (광물 채굴 시 일정 확률로 광물 골렘 소환)</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            `
+          },
+          {
+            id: "job-chef",
+            title: "🍳 요리사",
+            banner: "assets/job-chef.jpg",
+            excerpt: "다양한 레시피를 하나씩 해금하며 나만의 미슐랭 요리를 완성하는 미식 전문가!",
+            essential: false,
+            readTime: "2분",
+            keywords: ["요리사", "에밀리", "레시피", "미슐랭", "판매 보너스"],
+            content: `
+              <div class="quote-box">
+                "신선한 재료를 모아 정성껏 요리하고, 나만의 레시피북을 채워가고 싶다면?"
+              </div>
+              <div>
+                <p>요리사는 아기자기한 레시피를 수집하고 직접 음식을 만들어 납품하는 재미가 가득한 직업이에요! 단계별로 새로운 요리가 열릴 때마다 성장하는 즐거움이 크고, 최고 레벨에서는 특별한 미슐랭 등급 요리까지 노려볼 수 있답니다.</p>
+              </div>
+              <div>
+                <h3>🍽️ 해금 방법</h3>
+                <p>요리사(<strong>에밀리</strong>)에게 찾아가 말을 걸어보세요! 직업 해금 티켓을 제출하면 바로 요리사의 길을 시작할 수 있어요.</p>
+              </div>
+              <div>
+                <h3>✨ 이런 분께 추천해요</h3>
+                <ul>
+                  <li>다양한 요리 레시피를 하나씩 해금하고 수집하는 재미를 좋아하는 분</li>
+                  <li>농사나 채집으로 모은 재료를 가공해 더 높은 수익을 내고 싶은 분</li>
+                  <li>미슐랭 등급 요리를 완성하는 특별한 성취감을 느끼고 싶은 분</li>
+                </ul>
+              </div>
+              <div>
+                <h3>🎁 기본 지급 아이템</h3>
+                <ul>
+                  <li>기본 지급 아이템 없음</li>
+                </ul>
+              </div>
+              <div>
+                <h3>📈 레벨별 효과</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>레벨</th><th>효과</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>Lv.1</strong></td><td>요리사 직업 해금, <strong>레시피 14종 해금</strong> 및 요리 납품 상점 이용</td></tr>
+                      <tr><td><strong>Lv.2</strong></td><td><strong>레시피 14종 해금</strong>, 요리 판매 시 <strong>+10% 보너스</strong></td></tr>
+                      <tr><td><strong>Lv.3</strong></td><td><strong>레시피 11종 해금</strong></td></tr>
+                      <tr><td><strong>Lv.4</strong></td><td><strong>레시피 3종 해금</strong>, 요리 판매 시 <strong>+20% 보너스</strong></td></tr>
+                      <tr><td><strong>Lv.5</strong></td><td><strong>레시피 8종 해금</strong>, 요리 제작 시 일정 확률로 <strong>미슐랭 등급</strong> 탄생</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="tip-box">
+                <strong>⭐ 미슐랭 등급이란?</strong><br />
+                요리사 <strong>Lv.5</strong> 달성 후 요리를 직접 제작하면 <strong>10% 확률</strong>로 <code>등급 : 미슐랭</code>이 부여됩니다.<br />
+                • 미슐랭 요리는 에밀리 상점에 납품할 때 기본 판매가의 <strong>10배</strong> 가격으로 매입되며, 레벨 판매 보너스(+20%)도 함께 적용됩니다.
+              </div>
+              <div>
+                <h3>📖 레벨별 해금 요리 (총 50종)</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>레벨</th><th>해금 요리 및 기본 판매가</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.1</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">14종</span></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">달콤한 베리 쿠키 <span class="dish-price">300G</span></span>
+                            <span class="dish-chip">달콤한 쿠키 <span class="dish-price">300G</span></span>
+                            <span class="dish-chip">수박 주스 <span class="dish-price">450G</span></span>
+                            <span class="dish-chip">혼합 샐러드 <span class="dish-price">450G</span></span>
+                            <span class="dish-chip">수박바 <span class="dish-price">600G</span></span>
+                            <span class="dish-chip">과일 샐러드 <span class="dish-price">600G</span></span>
+                            <span class="dish-chip">채소 수프 <span class="dish-price">600G</span></span>
+                            <span class="dish-chip">켈프 롤 <span class="dish-price">600G</span></span>
+                            <span class="dish-chip">달걀 샌드위치 <span class="dish-price">600G</span></span>
+                            <span class="dish-chip">양파 수프 <span class="dish-price">750G</span></span>
+                            <span class="dish-chip">버섯밥 <span class="dish-price">750G</span></span>
+                            <span class="dish-chip">대구 롤 <span class="dish-price">750G</span></span>
+                            <span class="dish-chip">연어 롤 <span class="dish-price">750G</span></span>
+                            <span class="dish-chip">베이컨 샌드위치 <span class="dish-price">750G</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.2</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">14종</span></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">코코아 <span class="dish-price">750G</span></span>
+                            <span class="dish-chip">사과 에이드 <span class="dish-price">750G</span></span>
+                            <span class="dish-chip">속을 채운 구운감자 <span class="dish-price">900G</span></span>
+                            <span class="dish-chip">볶음밥 <span class="dish-price">900G</span></span>
+                            <span class="dish-chip">베이컨과 달걀 <span class="dish-price">1,050G</span></span>
+                            <span class="dish-chip">닭고기 수프 <span class="dish-price">1,050G</span></span>
+                            <span class="dish-chip">소고기 스튜 <span class="dish-price">1,050G</span></span>
+                            <span class="dish-chip">생선 스튜 <span class="dish-price">1,050G</span></span>
+                            <span class="dish-chip">양배추 롤 <span class="dish-price">1,050G</span></span>
+                            <span class="dish-chip">만두 <span class="dish-price">1,050G</span></span>
+                            <span class="dish-chip">치킨 샌드위치 <span class="dish-price">1,050G</span></span>
+                            <span class="dish-chip">양갈비 파스타 <span class="dish-price">1,200G</span></span>
+                            <span class="dish-chip">햄버거 <span class="dish-price">1,200G</span></span>
+                            <span class="dish-chip">미트볼 파스타 <span class="dish-price">1,200G</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.3</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">11종</span></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">채소 국수 <span class="dish-price">1,050G</span></span>
+                            <span class="dish-chip">라따뚜이 <span class="dish-price">1,050G</span></span>
+                            <span class="dish-chip">바베큐 구이 <span class="dish-price">1,200G</span></span>
+                            <span class="dish-chip">구운 대구 스튜 <span class="dish-price">1,200G</span></span>
+                            <span class="dish-chip">호박 수프 <span class="dish-price">1,200G</span></span>
+                            <span class="dish-chip">국수 수프 <span class="dish-price">1,200G</span></span>
+                            <span class="dish-chip">양고기 랩 <span class="dish-price">1,200G</span></span>
+                            <span class="dish-chip">구운 양갈비 정식 <span class="dish-price">1,350G</span></span>
+                            <span class="dish-chip">훈제 연어 회 <span class="dish-price">1,350G</span></span>
+                            <span class="dish-chip">속 채운 호박 <span class="dish-price">1,350G</span></span>
+                            <span class="dish-chip">스테이크와 감자 <span class="dish-price">1,350G</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.4</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">3종</span></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">네더 샐러드 <span class="dish-price">1,050G</span></span>
+                            <span class="dish-chip">발광 열매 커스터드 <span class="dish-price">1,200G</span></span>
+                            <span class="dish-chip">오징어 먹물 파스타 <span class="dish-price">1,500G</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.5</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">8종</span></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">사과 파이 <span class="dish-price">1,800G</span></span>
+                            <span class="dish-chip">초콜릿 파이 <span class="dish-price">2,100G</span></span>
+                            <span class="dish-chip">달콤한 열매 치즈케이크 <span class="dish-price">2,400G</span></span>
+                            <span class="dish-chip">쌀 롤 메들리 잔치 블록 <span class="dish-price">2,700G</span></span>
+                            <span class="dish-chip">셰퍼드 파이 잔치 블록 <span class="dish-price">3,000G</span></span>
+                            <span class="dish-chip">빛나는 샐러드 잔치 블록 <span class="dish-price">3,000G</span></span>
+                            <span class="dish-chip">로스트 치킨 잔치 블록 <span class="dish-price">3,300G</span></span>
+                            <span class="dish-chip">꿀 바른 햄 잔치 블록 <span class="dish-price">3,600G</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            `
+          },
+          {
+            id: "job-alchemist",
+            title: "🧪 연금술사",
+            banner: "assets/job-alchemist.jpg",
+            excerpt: "신비한 재료를 조합해 전투와 탐험을 뒤바꿀 강화 포션을 빚어내는 연금 전문가!",
+            essential: false,
+            readTime: "2분",
+            keywords: ["연금술사", "라스티야", "재료 반환", "정화", "강화 포션", "응축된 메아리 핵"],
+            content: `
+              <div class="quote-box">
+                "신비로운 양조대 앞에서 강력한 비약과 궁극의 강화 포션을 빚어내고 싶다면?"
+              </div>
+              <div>
+                <p>연금술사는 물약 양조를 통해 서버의 전투와 레이드까지 든든하게 책임질 수 있는 매력적인 직업이에요! 숙련될수록 재료를 아껴주는 반환과 정화 효과가 열리고, 나중에는 일반 포션을 뛰어넘는 강화 포션 6종까지 직접 만들 수 있답니다.</p>
+              </div>
+              <div>
+                <h3>⚗️ 해금 방법</h3>
+                <p>연금술사(<strong>라스티야</strong>)에게 찾아가 말을 걸어보세요! 직업 해금 티켓을 제출하면 바로 연금술의 세계로 입문할 수 있어요.</p>
+              </div>
+              <div>
+                <h3>✨ 이런 분께 추천해요</h3>
+                <ul>
+                  <li>양조와 포션 제작을 통해 전략적인 버프를 챙기고 싶은 분</li>
+                  <li>재료 반환·정화 등 효율적인 생산 보너스를 좋아하는 분</li>
+                  <li>레이드나 전투에서 빛나는 강화 포션을 직접 만들어 보고 싶은 분</li>
+                </ul>
+              </div>
+              <div>
+                <h3>🎁 기본 지급 아이템</h3>
+                <ul>
+                  <li>기본 지급 아이템 없음</li>
+                </ul>
+              </div>
+              <div>
+                <h3>📈 레벨별 효과</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>레벨</th><th>효과</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>Lv.1</strong></td><td>연금술사 직업 해금, 양조대 사용 및 포션 판매 상점 이용</td></tr>
+                      <tr><td><strong>Lv.2</strong></td><td><strong>재료 반환</strong> 해금 (양조 시 <strong>30% 확률</strong>로 재료 반환)</td></tr>
+                      <tr><td><strong>Lv.3</strong></td><td><strong>정화</strong> 해금 (양조 시 <strong>60% 확률</strong>로 정화 효과 발동)</td></tr>
+                      <tr><td><strong>Lv.4</strong></td><td><strong>강화 포션 6종 레시피</strong> 구매 및 양조 해금 (응축된 메아리 핵 사용)</td></tr>
+                      <tr><td><strong>Lv.5</strong></td><td><div class="cell-with-action"><span><strong>아티펙트 제작 해금</strong></span><button type="button" class="inline-doc-btn" data-jump-category="artifacts">아티펙트 문서 <i data-lucide="chevron-right" class="icon-xs"></i></button></div></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            `
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id: "quests",
+    label: "퀘스트",
+    icon: "swords",
+    description: "메인 퀘스트(야생/직업 트랙)와 일일·주간 퀘스트의 진행 순서 및 보상을 안내합니다.",
+    subsections: [
+      {
+        title: "메인 퀘스트",
+        icon: "scroll-text",
+        cards: [
+          {
+            id: "main-quest-wild",
+            title: "트랙 1: 야생 진행 (1-1 ~ 1-5)",
+            excerpt: "철 도구 제작부터 네더, 엔드 레이드, 마스터 티어 달성까지의 메인 퀘스트 보상 표입니다.",
+            essential: true,
+            readTime: "4분",
+            keywords: ["메인 퀘스트", "야생", "1-1", "1-2", "1-3", "1-4", "1-5", "겉날개", "무제한 폭죽", "엔드 레이드"],
+            content: `
+              <div>
+                <h3>야생 메인 퀘스트 목록</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>단계</th><th>목표</th><th>보상</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>1-1 야생 기초 생활</strong></td><td>철 곡괭이, 철 갑옷 전신, 용광로·훈연기 제작</td><td>2,000 G</td></tr>
+                      <tr><td><strong>1-2 더욱 좋은 것으로</strong></td><td>다이아 채광, 다이아 곡괭이, 흑요석 채광, 인챈트 테이블 상호작용</td><td>5,000 G</td></tr>
+                      <tr><td><strong>1-3 새로운 곳으로</strong></td><td>네더 입장, 석영 32개 채광, 블레이즈 2마리 처치</td><td>7,000 G</td></tr>
+                      <tr><td><strong>1-4 숙련된 야생 전문가</strong></td><td>고대 잔해 4개 채광, 네더라이트 도구 제작, 엔드 레이드 참여·보상</td><td>25,000 G</td></tr>
+                      <tr><td><strong>1-5 여정의 끝</strong></td><td>겉날개 제작, 충전형 무제한 폭죽 제작, 마스터 티어 달성</td><td>100,000 G</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            `
+          },
+          {
+            id: "main-quest-job",
+            title: "트랙 2: 직업 진행 (2-1 ~ 2-5)",
+            excerpt: "4개 직업(농부·요리사·광부·연금술사)을 해금하고 Lv.5 마스터까지 올리는 트랙입니다.",
+            essential: false,
+            readTime: "2분",
+            keywords: ["메인 퀘스트", "직업", "2-1", "2-5", "마스터"],
+            content: `
+              <div>
+                <h3>직업 메인 퀘스트 흐름</h3>
+                <ul>
+                  <li><strong>2-1 직업 기초 생활</strong>: 첫 직업 해금 및 기초 활동 시작</li>
+                  <li><strong>2-2 ~ 2-5 마스터</strong>: 농부·요리사·광부·연금술사 4개 직업을 해금하고 단계별로 <strong>Lv.2 → Lv.3 → Lv.4 → Lv.5</strong>를 달성합니다.</li>
+                </ul>
+              </div>
+            `
+          }
+        ]
+      },
+      {
+        title: "일일 / 주간 퀘스트",
+        icon: "calendar-check",
+        cards: [
+          {
+            id: "daily-weekly-quests",
+            title: "일일 & 주간 퀘스트 초기화 및 보상",
+            excerpt: "매일 자정(KST) 초기화되며, 직업 레벨업 티켓을 수급하는 핵심 루트입니다.",
+            essential: true,
+            readTime: "2분",
+            keywords: ["일일 퀘스트", "주간 퀘스트", "초기화", "직업 레벨업 티켓", "젬", "모험 EXP"],
+            content: `
+              <div>
+                <h3>초기화 및 보상 안내</h3>
+                <ul>
+                  <li><strong>초기화 시간</strong>: 한국 시간(KST) <strong>매일 자정(00:00)</strong> 초기화</li>
+                  <li><strong>주요 보상</strong>: 골드, 젬, 모험 EXP, <strong>직업 레벨업 티켓 (일일 퀘스트 1개당 1장)</strong></li>
+                </ul>
+              </div>
+              <div class="tip-box">
+                <strong>팁:</strong> 직업 승급에는 직업 레벨업 티켓이 필수이므로, 매일 일일 퀘스트를 꾸준히 완료하는 것이 가장 빠른 성장 지름길입니다.
+              </div>
+            `
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id: "artifacts",
+    label: "아티팩트",
+    icon: "gem",
+    description: "최대 3슬롯까지 장착 가능한 일반 아티팩트(9종)와 초월 아티팩트(5종)의 효과를 정리했습니다.",
+    subsections: [
+      {
+        title: "일반 아티팩트 (9종 · 1~5각인)",
+        icon: "sparkles",
+        cards: [
+          {
+            id: "artifacts-normal-list",
+            title: "일반 아티팩트 9종 효과 총정리",
+            excerpt: "1~5각인 단계에 따라 효과가 강화되는 생존·전투·탐험 일반 아티팩트 전체 목록입니다.",
+            essential: true,
+            readTime: "5분",
+            keywords: ["아티팩트", "일반", "각인", "화염석 반지", "사냥꾼의 송곳니", "마지막 희망", "샐러맨더", "생명의 브로치", "흡혈의 반지", "이끌림의 포션", "풍요의 뿔피리", "얼어붙은 심장"],
+            content: `
+              <div>
+                <h3>장착 및 각인 규칙</h3>
+                <ul>
+                  <li>네잎클로버 프로필 메뉴에서 <strong>최대 3개</strong>의 아티팩트를 장착할 수 있습니다.</li>
+                  <li>일반 아티팩트는 아이템 자체에 <strong>1~5각인</strong> 단계가 저장되며, 각인이 높을수록 효과가 강해집니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>일반 아티팩트 9종 표</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>이름</th><th>분류</th><th>1~5각인 효과</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>가공된 화염석 반지</strong></td><td>생존</td><td>광물 채굴 시 20~100% 확률로 즉시 제련</td></tr>
+                      <tr><td><strong>사냥꾼의 송곳니</strong></td><td>전투</td><td>처치당 치명타 확률 +1~5% (최대 +20%, 사망 시 초기화)</td></tr>
+                      <tr><td><strong>마지막 희망</strong></td><td>생존</td><td>체력 30% 미만 시 이동 속도 +5~20%</td></tr>
+                      <tr><td><strong>샐러맨더의 비늘</strong></td><td>생존</td><td>화염 피격 시 50~100% 확률로 화염 저항 II 30초 (쿨타임 1분)</td></tr>
+                      <tr><td><strong>생명의 브로치</strong></td><td>생존</td><td>리스폰 시 보너스 노란 하트 4~20 획득</td></tr>
+                      <tr><td><strong>흡혈의 반지</strong></td><td>전투</td><td>처치 시 최대 체력 2~10% 회복 (쿨타임 3초)</td></tr>
+                      <tr><td><strong>이끌림의 포션</strong></td><td>탐험</td><td>아이템 획득 반경 +1~5칸</td></tr>
+                      <tr><td><strong>풍요의 뿔피리</strong></td><td>생존</td><td>허기 100%일 때 체력 회복 속도 2~3배 (허기 소모 2배)</td></tr>
+                      <tr><td><strong>얼어붙은 심장</strong></td><td>생존</td><td>동사 데미지 20~100% 무효화</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            `
+          }
+        ]
+      },
+      {
+        title: "초월 아티팩트 (5종 · 고정 고유 효과)",
+        icon: "crown",
+        cards: [
+          {
+            id: "artifacts-transcendent-list",
+            title: "초월 아티팩트 5종 고유 효과",
+            excerpt: "각인 없이도 강력한 고유 패시브와 액티브 효과를 발휘하는 최상위 아티팩트 5종입니다.",
+            essential: true,
+            readTime: "4분",
+            keywords: ["초월", "아티팩트", "불멸의 시간", "심해의 관", "바람의 펜던트", "대지 신의 풍요", "잿빛 용의 인장", "회생", "열화"],
+            content: `
+              <div>
+                <h3>초월 아티팩트 5종</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>이름</th><th>고유 효과</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>불멸의 시간</strong></td><td>치명적 피해 시 <strong>&lt;회생&gt;</strong> 발동: 체력 100% 회복 + 5초간 신속 I · 재생 II · 화염 저항 II · 저항 II (쿨타임 30초)</td></tr>
+                      <tr><td><strong>심해의 관</strong></td><td>수중 호흡 + 수중 이동 속도 +50%, 주변 8칸 내 적 감지 시 치명타 피해 +30%</td></tr>
+                      <tr><td><strong>바람의 펜던트</strong></td><td>낙하 피해 90% 면제, 더블 점프(쿨타임 10초) + 착지 시 이속 +20%, 더블 점프 시 소지 중인 겉날개 자동 착용/복구</td></tr>
+                      <tr><td><strong>대지 신의 풍요</strong></td><td>배고픔 감소 속도 80% 저하, 허기·독 면역, 초과 허기 회복량을 체력으로 전환</td></tr>
+                      <tr><td><strong>잿빛 용의 인장</strong></td><td>공격 피해의 20%를 주위 3칸 전파 + <strong>&lt;열화&gt;</strong> 스택 부여 (3스택 시 5×5 범위 150% 광역 공격)</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            `
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id: "combat",
+    label: "전투 & 아이템",
+    icon: "flame",
+    description: "무기 재조정(치명타 강화), 특수 기능 아이템, 코스메틱 무기 외형을 정리했습니다.",
+    subsections: [
+      {
+        title: "전투 강화 & 특수 아이템",
+        icon: "anvil",
+        cards: [
+          {
+            id: "weapon-reforge",
+            title: "무기 재조정 & 치명타 시스템",
+            excerpt: "대장장이 브루노를 통해 무기를 10단계까지 강화해 치명타 확률과 피해를 부여합니다.",
+            essential: true,
+            readTime: "3분",
+            keywords: ["재조정", "강화", "치명타", "치명타 확률", "치명타 피해", "강화 코인", "브루노"],
+            content: `
+              <div>
+                <h3>무기 재조정 규칙</h3>
+                <ul>
+                  <li><strong>진행 위치</strong>: 대장간 NPC <strong>브루노</strong></li>
+                  <li><strong>비용</strong>: 강화 코인(<code>pa:reforge_coin</code>) 1개 + <strong>5,000 골드</strong></li>
+                  <li><strong>대상 무기</strong>: 검, 도끼, 창, 삼지창 (코스메틱 외형 무기 포함)</li>
+                  <li><strong>강화 단계</strong>: 최대 10단계 시도 가능</li>
+                </ul>
+              </div>
+              <div>
+                <h3>부여 스탯 범위</h3>
+                <ul>
+                  <li><strong>치명타 확률 (CR)</strong>: 2% / 4% / 6% / 8% / 10%</li>
+                  <li><strong>치명타 피해 (CDM)</strong>: 3% / 5% / 7% / 10%</li>
+                </ul>
+              </div>
+            `
+          },
+          {
+            id: "special-items",
+            title: "특수 기능 아이템 & 재료",
+            excerpt: "충전형 무제한 폭죽, 비행권, 부유석, 엔드 재료 등 서버 전용 특수 아이템 목록입니다.",
+            essential: false,
+            readTime: "3분",
+            keywords: ["무제한 폭죽", "비행권", "부유석", "비행석 파편", "프리즘 수정", "바람 수정", "엔더 깃털", "엔드 캡슐"],
+            content: `
+              <div>
+                <h3>주요 특수 아이템</h3>
+                <ul>
+                  <li><strong>충전형 무제한 폭죽 (<code>pa:u_firework</code>)</strong>: 사용 시 에너지 5% 소모, 초당 1% 자동 충전 (최대 100%)</li>
+                  <li><strong>이동 / 비행 관련</strong>: 비행권(<code>pa:fly_ticket</code>), 부유석(<code>pa:levitaion_stone</code>), 비행석 파편(<code>pa:sharttered_flightstone_fragment</code>)</li>
+                  <li><strong>특수 결정 & 엔드 재료</strong>: 프리즘 수정(<code>pa:prismatic_crystal</code>), 바람 수정(<code>pa:wind_crystal</code>), 엔더 깃털·묶음(<code>pa:end_feather</code>), 엔드 캡슐(<code>pa:end_capsule</code>)</li>
+                </ul>
+              </div>
+            `
+          },
+          {
+            id: "cosmetic-weapons",
+            title: "코스메틱 무기 외형 시리즈",
+            excerpt: "강화(재조정)도 지원하는 시계 검, 달 창, 드래곤 도끼 시리즈를 소개합니다.",
+            essential: false,
+            readTime: "2분",
+            keywords: ["코스메틱", "시계 검", "달 창", "드래곤 도끼", "무기 외형"],
+            content: `
+              <div>
+                <h3>커스텀 외형 무기 3종 시리즈</h3>
+                <ul>
+                  <li><strong>시계 검 시리즈</strong> (<code>pa_clock_*_sword</code>)</li>
+                  <li><strong>달 창 시리즈</strong> (<code>pa_moon_*_spear</code>)</li>
+                  <li><strong>드래곤 도끼 시리즈</strong> (<code>pa_dragon_*_axe</code>)</li>
+                </ul>
+                <p style="margin-top:0.5rem;">모든 코스메틱 무기 외형은 대장간 브루노의 <strong>무기 재조정(강화)</strong> 대상으로 정상 지원됩니다.</p>
+              </div>
+            `
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id: "contents",
+    label: "콘텐츠 & 스킨",
+    icon: "sparkles",
+    description: "엔드 레이드, 소원 분수대·가챠 상점, 겉날개 스킨 12종과 갑옷 장식 스킨을 안내합니다.",
+    subsections: [
+      {
+        title: "엔드 레이드 & 가챠",
+        icon: "trophy",
+        cards: [
+          {
+            id: "end-raid",
+            title: "주간 엔드 레이드 (매주 일요일 20:00)",
+            excerpt: "엔드 포탈 개방 시간, 웨이브·점프 패드 기믹과 드래곤 피해 기여 보상 조건입니다.",
+            essential: true,
+            readTime: "3분",
+            keywords: ["엔드 레이드", "일요일", "20시", "드래곤", "웨이브", "점프 패드", "보상"],
+            content: `
+              <div>
+                <h3>레이드 일정 및 규칙</h3>
+                <ul>
+                  <li><strong>오픈 시간</strong>: 매주 <strong>일요일 20:00 (KST)</strong> 엔드 포탈 개방</li>
+                  <li><strong>전투 기믹</strong>: 웨이브 몹 소환 및 전용 점프 패드 기믹 작동</li>
+                  <li><strong>보상 조건</strong>: 엔더 드래곤에게 <strong>일정 피해량(20 초과)</strong> 이상 기여 시 레이드 보상 지급</li>
+                </ul>
+              </div>
+            `
+          },
+          {
+            id: "wish-fountain-gacha",
+            title: "소원 분수대 & 가챠 쿠폰 상점",
+            excerpt: "코인 투척 보상과 가챠 쿠폰으로 교환 가능한 4종 아이템 목록입니다.",
+            essential: false,
+            readTime: "3분",
+            keywords: ["소원 분수대", "가챠", "가챠 쿠폰", "다이아몬드", "네더라이트 형판", "비행석 파편", "겉날개 스킨 소환석"],
+            content: `
+              <div>
+                <h3>소원 분수대</h3>
+                <ul>
+                  <li>메인맵 분수대에 <strong>코인(<code>pa:coin</code>)</strong>을 던지면 보상을 획득할 수 있습니다.</li>
+                  <li>코인이 아닌 일반 쓰레기 아이템을 투기하면 경고와 함께 피해를 입습니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>가챠 쿠폰(<code>pa:gacha_coupon</code>) 상점 교환표</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>교환 아이템</th><th>필요 쿠폰</th></tr></thead>
+                    <tbody>
+                      <tr><td>다이아몬드</td><td>20장</td></tr>
+                      <tr><td>네더라이트 형판</td><td>100장</td></tr>
+                      <tr><td>비행석 파편</td><td>350장</td></tr>
+                      <tr><td>겉날개 스킨 소환석 (<code>pa:gacha_capsule01</code>)</td><td>500장</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            `
+          }
+        ]
+      },
+      {
+        title: "스킨 & 커스터마이징",
+        icon: "palette",
+        cards: [
+          {
+            id: "elytra-skins",
+            title: "겉날개 스킨 12종 목록",
+            excerpt: "가챠 소환석 등으로 획득할 수 있는 12종의 커스텀 겉날개 스킨 리스트입니다.",
+            essential: false,
+            readTime: "2분",
+            keywords: ["겉날개", "스킨", "페어리", "프로스트 아쿠아", "템페스트 우드", "천뢰의 빛", "골든 선셋", "순록의 계시", "스텔라", "황금의 시간", "한밤의 은빛", "오팔 엔젤", "푸른 달빛", "공허의 흑룡"],
+            content: `
+              <div>
+                <h3>구현된 겉날개 스킨 (총 12종)</h3>
+                <ul>
+                  <li>페어리 · 프로스트 아쿠아 · 템페스트 우드 · 천뢰의 빛</li>
+                  <li>골든 선셋 · 순록의 계시 · 스텔라 · 황금의 시간</li>
+                  <li>한밤의 은빛 · 오팔 엔젤 · 푸른 달빛 · 공허의 흑룡</li>
+                </ul>
+              </div>
+            `
+          },
+          {
+            id: "armor-trim-skins",
+            title: "갑옷 장식 스킨 (18패턴 × 10광물)",
+            excerpt: "갑옷 장식 변경권으로 투구·흉갑·레깅스·부츠를 자유롭게 꾸미고 미리보기할 수 있습니다.",
+            essential: false,
+            readTime: "2분",
+            keywords: ["갑옷 장식", "변경권", "패턴", "광물", "미리보기", "스킨"],
+            content: `
+              <div>
+                <h3>갑옷 장식 커스터마이징</h3>
+                <ul>
+                  <li><strong>필요 아이템</strong>: 갑옷 장식 변경권 (<code>pa:armor_trim_ticket</code>)</li>
+                  <li><strong>조합 자유도</strong>: <strong>18종 패턴 × 10종 광물</strong> 조합을 투구, 흉갑, 레깅스, 부츠 부위별로 각각 적용 가능</li>
+                  <li>적용 전 <strong>미리보기</strong> 기능을 지원합니다.</li>
+                </ul>
+              </div>
+            `
+          }
+        ]
+      }
+    ]
+  }
+];
