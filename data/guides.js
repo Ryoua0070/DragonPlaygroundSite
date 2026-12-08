@@ -126,6 +126,35 @@ window.GUIDE_DATA = [
     label: "직업",
     icon: "briefcase",
     description: "농부·광부·요리사·연금술사 4대 직업의 소개, 기본 지급 아이템, 레벨별 효과를 정리했습니다.",
+    introHtml: `
+      <div class="section-intro-title">
+        <i data-lucide="trending-up" class="icon-sm"></i>
+        <span>직업 공통 승급 요구량 (최대 Lv.5)</span>
+      </div>
+      <div class="level-req-grid">
+        <div class="level-req-item">
+          <span class="level-req-step">Lv.1 → Lv.2</span>
+          <span class="level-req-exp">500 EXP</span>
+          <span class="level-req-ticket">직업 레벨업 티켓 1장</span>
+        </div>
+        <div class="level-req-item">
+          <span class="level-req-step">Lv.2 → Lv.3</span>
+          <span class="level-req-exp">2,000 EXP</span>
+          <span class="level-req-ticket">직업 레벨업 티켓 2장</span>
+        </div>
+        <div class="level-req-item">
+          <span class="level-req-step">Lv.3 → Lv.4</span>
+          <span class="level-req-exp">5,000 EXP</span>
+          <span class="level-req-ticket">직업 레벨업 티켓 3장</span>
+        </div>
+        <div class="level-req-item">
+          <span class="level-req-step">Lv.4 → Lv.5</span>
+          <span class="level-req-exp">20,000 EXP</span>
+          <span class="level-req-ticket">직업 레벨업 티켓 4장</span>
+        </div>
+      </div>
+      <p class="level-req-note">※ 직업 해금 티켓은 모험가 협회(티어 승급 등)에서, 직업 레벨업 티켓은 일일 퀘스트 보상으로 획득할 수 있습니다.</p>
+    `,
     subsections: [
       {
         title: "4대 직업 가이드",
@@ -177,7 +206,7 @@ window.GUIDE_DATA = [
                       <tr><td><strong>Lv.2</strong></td><td><strong>초보 숙련가</strong> — 수확물 판매 시 <strong>+20% 추가 수익</strong></td></tr>
                       <tr><td><strong>Lv.3</strong></td><td><strong>중급 숙련가</strong> — 수확 시 <strong>30% 확률</strong>로 같은 작물 1개 추가 드롭</td></tr>
                       <tr><td><strong>Lv.4</strong></td><td><strong>고급 숙련가</strong> — 괭이를 들고 수확 시 <strong>5×5 광역 수확</strong></td></tr>
-                      <tr><td><strong>Lv.5</strong></td><td><strong>직업 장인</strong> — 수확 시 낮은 확률로 특수 작물 1개 추가 획득 (<strong>골든</strong> 50배 / <strong>레인보우</strong> 100배 판매가)</td></tr>
+                      <tr><td><strong>Lv.5</strong></td><td><strong>직업 장인</strong> — 수확 시 낮은 확률로 특수 작물 1개 추가 획득</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -187,6 +216,78 @@ window.GUIDE_DATA = [
                 농부 <strong>Lv.5</strong> 달성 후 밀·당근·감자·비트를 수확하면 기본 드롭에 더해 낮은 확률로 특수 작물이 추가로 등장합니다.<br />
                 • <strong>✨ 골든 작물</strong>: 3% 확률 획득 · 기본 판매가의 <strong>50배</strong><br />
                 • <strong>🌈 레인보우 작물</strong>: 0.3% 확률 획득 · 기본 판매가의 <strong>100배</strong>
+              </div>
+              <div>
+                <h3>🛒 상점 구매 목록</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>구분</th><th>품목 및 가격</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>씨앗</strong></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">밀 씨앗 <span class="dish-price">20G</span></span>
+                            <span class="dish-chip">사탕수수 <span class="dish-price">24G</span></span>
+                            <span class="dish-chip">쌀 <span class="dish-price">24G</span></span>
+                            <span class="dish-chip">당근 <span class="dish-price">30G</span></span>
+                            <span class="dish-chip">감자 <span class="dish-price">30G</span></span>
+                            <span class="dish-chip">비트 씨앗 <span class="dish-price">34G</span></span>
+                            <span class="dish-chip">코코아 콩 <span class="dish-price">40G</span></span>
+                            <span class="dish-chip">양파 <span class="dish-price">40G</span></span>
+                            <span class="dish-chip">토마토 씨앗 <span class="dish-price">40G</span></span>
+                            <span class="dish-chip">양배추 씨앗 <span class="dish-price">40G</span></span>
+                            <span class="dish-chip">수박 씨앗 <span class="dish-price">44G</span></span>
+                            <span class="dish-chip">호박 씨앗 <span class="dish-price">50G</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>💰 상점 판매 목록</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>구분</th><th>품목 및 가격</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>수확물</strong></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">밀 <span class="dish-price">10G</span></span>
+                            <span class="dish-chip">사탕수수 <span class="dish-price">12G</span></span>
+                            <span class="dish-chip">쌀 <span class="dish-price">12G</span></span>
+                            <span class="dish-chip">당근 <span class="dish-price">15G</span></span>
+                            <span class="dish-chip">감자 <span class="dish-price">15G</span></span>
+                            <span class="dish-chip">비트 <span class="dish-price">17G</span></span>
+                            <span class="dish-chip">코코아 콩 <span class="dish-price">20G</span></span>
+                            <span class="dish-chip">양파 <span class="dish-price">20G</span></span>
+                            <span class="dish-chip">토마토 <span class="dish-price">20G</span></span>
+                            <span class="dish-chip">양배추 <span class="dish-price">20G</span></span>
+                            <span class="dish-chip">수박 <span class="dish-price">22G</span></span>
+                            <span class="dish-chip">호박 <span class="dish-price">25G</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>상자</strong></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">쌀 포대 <span class="dish-price">120G</span></span>
+                            <span class="dish-chip">감자 상자 <span class="dish-price">150G</span></span>
+                            <span class="dish-chip">당근 상자 <span class="dish-price">150G</span></span>
+                            <span class="dish-chip">비트 상자 <span class="dish-price">170G</span></span>
+                            <span class="dish-chip">양배추 상자 <span class="dish-price">200G</span></span>
+                            <span class="dish-chip">토마토 상자 <span class="dish-price">200G</span></span>
+                            <span class="dish-chip">양파 상자 <span class="dish-price">200G</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
               </div>
             `
           },
@@ -236,6 +337,75 @@ window.GUIDE_DATA = [
                       <tr><td><strong>Lv.3</strong></td><td><strong>숙련 보너스</strong> 해금 (광부 상점 광물 판매가 <strong>+20%</strong>)</td></tr>
                       <tr><td><strong>Lv.4</strong></td><td><strong>시간제 전용 광산</strong> 해금 (전용 광산 입장권 구매 및 입장 가능)</td></tr>
                       <tr><td><strong>Lv.5</strong></td><td><strong>광물 골렘</strong> 해금 (광물 채굴 시 일정 확률로 광물 골렘 소환)</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>🛒 상점 구매 목록</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>구분</th><th>품목 및 가격</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>기본</strong></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">용암 양동이 <span class="dish-price">250G</span></span>
+                            <span class="dish-chip">용광로 <span class="dish-price">500G</span></span>
+                            <span class="dish-chip">전용 광산 티켓 (Lv.4+) <span class="dish-price">10,000G</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>건축</strong></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">석재 벽돌 <span class="dish-price">10G</span></span>
+                            <span class="dish-chip">콘크리트 가루 <span class="dish-price">10G</span></span>
+                            <span class="dish-chip">콘크리트 블록 <span class="dish-price">10G</span></span>
+                            <span class="dish-chip">매끄러운 돌 <span class="dish-price">15G</span></span>
+                            <span class="dish-chip">벽돌 <span class="dish-price">20G</span></span>
+                            <span class="dish-chip">엔드 돌 <span class="dish-price">20G</span></span>
+                            <span class="dish-chip">퍼퍼 블록 <span class="dish-price">30G</span></span>
+                            <span class="dish-chip">퍼퍼 기둥 <span class="dish-price">35G</span></span>
+                            <span class="dish-chip">석영 블록 <span class="dish-price">40G</span></span>
+                            <span class="dish-chip">흑요석 <span class="dish-price">100G</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>💰 상점 판매 목록</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>구분</th><th>품목 및 가격</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>광물</strong></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">레드스톤 가루 <span class="dish-price">8G</span></span>
+                            <span class="dish-chip">석탄 <span class="dish-price">10G</span></span>
+                            <span class="dish-chip">청금석 <span class="dish-price">12G</span></span>
+                            <span class="dish-chip">구리 주괴 <span class="dish-price">15G</span></span>
+                            <span class="dish-chip">네더 석영 <span class="dish-price">15G</span></span>
+                            <span class="dish-chip">자수정 조각 <span class="dish-price">20G</span></span>
+                            <span class="dish-chip">철 주괴 <span class="dish-price">30G</span></span>
+                            <span class="dish-chip">금 주괴 <span class="dish-price">60G</span></span>
+                            <span class="dish-chip">다이아몬드 <span class="dish-price">200G</span></span>
+                            <span class="dish-chip">에메랄드 <span class="dish-price">500G</span></span>
+                            <span class="dish-chip">네더라이트 파편 <span class="dish-price">850G</span></span>
+                            <span class="dish-chip">사파이어 <span class="dish-price">1,500G</span></span>
+                            <span class="dish-chip">루비 <span class="dish-price">3,000G</span></span>
+                            <span class="dish-chip">네더라이트 주괴 <span class="dish-price">3,640G</span></span>
+                            <span class="dish-chip">오팔 <span class="dish-price">4,500G</span></span>
+                          </div>
+                        </td>
+                      </tr>
                     </tbody>
                   </table>
                 </div>
@@ -296,7 +466,8 @@ window.GUIDE_DATA = [
                 • 미슐랭 요리는 에밀리 상점에 납품할 때 기본 판매가의 <strong>10배</strong> 가격으로 매입되며, 레벨 판매 보너스(+20%)도 함께 적용됩니다.
               </div>
               <div>
-                <h3>📖 레벨별 해금 요리 (총 50종)</h3>
+                <h3>🛒 상점 구매 & 판매 목록</h3>
+                <p style="margin-bottom:0.6rem;color:#a3a3a3;font-size:0.86rem;">• <strong>구매</strong>: 각 레벨에 해당하는 요리 레시피를 개별 구매해 해금합니다.<br />• <strong>판매</strong>: 아래 50종 요리를 기본 판매가로 납품합니다. (Lv.2 +10% / Lv.4 +20% 보너스, 미슐랭 10배)</p>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
                     <thead><tr><th>레벨</th><th>해금 요리 및 기본 판매가</th></tr></thead>
@@ -440,6 +611,74 @@ window.GUIDE_DATA = [
                   </table>
                 </div>
               </div>
+              <div>
+                <h3>🛒 상점 구매 목록</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>구분</th><th>품목 및 가격</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>레시피</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">Lv.4 이상</span></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">강화된 도약 레시피 <span class="dish-price">4,500G</span></span>
+                            <span class="dish-chip">강화된 힘 레시피 <span class="dish-price">5,000G</span></span>
+                            <span class="dish-chip">강화된 신속 레시피 <span class="dish-price">5,000G</span></span>
+                            <span class="dish-chip">강화된 재생 레시피 <span class="dish-price">6,000G</span></span>
+                            <span class="dish-chip">강화된 치유 레시피 <span class="dish-price">6,000G</span></span>
+                            <span class="dish-chip">강화된 거북 도사 레시피 <span class="dish-price">8,000G</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>💰 상점 판매 목록</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>구분</th><th>품목 및 가격</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>일반 포션</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">기본가</span></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">물병 <span class="dish-price">5G</span></span>
+                            <span class="dish-chip">평범한/진한 <span class="dish-price">10G</span></span>
+                            <span class="dish-chip">어색한 <span class="dish-price">15G</span></span>
+                            <span class="dish-chip">나약함 <span class="dish-price">60G</span></span>
+                            <span class="dish-chip">감염 <span class="dish-price">65G</span></span>
+                            <span class="dish-chip">야간투시/구속 <span class="dish-price">70G</span></span>
+                            <span class="dish-chip">신속/점액/돌풍 <span class="dish-price">75G</span></span>
+                            <span class="dish-chip">즉시피해/독/방적 <span class="dish-price">80G</span></span>
+                            <span class="dish-chip">도약/느린낙하/수중호흡 <span class="dish-price">90G</span></span>
+                            <span class="dish-chip">화염저항/치유 <span class="dish-price">100G</span></span>
+                            <span class="dish-chip">투명/힘 <span class="dish-price">110G</span></span>
+                            <span class="dish-chip">재생 <span class="dish-price">120G</span></span>
+                            <span class="dish-chip">거북도사 <span class="dish-price">130G</span></span>
+                            <span class="dish-chip">시듦 <span class="dish-price">140G</span></span>
+                          </div>
+                          <p style="margin-top:0.5rem;font-size:0.76rem;color:#a3a3a3;">※ 추가 보너스: 연장 +25G · 강화 +30G · 투척 +20G · 잔류 +45G</p>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>강화 포션</strong></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">강화된 도약 <span class="dish-price">1,100G</span></span>
+                            <span class="dish-chip">강화된 힘 <span class="dish-price">1,200G</span></span>
+                            <span class="dish-chip">강화된 신속 <span class="dish-price">1,200G</span></span>
+                            <span class="dish-chip">강화된 재생 <span class="dish-price">1,500G</span></span>
+                            <span class="dish-chip">강화된 치유 <span class="dish-price">1,500G</span></span>
+                            <span class="dish-chip">강화된 거북 도사 <span class="dish-price">2,000G</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
             `
           }
         ]
@@ -458,7 +697,7 @@ window.GUIDE_DATA = [
         cards: [
           {
             id: "main-quest-wild",
-            title: "트랙 1: 야생 진행 (1-1 ~ 1-5)",
+            title: "트랙 1: 야생 진행",
             excerpt: "철 도구 제작부터 네더, 엔드 레이드, 마스터 티어 달성까지의 메인 퀘스트 보상 표입니다.",
             essential: true,
             readTime: "4분",
@@ -483,7 +722,7 @@ window.GUIDE_DATA = [
           },
           {
             id: "main-quest-job",
-            title: "트랙 2: 직업 진행 (2-1 ~ 2-5)",
+            title: "트랙 2: 직업 진행",
             excerpt: "4개 직업(농부·요리사·광부·연금술사)을 해금하고 Lv.5 마스터까지 올리는 트랙입니다.",
             essential: false,
             readTime: "2분",
@@ -532,10 +771,63 @@ window.GUIDE_DATA = [
     id: "artifacts",
     label: "아티팩트",
     icon: "gem",
-    description: "최대 3슬롯까지 장착 가능한 일반 아티팩트(9종)와 초월 아티팩트(5종)의 효과를 정리했습니다.",
+    description: "아티펙트 제작 방법과 강화 방법, 종류를 정리한 가이드 문서입니다.",
     subsections: [
       {
-        title: "일반 아티팩트 (9종 · 1~5각인)",
+        title: "아티팩트 강화",
+        icon: "flame",
+        cards: [
+          {
+            id: "artifact-engrave",
+            title: "아티팩트 각인하기",
+            excerpt: "오색빛 결정과 촉매제를 사용해 일반 아티팩트를 각인하는 방법과 확률 표입니다.",
+            essential: true,
+            readTime: "3분",
+            keywords: ["아티팩트", "강화", "각인", "오색빛 결정", "촉매제", "확률", "철 주괴", "금 주괴", "다이아몬드", "사파이어", "루비", "오팔"],
+            content: `
+              <div>
+                <h3>강화(각인) 진행 방법</h3>
+                <ul>
+                  <li>아티팩트 아이템을 우클릭하거나 장착 슬롯에서 선택해 <strong>각인</strong> 버튼을 눌러 강화를 진행 할 수 있습니다..</li>
+                  <li><strong>대상</strong>: 일반 아티팩트 9종 (1각인 → 최대 5각인). 초월 아티팩트는 각인 없이 고정 고유 효과가 적용됩니다.</li>
+                  <li><strong>필수 재료</strong>: <strong>오색빛 결정</strong></li>
+                  <li>각인 단계는 <strong>아이템에 귀속</strong>됩니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>단계별 기본 성공 확률</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>강화 구간</th><th>기본 성공 확률</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>1각인 → 2각인</strong></td><td><strong>80%</strong></td></tr>
+                      <tr><td><strong>2각인 → 3각인</strong></td><td><strong>60%</strong></td></tr>
+                      <tr><td><strong>3각인 → 4각인</strong></td><td><strong>30%</strong></td></tr>
+                      <tr><td><strong>4각인 → 5각인</strong></td><td><strong>10%</strong></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>촉매제(제물) 추가 확률 보너스 (최대 3개)</h3>
+                <div class="dish-list">
+                  <span class="dish-chip">철 주괴 <span class="dish-price">+2%</span></span>
+                  <span class="dish-chip">금 주괴 <span class="dish-price">+3%</span></span>
+                  <span class="dish-chip">다이아몬드 <span class="dish-price">+4%</span></span>
+                  <span class="dish-chip">사파이어 <span class="dish-price">+5%</span></span>
+                  <span class="dish-chip">루비 <span class="dish-price">+6%</span></span>
+                  <span class="dish-chip">오팔 <span class="dish-price">+8%</span></span>
+                </div>
+              </div>
+              <div class="tip-box">
+                <strong>💡 팁:</strong> 오팔 3개를 촉매제로 투입하면 기본 확률에 <strong>최대 +24%</strong>를 추가로 보탤 수 있어 고단계 각인(4→5각인)에 큰 도움이 됩니다.
+              </div>
+            `
+          }
+        ]
+      },
+      {
+        title: "아티팩트 도감",
         icon: "sparkles",
         cards: [
           {
@@ -550,36 +842,80 @@ window.GUIDE_DATA = [
                 <h3>장착 및 각인 규칙</h3>
                 <ul>
                   <li>네잎클로버 프로필 메뉴에서 <strong>최대 3개</strong>의 아티팩트를 장착할 수 있습니다.</li>
-                  <li>일반 아티팩트는 아이템 자체에 <strong>1~5각인</strong> 단계가 저장되며, 각인이 높을수록 효과가 강해집니다.</li>
+                  <li>아티펙트를 우클릭 (홀드) 하거나, 장착한 상태에서 클로버에서 상호작용 할 시 아티펙트를 각인 할 수 있습니다.</li>
+                  <li>각인을 성공한 아티펙트는 더욱 더 강한 능력을 가집니다.</li>
                 </ul>
               </div>
               <div>
-                <h3>일반 아티팩트 9종 표</h3>
-                <div class="wiki-table-wrap">
-                  <table class="wiki-table">
-                    <thead><tr><th>이름</th><th>분류</th><th>1~5각인 효과</th></tr></thead>
-                    <tbody>
-                      <tr><td><strong>가공된 화염석 반지</strong></td><td>생존</td><td>광물 채굴 시 20~100% 확률로 즉시 제련</td></tr>
-                      <tr><td><strong>사냥꾼의 송곳니</strong></td><td>전투</td><td>처치당 치명타 확률 +1~5% (최대 +20%, 사망 시 초기화)</td></tr>
-                      <tr><td><strong>마지막 희망</strong></td><td>생존</td><td>체력 30% 미만 시 이동 속도 +5~20%</td></tr>
-                      <tr><td><strong>샐러맨더의 비늘</strong></td><td>생존</td><td>화염 피격 시 50~100% 확률로 화염 저항 II 30초 (쿨타임 1분)</td></tr>
-                      <tr><td><strong>생명의 브로치</strong></td><td>생존</td><td>리스폰 시 보너스 노란 하트 4~20 획득</td></tr>
-                      <tr><td><strong>흡혈의 반지</strong></td><td>전투</td><td>처치 시 최대 체력 2~10% 회복 (쿨타임 3초)</td></tr>
-                      <tr><td><strong>이끌림의 포션</strong></td><td>탐험</td><td>아이템 획득 반경 +1~5칸</td></tr>
-                      <tr><td><strong>풍요의 뿔피리</strong></td><td>생존</td><td>허기 100%일 때 체력 회복 속도 2~3배 (허기 소모 2배)</td></tr>
-                      <tr><td><strong>얼어붙은 심장</strong></td><td>생존</td><td>동사 데미지 20~100% 무효화</td></tr>
-                    </tbody>
-                  </table>
+                <h3>일반 아티팩트 9종</h3>
+                <div class="artifact-list">
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact01.png" alt="가공된 화염석 반지" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">가공된 화염석 반지</span><span class="artifact-badge is-exploration">탐험</span></div>
+                      <p class="artifact-desc">광물을 채굴했을 때 <strong>20% / 40% / 60% / 80% / 100%</strong> 확률로 <strong>즉시 제련</strong>됩니다.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact02.png" alt="사냥꾼의 송곳니" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">사냥꾼의 송곳니</span><span class="artifact-badge is-combat">전투</span></div>
+                      <p class="artifact-desc">엔티티를 처치할 때마다 치명타 확률이 <strong>+1% ~ +5%</strong> 증가합니다. (최대 <strong>+20%</strong>, 사망 시 초기화)</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact03.png" alt="마지막 희망" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">마지막 희망</span><span class="artifact-badge is-survival">생존</span></div>
+                      <p class="artifact-desc">체력이 <strong>30% 미만</strong>일 경우 이동 속도가 <strong>5% / 8% / 12% / 16% / 20%</strong> 증가합니다.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact04.png" alt="샐러맨더의 비늘" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">샐러맨더의 비늘</span><span class="artifact-badge is-survival">생존</span></div>
+                      <p class="artifact-desc">화염 피해를 입으면 <strong>50% / 60% / 75% / 85% / 100%</strong> 확률로 <strong>화염 저항 II (30초)</strong>를 획득합니다. (쿨타임 1분)</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact05.png" alt="생명의 브로치" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">생명의 브로치</span><span class="artifact-badge is-survival">생존</span></div>
+                      <p class="artifact-desc">리스폰했을 때 <strong>4 / 8 / 12 / 16 / 20</strong>의 <strong>보너스 하트(노란 하트)</strong>를 얻습니다.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact06.png" alt="흡혈의 반지" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">흡혈의 반지</span><span class="artifact-badge is-combat">전투</span></div>
+                      <p class="artifact-desc">엔티티를 처치하면 최대 체력의 <strong>2% / 4% / 6% / 8% / 10%</strong>를 회복합니다. (쿨타임 3초)</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact08.png" alt="이끌림의 포션" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">이끌림의 포션</span><span class="artifact-badge is-exploration">탐험</span></div>
+                      <p class="artifact-desc">아이템 획득 반경이 <strong>+1 ~ +5칸</strong> 증가하여 주변 아이템을 끌어당깁니다. (버린 아이템 30초 예외)</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact09.png" alt="풍요의 뿔피리" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">풍요의 뿔피리</span><span class="artifact-badge is-survival">생존</span></div>
+                      <p class="artifact-desc">허기가 100%일 때 체력 회복 속도가 <strong>2배 ~ 3배</strong>로 빨라지지만, 허기짐도 2배 가속됩니다.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact10.png" alt="얼어붙은 심장" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">얼어붙은 심장</span><span class="artifact-badge is-survival">생존</span></div>
+                      <p class="artifact-desc">동사 데미지를 입을 때 <strong>20% / 40% / 60% / 80% / 100%</strong> 확률로 <strong>무효화</strong>합니다.</p>
+                    </div>
+                  </div>
                 </div>
               </div>
             `
-          }
-        ]
-      },
-      {
-        title: "초월 아티팩트 (5종 · 고정 고유 효과)",
-        icon: "crown",
-        cards: [
+          },
           {
             id: "artifacts-transcendent-list",
             title: "초월 아티팩트 5종 고유 효과",
@@ -590,17 +926,42 @@ window.GUIDE_DATA = [
             content: `
               <div>
                 <h3>초월 아티팩트 5종</h3>
-                <div class="wiki-table-wrap">
-                  <table class="wiki-table">
-                    <thead><tr><th>이름</th><th>고유 효과</th></tr></thead>
-                    <tbody>
-                      <tr><td><strong>불멸의 시간</strong></td><td>치명적 피해 시 <strong>&lt;회생&gt;</strong> 발동: 체력 100% 회복 + 5초간 신속 I · 재생 II · 화염 저항 II · 저항 II (쿨타임 30초)</td></tr>
-                      <tr><td><strong>심해의 관</strong></td><td>수중 호흡 + 수중 이동 속도 +50%, 주변 8칸 내 적 감지 시 치명타 피해 +30%</td></tr>
-                      <tr><td><strong>바람의 펜던트</strong></td><td>낙하 피해 90% 면제, 더블 점프(쿨타임 10초) + 착지 시 이속 +20%, 더블 점프 시 소지 중인 겉날개 자동 착용/복구</td></tr>
-                      <tr><td><strong>대지 신의 풍요</strong></td><td>배고픔 감소 속도 80% 저하, 허기·독 면역, 초과 허기 회복량을 체력으로 전환</td></tr>
-                      <tr><td><strong>잿빛 용의 인장</strong></td><td>공격 피해의 20%를 주위 3칸 전파 + <strong>&lt;열화&gt;</strong> 스택 부여 (3스택 시 5×5 범위 150% 광역 공격)</td></tr>
-                    </tbody>
-                  </table>
+                <div class="artifact-list">
+                  <div class="artifact-profile is-transcendent">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact21.png" alt="불멸의 시간" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">불멸의 시간</span><span class="artifact-badge is-transcendent">초월</span></div>
+                      <p class="artifact-desc">치명적 피해를 입을 시 <strong>&lt;회생&gt;</strong> 발동(쿨타임 30초): 즉시 체력 <strong>100% 회복</strong> + 5초간 신속 I · 재생 II · 화염 저항 II · 저항 II 획득.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile is-transcendent">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact22.png" alt="심해의 관" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">심해의 관</span><span class="artifact-badge is-transcendent">초월</span></div>
+                      <p class="artifact-desc">물 속에서 영구 <strong>수중 호흡</strong> + 수중 이동 속도 <strong>+50%</strong>. 주변 8칸 내 적 감지 시 치명타 피해 <strong>+30%</strong> 증가.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile is-transcendent">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact23.png" alt="바람의 펜던트" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">바람의 펜던트</span><span class="artifact-badge is-transcendent">초월</span></div>
+                      <p class="artifact-desc">낙하 피해 <strong>90% 면제</strong>, <strong>더블 점프</strong> 활성화(쿨타임 10초) + 착지 시 이속 +20%. 더블 점프 시 소지 중인 겉날개를 자동 착용하고 착지 시 원래 갑옷으로 복구합니다.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile is-transcendent">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact24.png" alt="대지 신의 풍요" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">대지 신의 풍요</span><span class="artifact-badge is-transcendent">초월</span></div>
+                      <p class="artifact-desc">배고픔 감소 속도 <strong>80% 저하</strong>, 모든 <strong>허기·독 면역</strong>. 음식 섭취로 얻는 허기 초과량(20 초과)을 즉시 <strong>체력</strong>으로 전환합니다.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile is-transcendent">
+                    <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact25.png" alt="잿빛 용의 인장" class="artifact-icon" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">잿빛 용의 인장</span><span class="artifact-badge is-transcendent">초월</span></div>
+                      <p class="artifact-desc">공격 피해의 <strong>20%</strong>를 주위 3칸 내 모든 엔티티에게 전파하고 <strong>&lt;열화&gt;</strong> 스택을 부여합니다. 3스택 후 공격 시 <strong>5×5 범위 150% 광역 공격</strong> 발동.</p>
+                    </div>
+                  </div>
                 </div>
               </div>
             `
@@ -613,7 +974,7 @@ window.GUIDE_DATA = [
     id: "combat",
     label: "전투 & 아이템",
     icon: "flame",
-    description: "무기 재조정(치명타 강화), 특수 기능 아이템, 코스메틱 무기 외형을 정리했습니다.",
+    description: "무기 강화, 특수 기능 아이템, 코스메틱 무기 외형을 정리했습니다.",
     subsections: [
       {
         title: "전투 강화 & 특수 아이템",
@@ -621,7 +982,7 @@ window.GUIDE_DATA = [
         cards: [
           {
             id: "weapon-reforge",
-            title: "무기 재조정 & 치명타 시스템",
+            title: "무기 강화 & 치명타 시스템",
             excerpt: "대장장이 브루노를 통해 무기를 10단계까지 강화해 치명타 확률과 피해를 부여합니다.",
             essential: true,
             readTime: "3분",
@@ -631,7 +992,7 @@ window.GUIDE_DATA = [
                 <h3>무기 재조정 규칙</h3>
                 <ul>
                   <li><strong>진행 위치</strong>: 대장간 NPC <strong>브루노</strong></li>
-                  <li><strong>비용</strong>: 강화 코인(<code>pa:reforge_coin</code>) 1개 + <strong>5,000 골드</strong></li>
+                  <li><strong>비용</strong>: 강화 코인 1개 + <strong>5,000 골드</strong></li>
                   <li><strong>대상 무기</strong>: 검, 도끼, 창, 삼지창 (코스메틱 외형 무기 포함)</li>
                   <li><strong>강화 단계</strong>: 최대 10단계 시도 가능</li>
                 </ul>

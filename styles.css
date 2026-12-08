@@ -58,6 +58,22 @@ body {
   padding-inline: 1rem;
 }
 
+.snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero,
+.main-content,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
 @media (min-width: 640px) {
   .container {
     padding-inline: 1.5rem;
@@ -161,16 +177,56 @@ body {
   color: var(--text-on-primary);
 }
 
+.snow-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.snow-toggle:hover {
+  border-color: var(--primary-border-40);
+  color: var(--text-primary);
+}
+
+.snow-toggle.is-on {
+  border-color: var(--primary-border-30);
+  background: var(--primary-tint-10);
+  color: var(--primary-300);
+}
+
 /* Hero Section */
 .hero {
   position: relative;
   overflow: hidden;
-  padding-block: 4rem 3.5rem;
+  padding-block: 4.5rem 4rem;
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(10, 10, 10, 0.35) 0%,
+      rgba(10, 10, 10, 0.65) 68%,
+      #0a0a0a 100%
+    ),
+    url("assets/hero-banner.jpg");
+  background-size: cover;
+  background-position: center 42%;
+  background-repeat: no-repeat;
 }
 
 @media (min-width: 640px) {
   .hero {
-    padding-block: 5.5rem 4.5rem;
+    padding-block: 6.5rem 5rem;
   }
 }
 
@@ -350,6 +406,69 @@ body {
   color: var(--text-muted);
 }
 
+.section-intro {
+  margin-bottom: 2.25rem;
+  padding: 1.25rem 1.4rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+.section-intro-title {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--primary-300);
+  margin-bottom: 0.85rem;
+}
+
+.level-req-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .level-req-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.level-req-item {
+  padding: 0.8rem 0.95rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: #101010;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.level-req-step {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--primary-400);
+}
+
+.level-req-exp {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.level-req-ticket {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.level-req-note {
+  margin-top: 0.75rem;
+  font-size: 0.78rem;
+  color: var(--text-dim);
+}
+
 .subsections {
   display: flex;
   flex-direction: column;
@@ -417,12 +536,12 @@ body {
 
 .guide-card.is-essential {
   border-color: var(--primary-border-30);
-  background: var(--primary-tint-05);
+  background: #10150b;
 }
 
 .guide-card.is-essential:hover {
   border-color: rgba(132, 204, 22, 0.55);
-  background: rgba(132, 204, 22, 0.08);
+  background: #141c0d;
 }
 
 .card-top {
@@ -870,4 +989,121 @@ body {
   color: var(--primary-300);
   font-size: 0.74rem;
   font-weight: 600;
+}
+
+/* Artifact Wiki Profile Cards */
+.artifact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.artifact-profile {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.1rem;
+  padding: 1rem 1.15rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: #101010;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.artifact-profile:hover {
+  border-color: var(--primary-border-30);
+  background: #141414;
+}
+
+.artifact-profile.is-transcendent {
+  border-color: rgba(192, 132, 252, 0.3);
+  background: #15111b;
+}
+
+.artifact-profile.is-transcendent:hover {
+  border-color: rgba(192, 132, 252, 0.55);
+  background: #1b1524;
+}
+
+.artifact-icon-box {
+  width: 3.75rem;
+  height: 3.75rem;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: #181818;
+  padding: 0.45rem;
+}
+
+.artifact-profile.is-transcendent .artifact-icon-box {
+  border-color: rgba(192, 132, 252, 0.35);
+  background: rgba(192, 132, 252, 0.1);
+}
+
+.artifact-icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.artifact-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.artifact-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.artifact-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.artifact-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.12rem 0.5rem;
+  border-radius: var(--radius-full);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.artifact-badge.is-survival {
+  background: rgba(34, 197, 94, 0.15);
+  color: #86efac;
+}
+
+.artifact-badge.is-combat {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+}
+
+.artifact-badge.is-exploration {
+  background: rgba(56, 189, 248, 0.15);
+  color: #7dd3fc;
+}
+
+.artifact-badge.is-transcendent {
+  background: rgba(192, 132, 252, 0.18);
+  color: #d8b4fe;
+}
+
+.artifact-desc {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.artifact-desc strong {
+  color: var(--primary-400);
+  font-weight: 700;
 }

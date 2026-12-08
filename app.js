@@ -226,6 +226,8 @@
           </div>
         </div>
 
+        ${cat.introHtml ? `<div class="section-intro">${cat.introHtml}</div>` : ""}
+
         <div class="subsections">
           ${cat.subsections
             .map(
@@ -347,4 +349,128 @@
   }
 
   window.addEventListener("load", refreshIcons);
+
+  // Subtle falling snow effect with toggle
+  const snowCanvas = document.getElementById("snow-canvas");
+  const snowToggle = document.getElementById("snow-toggle");
+  const snowToggleLabel = document.getElementById("snow-toggle-label");
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let snowEnabled = localStorage.getItem("ignol-snow") !== "off" && !prefersReducedMotion;
+  let snowAnimId = null;
+
+  function updateSnowToggleUI() {
+    if (!snowToggle) return;
+    snowToggle.classList.toggle("is-on", snowEnabled);
+    snowToggle.setAttribute("aria-pressed", String(snowEnabled));
+    if (snowToggleLabel) snowToggleLabel.textContent = snowEnabled ? "눈 ON" : "눈 OFF";
+  }
+
+  if (snowCanvas) {
+    const ctx = snowCanvas.getContext("2d");
+    let width = 0;
+    let height = 0;
+    const flakes = [];
+    const FLAKE_COUNT = 55;
+
+    function resize() {
+      width = snowCanvas.width = window.innerWidth;
+      height = snowCanvas.height = window.innerHeight;
+    }
+
+    function createFlake(randomY = false) {
+      const isCrystal = Math.random() < 0.32;
+      return {
+        x: Math.random() * width,
+        y: randomY ? Math.random() * height : -12,
+        r: isCrystal ? 3.2 + Math.random() * 2.8 : 1.1 + Math.random() * 2.1,
+        speedY: 0.4 + Math.random() * 0.85,
+        drift: (Math.random() - 0.5) * 0.4,
+        phase: Math.random() * Math.PI * 2,
+        angle: Math.random() * Math.PI * 2,
+        spin: (Math.random() - 0.5) * 0.015,
+        isCrystal,
+        opacity: isCrystal ? 0.28 + Math.random() * 0.35 : 0.22 + Math.random() * 0.45
+      };
+    }
+
+    function drawCrystal(x, y, radius, angle, opacity) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(angle);
+      ctx.strokeStyle = `rgba(255, 255, 255, ${opacity})`;
+      ctx.lineWidth = 1;
+      ctx.lineCap = "round";
+      for (let i = 0; i < 6; i++) {
+        ctx.rotate(Math.PI / 3);
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.lineTo(0, -radius);
+        ctx.moveTo(0, -radius * 0.58);
+        ctx.lineTo(-radius * 0.28, -radius * 0.78);
+        ctx.moveTo(0, -radius * 0.58);
+        ctx.lineTo(radius * 0.28, -radius * 0.78);
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    resize();
+    for (let i = 0; i < FLAKE_COUNT; i++) flakes.push(createFlake(true));
+    window.addEventListener("resize", resize);
+
+    function animateSnow() {
+      if (!snowEnabled) {
+        ctx.clearRect(0, 0, width, height);
+        snowAnimId = null;
+        return;
+      }
+      ctx.clearRect(0, 0, width, height);
+      for (const f of flakes) {
+        f.phase += 0.012;
+        f.angle += f.spin;
+        f.y += f.speedY;
+        f.x += f.drift + Math.sin(f.phase) * 0.35;
+
+        if (f.y > height + 12) {
+          Object.assign(f, createFlake(false));
+        } else if (f.x < -12) {
+          f.x = width + 12;
+        } else if (f.x > width + 12) {
+          f.x = -12;
+        }
+
+        if (f.isCrystal) {
+          drawCrystal(f.x, f.y, f.r, f.angle, f.opacity);
+        } else {
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(255, 255, 255, ${f.opacity})`;
+          ctx.fill();
+        }
+      }
+      snowAnimId = requestAnimationFrame(animateSnow);
+    }
+
+    function startSnow() {
+      if (!snowAnimId) snowAnimId = requestAnimationFrame(animateSnow);
+    }
+
+    if (snowToggle) {
+      snowToggle.addEventListener("click", () => {
+        snowEnabled = !snowEnabled;
+        localStorage.setItem("ignol-snow", snowEnabled ? "on" : "off");
+        updateSnowToggleUI();
+        if (snowEnabled) {
+          startSnow();
+        } else if (snowAnimId) {
+          cancelAnimationFrame(snowAnimId);
+          snowAnimId = null;
+          ctx.clearRect(0, 0, width, height);
+        }
+      });
+    }
+
+    updateSnowToggleUI();
+    if (snowEnabled) startSnow();
+  }
 })();
