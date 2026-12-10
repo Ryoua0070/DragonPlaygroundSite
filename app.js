@@ -227,8 +227,11 @@
         </div>
 
         ${cat.introHtml ? `<div class="section-intro">${cat.introHtml}</div>` : ""}
+        ${cat.customHtml ? cat.customHtml : ""}
 
-        <div class="subsections">
+        ${
+          cat.subsections.length > 0
+            ? `<div class="subsections">
           ${cat.subsections
             .map(
               (sub) => `
@@ -244,7 +247,9 @@
             `
             )
             .join("")}
-        </div>
+        </div>`
+            : ""
+        }
       </div>
     `;
     refreshIcons();

@@ -889,7 +889,7 @@ body {
   width: 100%;
   border-collapse: collapse;
   font-size: 0.84rem;
-  text-align: left;
+  text-align: center;
 }
 
 .wiki-table th {
@@ -899,12 +899,16 @@ body {
   padding: 0.6rem 0.75rem;
   border-bottom: 1px solid var(--border-subtle);
   white-space: nowrap;
+  text-align: center;
+  vertical-align: middle;
 }
 
 .wiki-table td {
   padding: 0.55rem 0.75rem;
   border-bottom: 1px solid rgba(38, 38, 38, 0.55);
   color: var(--text-secondary);
+  text-align: center;
+  vertical-align: middle;
 }
 
 .wiki-table tr:last-child td {
@@ -941,6 +945,10 @@ body {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 0.5rem;
+}
+
+.wiki-table td .cell-with-action {
+  justify-content: center;
 }
 
 .inline-doc-btn {
@@ -1106,4 +1114,240 @@ body {
 .artifact-desc strong {
   color: var(--primary-400);
   font-weight: 700;
+}
+
+/* Alchemy Synthesis Cross Diagram & Recipe Chips */
+.article-divider {
+  border: none;
+  border-top: 1px solid var(--border-subtle);
+  margin-block: 0.25rem;
+}
+
+.alchemy-note {
+  margin-top: 0.6rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.alchemy-cross-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+  padding: 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: #0e0e0e;
+}
+
+.alchemy-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.25rem;
+  padding: 0.75rem 0.55rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: #161616;
+  min-height: 5.2rem;
+}
+
+.alchemy-slot.is-required {
+  border-color: var(--primary-border-30);
+  background: rgba(132, 204, 22, 0.07);
+}
+
+.alchemy-slot.is-core {
+  border-color: rgba(132, 204, 22, 0.55);
+  background: rgba(132, 204, 22, 0.14);
+  box-shadow: 0 0 18px rgba(132, 204, 22, 0.12);
+}
+
+.alchemy-slot.is-optional {
+  border-style: dashed;
+  border-color: rgba(192, 132, 252, 0.4);
+  background: rgba(192, 132, 252, 0.06);
+}
+
+.alchemy-slot-pos {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--primary-300);
+}
+
+.alchemy-slot.is-optional .alchemy-slot-pos {
+  color: #d8b4fe;
+}
+
+.alchemy-slot-item {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.alchemy-slot-sub {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+.alchemy-slot-top { grid-column: 2; grid-row: 1; }
+.alchemy-slot-left { grid-column: 1; grid-row: 2; }
+.alchemy-slot-center { grid-column: 2; grid-row: 2; }
+.alchemy-slot-right { grid-column: 3; grid-row: 2; }
+.alchemy-slot-bottom { grid-column: 2; grid-row: 3; }
+
+@media (max-width: 540px) {
+  .alchemy-cross-grid {
+    gap: 0.45rem;
+    padding: 0.7rem;
+  }
+
+  .alchemy-slot {
+    padding: 0.55rem 0.35rem;
+    min-height: 4.5rem;
+  }
+
+  .alchemy-slot-item {
+    font-size: 0.76rem;
+  }
+
+  .alchemy-slot-sub {
+    font-size: 0.68rem;
+  }
+}
+
+.recipe-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.45rem;
+}
+
+.recipe-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.28rem 0.62rem;
+  border-radius: 0.45rem;
+  border: 1px solid var(--border-subtle);
+  background: #1b1b1b;
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.recipe-chip.is-artifact {
+  border-color: var(--primary-border-30);
+  background: rgba(132, 204, 22, 0.08);
+}
+
+.recipe-chip.is-core {
+  border-color: rgba(192, 132, 252, 0.38);
+  background: rgba(192, 132, 252, 0.1);
+}
+
+.recipe-chip-qty {
+  color: var(--primary-300);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.recipe-chip.is-core .recipe-chip-qty {
+  color: #d8b4fe;
+}
+
+.recipe-plus {
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+/* Home Tab Dashboard */
+.home-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.home-cat-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .home-cat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.home-cat-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  width: 100%;
+  padding: 1.25rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: inherit;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.home-cat-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary-border-40);
+  background: var(--bg-surface-hover);
+}
+
+.home-cat-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: var(--radius-md);
+  background: var(--primary-tint-10);
+  color: var(--primary-400);
+  flex-shrink: 0;
+}
+
+.home-cat-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.home-cat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.home-cat-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.home-cat-desc {
+  margin-top: 0.35rem;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.home-cat-card:hover .card-chevron {
+  transform: translateX(3px);
+  color: var(--primary-400);
 }
