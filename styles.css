@@ -880,6 +880,7 @@ body {
 
 .wiki-table-wrap {
   width: 100%;
+  margin-top: 1.5rem;
   overflow-x: auto;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-subtle);
@@ -1182,6 +1183,15 @@ body {
   color: #d8b4fe;
 }
 
+.alchemy-slot-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  object-fit: contain;
+  image-rendering: pixelated;
+  margin: 0.15rem 0;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45));
+}
+
 .alchemy-slot-item {
   font-size: 0.84rem;
   font-weight: 700;
@@ -1214,6 +1224,11 @@ body {
 
   .alchemy-slot-item {
     font-size: 0.76rem;
+  }
+
+  .alchemy-slot-icon {
+    width: 1.85rem;
+    height: 1.85rem;
   }
 
   .alchemy-slot-sub {

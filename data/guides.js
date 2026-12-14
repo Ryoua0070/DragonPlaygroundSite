@@ -64,10 +64,10 @@ window.GUIDE_DATA = [
             <button type="button" class="guide-card is-essential" data-card-id="clover-menu">
               <div>
                 <div class="card-top">
-                  <h4 class="card-title">네잎클로버 메뉴 &amp; 개인 가방</h4>
+                  <h4 class="card-title">네잎클로버 기본 조작 &amp; 프로필</h4>
                   <i data-lucide="chevron-right" class="icon-sm card-chevron"></i>
                 </div>
-                <p class="card-excerpt">서버의 모든 핵심 기능과 162칸 개인 가방, 유저 간 거래·송금을 여는 필수 아이템입니다.</p>
+                <p class="card-excerpt">서버의 모든 핵심 기능을 여는 네잎클로버 조작법과 프로필·스탯·아티팩트 메뉴 안내입니다.</p>
               </div>
               <div class="card-meta">
                 <span class="card-tag">콘텐츠</span>
@@ -157,22 +157,204 @@ window.GUIDE_DATA = [
         cards: [
           {
             id: "clover-menu",
-            title: "네잎클로버 메뉴 & 개인 가방",
-            excerpt: "서버의 모든 핵심 기능과 162칸 개인 가방, 유저 간 거래·송금을 여는 필수 아이템입니다.",
+            title: "네잎클로버 기본 조작 & 프로필",
+            excerpt: "서버의 모든 핵심 기능을 여는 네잎클로버 조작법과 프로필·스탯·아티팩트 메뉴 안내입니다.",
             essential: true,
-            readTime: "3분",
-            keywords: ["네잎클로버", "pa:clover", "가방", "개인 가방", "송금", "거래", "프로필", "TPA"],
+            readTime: "2분",
+            keywords: ["네잎클로버", "pa:clover", "메인 메뉴", "프로필", "티어", "아티팩트", "보너스 스탯", "퀘스트북"],
             content: `
               <div>
-                <h3>조작 방법</h3>
+                <h3>기본 조작 방법</h3>
                 <ul>
-                  <li><strong>우클릭</strong>: 메인 허브 메뉴 오픈 (프로필, 티어·EXP, 아티팩트 3슬롯, 직업 현황, 보너스 스탯, 퀘스트북, 마을, 홈/TPA)</li>
-                  <li><strong>쉬프트 + 우클릭</strong>: <strong>개인 가방(162칸)</strong> 바로 열기</li>
-                  <li><strong>다른 플레이어 우클릭</strong>: 상대방 프로필 확인, <strong>송금하기</strong>, <strong>거래하기</strong></li>
+                  <li><strong>우클릭</strong>: 네잎클로버 메인 메뉴 열기</li>
+                  <li><strong>쉬프트 + 우클릭</strong>: <strong>개인 가방</strong> 바로 열기</li>
+                  <li><strong>다른 플레이어 우클릭</strong>: 상대방 프로필 확인, 송금하기, 거래하기</li>
+                </ul>
+              </div>
+              <div>
+                <h3>메인 · 프로필 메뉴</h3>
+                <ul>
+                  <li><strong>내 프로필 & 티어</strong>: 현재 모험가 티어, 누적 EXP, 직업 현황을 한눈에 확인합니다.</li>
+                  <li><strong>아티팩트 슬롯</strong>: 아티팩트 3슬롯 장착 및 효과 확인이 가능합니다.</li>
+                  <li><strong>추가 능력 & 퀘스트북</strong>: 추가 능력 확인 및 퀘스트북으로 바로 이동할 수 있습니다.</li>
                 </ul>
               </div>
               <div class="tip-box">
-                <strong>팁:</strong> 네잎클로버(<code>pa:clover</code>)는 인벤토리에서 가장 자주 쓰는 허브 아이템이므로 핫바에 고정해 두는 것을 추천합니다.
+                <strong>팁:</strong> <strong>네잎클로버</strong>는 인벤토리에서 가장 자주 쓰는 메인 아이템이므로 <strong>핫바에 고정</strong>해 두는 것을 추천합니다.
+              </div>
+            `
+          },
+          {
+            id: "clover-bag",
+            title: "개인 가방",
+            excerpt: "어디서나 여는 개인 가방의 슬롯 확장과 업그레이드 가이드입니다.",
+            essential: true,
+            readTime: "3분",
+            keywords: ["가방", "개인 가방", "창고", "인벤토리", "업그레이드", "슬롯 확장", "165칸", "철", "금", "다이아", "에메랄드", "네더라이트", "사파이어", "루비", "오팔", "쉬프트 우클릭"],
+            content: `
+              <div>
+                <h3>개인 가방 이용 방법</h3>
+                <ul>
+                  <li><strong>빠른 열기</strong>: 네잎클로버를 들고 <strong>쉬프트 + 우클릭</strong>하면 즉시 열립니다.</li>
+                  <li><strong>메뉴에서 열기</strong>: 네잎클로버 메인 메뉴의 가방 아이콘을 클릭해도 이용할 수 있습니다.</li>
+                  <li><strong>보관 용량</strong>: 가방 슬롯 최대 <strong>3개</strong> × 최대 <strong>165칸</strong>까지 확장할 수 있습니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>가방 슬롯 확장 (최대 3개)</h3>
+                <p>기본적으로 1번 가방 슬롯이 해금되어 있으며, 골드를 사용해 2번·3번 가방 슬롯을 추가로 확장할 수 있습니다.</p>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>슬롯</th><th>해금 조건 / 비용</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>1번 가방</strong></td><td>기본 해금</td></tr>
+                      <tr><td><strong>2번 가방</strong></td><td>50,000 골드</td></tr>
+                      <tr><td><strong>3번 가방</strong></td><td>100,000 골드</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>가방 8단계 제작 &amp; 업그레이드</h3>
+                <p>가방 메뉴에서 골드와 광물·가죽을 소모해 단계별로 용량을 업그레이드할 수 있습니다. 업그레이드 시 기존 가방에 들어있던 아이템은 그대로 유지됩니다.</p>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>단계</th><th>등급</th><th>보관 칸수</th><th>필요 골드</th><th>필요 재료</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>1단계</strong></td><td>철</td><td>7칸</td><td>1,000 G</td><td>철 주괴 2개 + 가죽 4개</td></tr>
+                      <tr><td><strong>2단계</strong></td><td>금</td><td>14칸</td><td>3,000 G</td><td>금 주괴 2개 + 가죽 4개</td></tr>
+                      <tr><td><strong>3단계</strong></td><td>다이아</td><td>25칸</td><td>5,000 G</td><td>다이아몬드 2개 + 가죽 4개</td></tr>
+                      <tr><td><strong>4단계</strong></td><td>에메랄드</td><td>30칸</td><td>7,000 G</td><td>에메랄드 2개 + 가죽 4개</td></tr>
+                      <tr><td><strong>5단계</strong></td><td>네더라이트</td><td>60칸</td><td>10,000 G</td><td>네더라이트 주괴 1개 + 가죽 4개</td></tr>
+                      <tr><td><strong>6단계</strong></td><td>사파이어</td><td>90칸</td><td>20,000 G</td><td>사파이어 3개 + 가죽 4개</td></tr>
+                      <tr><td><strong>7단계</strong></td><td>루비</td><td>120칸</td><td>20,000 G</td><td>루비 3개 + 가죽 4개</td></tr>
+                      <tr><td><strong>8단계 (최대)</strong></td><td>오팔</td><td>165칸</td><td>20,000 G</td><td>오팔 3개 + 가죽 4개</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="tip-box">
+                <strong>팁:</strong> 채광·농사·레이드 중 인벤토리가 부족할 때 바로 아이템을 정리할 수 있습니다. 업그레이드는 가방 화면을 닫은 상태에서 진행해 주세요.
+              </div>
+            `
+          },
+          {
+            id: "clover-teleport",
+            title: "텔레포트 & 이동",
+            excerpt: "홈 지정 이동과 플레이어 간 TPA 요청·수락 기능을 안내합니다.",
+            essential: true,
+            readTime: "1분",
+            keywords: ["텔레포트", "이동", "홈", "홈 지정", "TPA", "워프"],
+            content: `
+              <div>
+                <h3>지원 이동 기능</h3>
+                <ul>
+                  <li><strong>홈 지정</strong>: 지정해 둔 포인트로 빠르게 이동할 수 있습니다.</li>
+                  <li><strong>TPA</strong>: 다른 플레이어에게 텔레포트를 요청하거나 요청을 수락해 합류할 수 있습니다.</li>
+                </ul>
+              </div>
+            `
+          },
+          {
+            id: "clover-village",
+            title: "마을 시스템",
+            excerpt: "마을 생성·가입, 마을 성장에 따른 영역 확장, 마을 상점 가이드입니다.",
+            essential: true,
+            readTime: "4분",
+            keywords: ["마을", "마을 생성", "마을 가입", "기부", "마을 레벨", "반경", "마을 상점", "플라이", "플라이 티켓", "자동 심기", "자심"],
+            content: `
+              <div>
+                <h3>마을 기본 이용 안내</h3>
+                <ul>
+                  <li><strong>마을 생성</strong>: 네잎클로버 메뉴에서 <strong>10,000 골드</strong>로 나만의 마을을 생성할 수 있습니다.</li>
+                  <li><strong>안전한 전용 차원</strong>: 마을 전용 차원에서 운영되며, 야생의 위험으로부터 안전하게 건축과 농사를 즐길 수 있습니다.</li>
+                  <li><strong>가입 · 방문 · 관리</strong>: 다른 마을에 가입 신청하거나 방문할 수 있으며, 마을장은 가입 승인·거절 및 마을 관리를 할 수 있습니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>마을 레벨 &amp; 누적 기부금</h3>
+                <p>마을원들이 골드를 기부하면 누적 기부금에 따라 마을 레벨이 오르며, 활동 가능한 마을 경계 반경이 넓어집니다.</p>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>마을 레벨</th><th>필요 누적 기부금</th><th>마을 경계 반경</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>Lv.1</strong></td><td>0 G</td><td>50 블록</td></tr>
+                      <tr><td><strong>Lv.2</strong></td><td>50,000 G</td><td>100 블록</td></tr>
+                      <tr><td><strong>Lv.3</strong></td><td>250,000 G</td><td>250 블록</td></tr>
+                      <tr><td><strong>Lv.4</strong></td><td>1,250,000 G</td><td>500 블록</td></tr>
+                      <tr><td><strong>Lv.5 (최대)</strong></td><td>6,250,000 G</td><td>1,000 블록</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                  <h3>마을 상점 — 플라이 티켓</h3>
+                  <p>소속된 마을 내에서 자유롭게 비행할 수 있는 시간을 적립합니다. (최대 <strong>72시간</strong>까지 누적 가능)</p>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                  
+                    <thead><tr><th>상품</th><th>가격</th><th>비고</th></tr></thead>
+                    <tbody>
+                      <tr><td>플라이 1시간</td><td>15,000 G</td><td>기본</td></tr>
+                      <tr><td>플라이 3시간</td><td>30,000 G</td><td>45,000 G → 30,000 G</td></tr>
+                      <tr><td>플라이 6시간</td><td>52,500 G</td><td>60,000 G → 52,500 G</td></tr>
+                      <tr><td>플라이 12시간</td><td>95,000 G</td><td>105,000 G → 95,000 G</td></tr>
+                      <tr><td>플라이 24시간</td><td>170,000 G</td><td>190,000 G → 170,000 G</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>마을 상점 — 자동 심기 티켓</h3>
+                <p>작물 수확 시 자동으로 다시 심어주는 횟수를 적립합니다. (최대 <strong>25,000회</strong>까지 누적 가능)</p>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>상품</th><th>가격</th></tr></thead>
+                    <tbody>
+                      <tr><td>자심 250회</td><td>10,000 G</td></tr>
+                      <tr><td>자심 500회</td><td>20,000 G</td></tr>
+                      <tr><td>자심 1,000회</td><td>35,000 G</td></tr>
+                      <tr><td>자심 5,000회</td><td>110,000 G</td></tr>
+                      <tr><td>자심 10,000회</td><td>200,000 G</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            `
+          },
+          {
+            id: "clover-social",
+            title: "유저 상호작용",
+            excerpt: "다른 플레이어를 네잎클로버로 우클릭해 프로필 확인, 송금, 안전 거래를 진행합니다.",
+            essential: false,
+            readTime: "2분",
+            keywords: ["송금", "거래", "트레이드", "프로필", "플레이어", "상호작용"],
+            content: `
+              <div>
+                <h3>플레이어 우클릭 메뉴</h3>
+                <p>네잎클로버를 든 상태로 <strong>다른 플레이어를 우클릭</strong>하면 상호작용 메뉴가 열립니다.</p>
+                <ul>
+                  <li><strong>프로필 확인</strong>: 상대방의 모험가 티어, 직업, 장착 아티팩트 등 정보를 확인할 수 있습니다.</li>
+                  <li><strong>송금하기</strong>: 상대방에게 보유 중인 골드를 직접 전달할 수 있습니다.</li>
+                  <li><strong>거래하기</strong>: 전용 거래 UI를 통해 안전하게 아이템과 재화를 교환할 수 있습니다.</li>
+                </ul>
+              </div>
+            `
+          },
+          {
+            id: "clover-settings",
+            title: "개인 설정",
+            excerpt: "착용 갑옷 외형 투명화, 실시간 장비 내구도 HUD 등 편의 설정을 관리합니다.",
+            essential: false,
+            readTime: "2분",
+            keywords: ["설정", "옵션", "갑옷 숨기기", "투명화", "내구도", "HUD"],
+            content: `
+              <div>
+                <h3>지원 편의 설정</h3>
+                <ul>
+                  <li><strong>갑옷 숨기기</strong>: 착용 중인 갑옷의 방어력과 능력치는 그대로 유지하면서 외형만 투명하게 숨길 수 있습니다.</li>
+                  <li><strong>내구도 HUD</strong>: 장착 중인 도구와 방어구의 남은 내구도를 화면에서 실시간으로 확인할 수 있습니다.</li>
+                </ul>
               </div>
             `
           },
@@ -187,10 +369,10 @@ window.GUIDE_DATA = [
               <div>
                 <h3>서버 재화 종류</h3>
                 <ul>
-                  <li><strong>골드 (Money)</strong>: 상점 거래, 티어 승급, 장비 강화·수리 등 기본 화폐</li>
-                  <li><strong>젬 (Gem)</strong>: 상위 티어 승급, 특수 상점 등에 사용하는 고급 재화</li>
-                  <li><strong>코인 (<code>pa:coin</code>)</strong>: 실물 화폐 아이템. 소원 분수대 투척 및 골드 환전 가능</li>
-                  <li><strong>카지노 칩</strong>: 1 / 5 / 10 / 50 / 100 단위 칩 (<code>/custom:casino</code> 차원 이용)</li>
+                  <li><strong>골드</strong>: 상점 거래, 티어 승급, 장비 강화·수리 등 기본 화폐</li>
+                  <li><strong>젬</strong>: 상위 티어 승급, 특수 상점 등에 사용하는 고급 재화</li>
+                  <li><strong>코인</strong>: 실물 화폐 아이템. 소원 분수대 투척 및 골드 환전 가능</li>
+                  <li><strong>카지노 칩</strong>: 1 / 5 / 10 / 50 / 100 단위 칩 </li>
                 </ul>
               </div>
               <div>
@@ -204,24 +386,6 @@ window.GUIDE_DATA = [
                     </tbody>
                   </table>
                 </div>
-              </div>
-            `
-          },
-          {
-            id: "utility-systems",
-            title: "마을 · 갑옷 숨기기 · 내구도 HUD",
-            excerpt: "마을 시스템, 착용 갑옷 투명화, 실시간 장비 내구도 HUD 등 편의 기능 모음입니다.",
-            essential: false,
-            readTime: "2분",
-            keywords: ["마을", "갑옷 숨기기", "내구도", "HUD", "카지노"],
-            content: `
-              <div>
-                <h3>지원 편의 기능</h3>
-                <ul>
-                  <li><strong>마을 시스템</strong>: 네잎클로버 메뉴에서 마을 생성/가입 및 이동 기능을 이용할 수 있습니다.</li>
-                  <li><strong>갑옷 숨기기</strong>: 착용 중인 갑옷의 능력치는 유지하면서 외형만 투명하게 숨길 수 있습니다.</li>
-                  <li><strong>내구도 HUD</strong>: 장착 중인 도구와 방어구의 남은 내구도를 화면에서 실시간으로 확인할 수 있습니다.</li>
-                </ul>
               </div>
             `
           }
@@ -259,7 +423,7 @@ window.GUIDE_DATA = [
                 </div>
               </div>
               <div class="tip-box">
-                <strong>최종 누적 보너스 (마스터 달성 시):</strong> 치명타 확률 <strong>+10%</strong>, 치명타 피해 <strong>+20%</strong>, 최대 체력 <strong>+12</strong>가 영구 적용됩니다.
+                <strong>최종 누적 보너스:</strong> 치명타 확률 <strong>+10%</strong>, 치명타 피해 <strong>+20%</strong>, 최대 체력 <strong>+12</strong>가 영구 적용됩니다.
               </div>
             `
           }
@@ -1414,24 +1578,29 @@ window.GUIDE_DATA = [
                 <div class="alchemy-cross-grid" aria-label="십자 5슬롯 마법진 재료 배치">
                   <div class="alchemy-slot is-required alchemy-slot-top">
                     <span class="alchemy-slot-pos">상단 · 필수</span>
+                    <img src="assets/materials/netherite_scrap.png" alt="네더라이트 파편" class="alchemy-slot-icon" />
                     <span class="alchemy-slot-item">네더라이트 파편 ×1</span>
                   </div>
                   <div class="alchemy-slot is-optional alchemy-slot-left">
                     <span class="alchemy-slot-pos">좌측 · 선택</span>
+                    <img src="assets/materials/enhanced_potion.png" alt="강화 물약" class="alchemy-slot-icon" />
                     <span class="alchemy-slot-item">강화 물약 0~2개</span>
                     <span class="alchemy-slot-sub">저격 확률 상승</span>
                   </div>
                   <div class="alchemy-slot is-required is-core alchemy-slot-center">
                     <span class="alchemy-slot-pos">중앙 · 필수</span>
+                    <img src="assets/materials/pa_prismatic_crystal.png" alt="오색빛 결정" class="alchemy-slot-icon" />
                     <span class="alchemy-slot-item">오색빛 결정 ×1</span>
                   </div>
                   <div class="alchemy-slot is-optional alchemy-slot-right">
                     <span class="alchemy-slot-pos">우측 · 선택</span>
+                    <img src="assets/materials/pa_condensed_echo_core.png" alt="응축된 메아리 핵" class="alchemy-slot-icon" />
                     <span class="alchemy-slot-item">응축된 메아리 핵 0~1개</span>
                     <span class="alchemy-slot-sub">미획득 가중치 ×3배</span>
                   </div>
                   <div class="alchemy-slot is-required alchemy-slot-bottom">
                     <span class="alchemy-slot-pos">하단 · 필수</span>
+                    <img src="assets/materials/amethyst_shard.png" alt="자수정 조각" class="alchemy-slot-icon" />
                     <span class="alchemy-slot-item">자수정 조각 ×4</span>
                   </div>
                 </div>
