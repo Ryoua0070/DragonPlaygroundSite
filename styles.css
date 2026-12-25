@@ -1366,3 +1366,51 @@ body {
   transform: translateX(3px);
   color: var(--primary-400);
 }
+
+/* Inline Hint Hover Tooltip */
+.hint-hover {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-left: 0.35rem;
+  padding: 0.1rem 0.48rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #fde68a;
+  background: rgba(250, 204, 21, 0.12);
+  border: 1px solid rgba(250, 204, 21, 0.35);
+  border-radius: 999px;
+  cursor: help;
+  vertical-align: middle;
+}
+
+.hint-hover-pop {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 8px);
+  transform: translateX(-50%);
+  width: min(320px, 82vw);
+  padding: 0.75rem 0.9rem;
+  font-size: 0.76rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #f5f5f5;
+  text-align: left;
+  background: rgba(20, 20, 24, 0.97);
+  border: 1px solid rgba(250, 204, 21, 0.35);
+  border-radius: 10px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.15s ease, visibility 0.15s ease;
+  z-index: 50;
+}
+
+.hint-hover:hover .hint-hover-pop,
+.hint-hover:focus .hint-hover-pop,
+.hint-hover:focus-within .hint-hover-pop {
+  opacity: 1;
+  visibility: visible;
+}

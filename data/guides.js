@@ -12,6 +12,16 @@ window.GUIDE_DATA = [
             <h3 class="subsection-title">카테고리 바로가기</h3>
           </div>
           <div class="home-cat-grid">
+            <button type="button" class="home-cat-card" data-jump-category="rules">
+              <div class="home-cat-icon"><i data-lucide="scroll-text" class="icon-md"></i></div>
+              <div class="home-cat-body">
+                <div class="home-cat-top">
+                  <span class="home-cat-title">규칙</span>
+                  <i data-lucide="chevron-right" class="icon-sm card-chevron"></i>
+                </div>
+                <p class="home-cat-desc">모두가 즐겁게 플레이하기 위한 익놀 서버 필수 이용 규칙 8가지 안내</p>
+              </div>
+            </button>
             <button type="button" class="home-cat-card" data-jump-category="contents">
               <div class="home-cat-icon"><i data-lucide="sparkles" class="icon-md"></i></div>
               <div class="home-cat-body">
@@ -90,7 +100,7 @@ window.GUIDE_DATA = [
             <button type="button" class="guide-card is-essential" data-card-id="daily-quests">
               <div>
                 <div class="card-top">
-                  <h4 class="card-title">일일 퀘스트 (확률 · 보상 · 전체 목록)</h4>
+                  <h4 class="card-title">일일 퀘스트</h4>
                   <i data-lucide="chevron-right" class="icon-sm card-chevron"></i>
                 </div>
                 <p class="card-excerpt">매일 자정(KST) 5개 지급! 모험가 티어별 성급(★) 등장 확률과 직업 레벨업 티켓 수급처입니다.</p>
@@ -129,7 +139,7 @@ window.GUIDE_DATA = [
             <button type="button" class="guide-card is-essential" data-card-id="end-raid">
               <div>
                 <div class="card-top">
-                  <h4 class="card-title">주간 엔드 레이드 (매주 일요일 20:00)</h4>
+                  <h4 class="card-title">주간 엔드 레이드</h4>
                   <i data-lucide="chevron-right" class="icon-sm card-chevron"></i>
                 </div>
                 <p class="card-excerpt">엔드 포탈 개방 시간, 웨이브·점프 패드 기믹과 드래곤 피해 기여 보상 조건입니다.</p>
@@ -144,6 +154,262 @@ window.GUIDE_DATA = [
       </div>
     `,
     subsections: []
+  },
+  {
+    id: "rules",
+    label: "규칙",
+    icon: "scroll-text",
+    description: "모두가 즐겁고 쾌적하게 플레이할 수 있도록 아래 규칙을 반드시 숙지하고 지켜주세요.",
+    subsections: [
+      {
+        title: "서버 규칙",
+        icon: "shield-alert",
+        cards: [
+          {
+            id: "rules-basic",
+            title: "기본 이용 규칙",
+            excerpt: "계정, 외부 프로그램, 테러, 공장 제작, 야생 건축, 버그 악용 등 서버 기본 이용 규칙입니다.",
+            essential: true,
+            readTime: "3분",
+            keywords: ["규칙", "부계정", "핵", "매크로", "엑스레이", "테러", "피해", "공장", "야생", "초기화", "투기", "버그", "악용", "제재"],
+            content: `
+              <div class="quote-box">
+                <strong>모두가 즐겁고 쾌적하게 플레이할 수 있도록 아래 규칙을 반드시 숙지하고 지켜주세요.</strong><br />
+                규칙을 읽지 않아 발생하는 불이익에 대해서는 책임지지 않습니다.
+              </div>
+              <div>
+                <h3>🚫 1. 부계정 사용 금지</h3>
+                <ul>
+                  <li><strong>1인 1계정</strong>이 원칙입니다.</li>
+                  <li>보상 중복 수령, 제재 회피 등을 목적으로 부계정을 생성하거나 접속하는 행위를 금지합니다.</li>
+                  <li>적발 시 초회 한에 부계정 제재, 이후 같은 문제가 반복될 시 모든 계정에 제재가 가해질 수 있습니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>💻 2. 외부 프로그램 사용 금지</h3>
+                <ul>
+                  <li>엑스레이(X-ray), 각종 핵 클라이언트, 오토 클릭, 매크로 등 <strong>공정한 플레이를 해치는 모든 비인가 프로그램</strong> 사용을 엄격히 금지합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>💣 3. 서버 테러 금지</h3>
+                <ul>
+                  <li>서버에 의도적으로 과부하(렉)를 유발하거나, 공용 구역 및 서버 시스템을 파괴·훼손하는 모든 테러 행위를 금지합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>🗣️ 4. 타 유저 피해 행위 금지</h3>
+                <ul>
+                  <li>욕설, 비방, 도배, 사기, 스토킹, 의도적인 플레이 방해(킬, 스틸 등) 등 다른 유저에게 불쾌감이나 피해를 주는 모든 행동을 금지합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>⚙️ 5. 공장(자동화 시설) 제작 금지</h3>
+                <ul>
+                  <li>서버 렉을 유발하거나 경제 밸런스를 해치는 대규모 레드스톤 회로, 몹 타워, 자동 수확기 등 <strong>모든 형태의 공장 제작</strong>을 금지합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>🏡 6. 야생 내 건축 주의</h3>
+                <ul>
+                  <li>야생 월드에 집이나 건축물을 짓는 것 자체는 가능하지만, <strong>야생은 주기적으로 초기화</strong>됩니다.</li>
+                  <li>초기화로 인해 발생하는 건축물 소실 및 아이템 분실 등 <strong>모든 피해는 복구 및 보상해 드리지 않으니</strong>, 안전한 건축은 지정된 구역(마을)을 이용해 주세요.</li>
+                  <li>초기화된 건축물과 아이템은 <strong>복구 불가</strong> 합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>🗑️ 7. 맵에 아이템 무단 투기 금지</h3>
+                <ul>
+                  <li>불필요한 아이템을 바닥에 대량으로 버려 서버 렉을 유발하거나 맵을 어지럽히는 행위를 금지합니다.</li>
+                  <li>필요 없는 아이템은 서버에 구비된 쓰레기통(또는 용암, 선인장 등)으로 처리해 주세요.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>🐛 8. 서버 버그 악용 금지</h3>
+                <ul>
+                  <li>아이템 복사, 시스템 허점 등 버그를 발견했을 때 악용하거나 타인에게 유포하는 행위를 금지합니다.</li>
+                  <li>버그 발견 시 즉시 <strong>관리자(서포트 채널 문의 또는 DM)</strong>에게 제보해 주세요.</li>
+                </ul>
+              </div>
+              <div class="tip-box">
+                ⚠️ <strong>위 규칙을 위반할 경우 사안에 따라 경고, 기간 정지 또는 영구 정지 처리될 수 있습니다.</strong>
+              </div>
+            `
+          },
+          {
+            id: "rules-chat",
+            title: "채팅 규칙",
+            excerpt: "공개 채팅, 분쟁 해결, 운영진 사칭, 광고 등 서버 내 채팅 에티켓 및 금지 사항입니다.",
+            essential: true,
+            readTime: "2분",
+            keywords: ["규칙", "채팅", "비속어", "욕설", "비하", "모욕", "조롱", "폭력", "선정", "정치", "분쟁", "귓속말", "사칭", "광고", "허위", "과장"],
+            content: `
+              <div class="quote-box">
+                <strong>서로를 배려하는 건강한 채팅 문화를 위해 아래 채팅 규칙을 반드시 지켜주세요.</strong>
+              </div>
+              <div>
+                <h3>🚫 1. 비속어 및 모욕 표현 금지</h3>
+                <ul>
+                  <li>비속어를 사용하거나 타인을 비하·모욕·조롱하는 표현을 금지합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>⛔ 2. 부적절한 표현 및 대화 금지</h3>
+                <ul>
+                  <li>폭력적·선정적·정치적 의미가 담긴 표현 사용을 금지합니다.</li>
+                  <li>제3자가 볼 수 있는 공개적인 장소에서 부적절한 이야기를 하는 행위를 금지합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>🤫 3. 분쟁 시 공개 채팅 자제</h3>
+                <ul>
+                  <li>유저 간 분쟁이 발생할 경우 반드시 공개 채팅이 아닌 <strong>당사자들 간의 귓속말</strong>로 해결해 주세요.</li>
+                  <li>분쟁 당사자가 아닌 <strong>제3자의 개입</strong>은 금지합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>🎭 4. 운영진 사칭 금지</h3>
+                <ul>
+                  <li>운영진을 사칭하거나 오해를 유발하는 언행을 엄격히 금지합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>📢 5. 허위 · 과장 광고 금지</h3>
+                <ul>
+                  <li>사실과 다른 내용의 허위 광고 또는 과장 광고 행위를 금지합니다.</li>
+                </ul>
+              </div>
+              <div class="tip-box">
+                ⚠️ <strong>위 규칙을 위반할 경우 사안에 따라 경고, 기간 정지 또는 영구 정지 처리될 수 있습니다.</strong>
+              </div>
+            `
+          },
+          {
+            id: "rules-nickname",
+            title: "닉네임 규칙",
+            excerpt: "혼동 유발, 사칭·유사 닉네임, 부적절하거나 불쾌감을 주는 닉네임 설정 금지 안내입니다.",
+            essential: true,
+            readTime: "1분",
+            keywords: ["규칙", "닉네임", "사칭", "유사 닉네임", "혼동", "선정", "정치", "사회", "비속어", "불쾌감"],
+            content: `
+              <div class="quote-box">
+                <strong>원활한 소통과 공정한 서버 이용을 위해 아래 닉네임 규칙을 반드시 지켜주세요.</strong>
+              </div>
+              <div>
+                <h3>🚫 1. 혼동을 줄 수 있는 닉네임 금지</h3>
+                <ul>
+                  <li>운영진이나 다른 유저에게 혼동을 줄 수 있는 닉네임 사용을 금지합니다.</li>
+                  <li>타인을 사칭하거나, 이미 선점된 닉네임을 일부 변형해 유사하게 설정하는 행위를 금지합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>⛔ 2. 부적절한 닉네임 금지</h3>
+                <ul>
+                  <li>선정적이거나 정치적·사회적 이슈가 있는 주제, 비속어가 포함된 닉네임 사용을 금지합니다.</li>
+                  <li>타인에게 불쾌감을 줄 수 있는 모든 닉네임 설정을 금지합니다.</li>
+                </ul>
+              </div>
+              <div class="tip-box">
+                ⚠️ <strong>위 규칙을 위반할 경우 사안에 따라 경고, 닉네임 강제 변경, 기간 정지 또는 영구 정지 처리될 수 있습니다.</strong>
+              </div>
+            `
+          },
+          {
+            id: "rules-gameplay",
+            title: "게임 플레이 규칙",
+            excerpt: "플레이 방해, 시야 가림, 스틸, 허위 신고, 버그·취약점 악용 금지 및 제보 안내입니다.",
+            essential: true,
+            readTime: "2분",
+            keywords: ["규칙", "게임 플레이", "플레이 방해", "시야", "스틸", "사냥", "가로채기", "허위 신고", "민원", "신고", "버그", "취약점", "제보"],
+            content: `
+              <div class="quote-box">
+                <strong>모든 유저가 공정하고 쾌적하게 게임을 즐길 수 있도록 아래 플레이 규칙을 반드시 지켜주세요.</strong>
+              </div>
+              <div>
+                <h3>🚫 1. 타 유저 플레이 방해 금지</h3>
+                <ul>
+                  <li>다른 유저의 플레이를 방해해 민원 및 신고가 접수되는 행위를 금지합니다.</li>
+                  <li>의도적으로 다른 유저의 시야를 가리는 행위를 금지합니다.</li>
+                  <li>타인이 사냥 중인 동물이나 몬스터를 가로채 처치하는 행위(스틸)를 금지합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>🚨 2. 허위 신고 금지</h3>
+                <ul>
+                  <li>허위로 본인 또는 다른 유저를 신고해 타인에게 혼란이나 피해를 주는 행위를 금지합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>🐛 3. 버그 및 취약점 악용 금지</h3>
+                <ul>
+                  <li>게임 내 버그 및 취약점을 이용해 플레이하는 행위를 엄격히 금지합니다.</li>
+                  <li>취약점을 발견한 경우 반드시 <strong>문의(서포트 채널 또는 DM)</strong>를 통해 제보해 주세요.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>⚖️ 4. 기타 피해 행위</h3>
+                <ul>
+                  <li>위 항목 외에도 서버와 유저에게 피해를 줄 수 있다고 판단되는 행위는 제재 대상이 될 수 있습니다.</li>
+                </ul>
+              </div>
+              <div class="tip-box">
+                ⚠️ <strong>위 규칙을 위반할 경우 사안에 따라 경고, 기간 정지 또는 영구 정지 처리될 수 있습니다.</strong>
+              </div>
+            `
+          },
+          {
+            id: "rules-trade",
+            title: "거래 규칙",
+            excerpt: "거래소 부적절 매물, 시세 조작·사재기, 현금 거래 금지 및 자진 신고·포상 기준 안내입니다.",
+            essential: true,
+            readTime: "4분",
+            keywords: ["규칙", "거래", "거래소", "사기", "이름 변경", "위장", "사재기", "시세 조작", "현금 거래", "현거래", "자진 신고", "포상", "위장 거래"],
+            content: `
+              <div class="quote-box">
+                <strong>건전하고 공정한 서버 경제와 거래 환경을 위해 아래 거래 규칙을 반드시 지켜주세요.</strong>
+              </div>
+              <div>
+                <h3>🚫 1. 거래소 부적절 매물 · 가격 판매 금지</h3>
+                <ul>
+                  <li>거래소에 혼란을 줄 수 있는 가격이나 아이템을 판매하는 행위를 금지합니다.</li>
+                  <li>업데이트로 변경되었거나 기간이 만료된 아이템 판매를 금지합니다.</li>
+                  <li>아이템 이름을 바꿔 다른 아이템인 것처럼 위장하거나, 타인이 사용할 수 없는 아이템을 판매하는 등 혼란 유발 행위를 금지합니다.</li>
+                  <li>그 외 운영진 검열 기준상 부적절하다고 판단되는 매물은 제재 및 삭제 대상이 될 수 있습니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>📉 2. 시세 조작 · 사재기 금지</h3>
+                <ul>
+                  <li>특정 아이템의 매물을 반복적 또는 대량으로 매입해 유통량을 줄인 뒤 높은 가격으로 재판매하는 등 <strong>시세 형성을 방해하는 사재기 행위</strong>를 금지합니다.</li>
+                  <li>단순히 물품을 낮은 가격에 구매한 뒤 높은 가격에 재판매하는 행위만으로는 사재기로 판단하지 않습니다.</li>
+                  <li>거래 화폐가 다른 경우, 해당 화폐의 평균 거래가를 대입해 판단합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>💸 3. 현금 거래(현거래) 엄격 금지</h3>
+                <ul>
+                  <li>인게임 내 재화·아이템을 실제 현금으로 사고팔거나 이를 유도하는 모든 현금 거래 행위를 금지합니다.
+                    <br /><span style="color:#a3a3a3;font-size:0.86rem;">• <strong>유도자</strong>: 현금 거래를 제안하거나 이를 위해 방을 개설·운영하는 자<br />• <strong>참여자</strong>: 현금 거래 제안에 응하거나 거래를 시도하는 자</span>
+                  </li>
+                  <li>현금 거래를 유도하기 위해 유도자 신분으로 위장해 거래를 시도하는 행위도 금지합니다. (위장 여부를 구분하기 어렵고 현금 거래 환경을 조성하기 때문입니다.)</li>
+                </ul>
+              </div>
+              <div>
+                <h3>🚨 4. 현금 거래 신고 · 자진 신고 · 보상</h3>
+                <ul>
+                  <li>현금 거래 정황을 발견한 경우 반드시 신고해 주세요. 이를 방관하거나 묵인하는 행위는 금지합니다.</li>
+                  <li>현금 거래 참여자가 거래 사실을 먼저 <strong>자진 신고</strong>해 상대방 신원이 확인되고 제재가 이루어진 경우, 자진 신고자는 제재에서 면제될 수 있습니다.</li>
+                  <li>현금 거래 신고자에게는 유도자 재산의 일정 부분을 보상으로 지급합니다. (단, 이미 정지 처리된 플레이어의 재산 등 상황에 따라 달라질 수 있습니다.)</li>
+                </ul>
+              </div>
+              <div class="tip-box">
+                ⚠️ <strong>위 규칙을 위반할 경우 사안에 따라 경고, 아이템·재화 회수, 기간 정지 또는 영구 정지 처리될 수 있습니다.</strong>
+              </div>
+            `
+          }
+        ]
+      }
+    ]
   },
   {
     id: "contents",
@@ -161,8 +427,9 @@ window.GUIDE_DATA = [
             excerpt: "서버의 모든 핵심 기능을 여는 네잎클로버 조작법과 프로필·스탯·아티팩트 메뉴 안내입니다.",
             essential: true,
             readTime: "2분",
-            keywords: ["네잎클로버", "pa:clover", "메인 메뉴", "프로필", "티어", "아티팩트", "보너스 스탯", "퀘스트북"],
+            keywords: ["네잎클로버", "메인 메뉴", "프로필", "티어", "아티팩트", "보너스 스탯", "퀘스트북"],
             content: `
+              <img src="assets/clover-menu.jpg" alt="네잎클로버 메인 메뉴 UI" style="width:100%;max-width:720px;display:block;margin:0 auto 1rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
               <div>
                 <h3>기본 조작 방법</h3>
                 <ul>
@@ -172,11 +439,23 @@ window.GUIDE_DATA = [
                 </ul>
               </div>
               <div>
-                <h3>메인 · 프로필 메뉴</h3>
+                <h3>메인 메뉴</h3>
                 <ul>
-                  <li><strong>내 프로필 & 티어</strong>: 현재 모험가 티어, 누적 EXP, 직업 현황을 한눈에 확인합니다.</li>
-                  <li><strong>아티팩트 슬롯</strong>: 아티팩트 3슬롯 장착 및 효과 확인이 가능합니다.</li>
-                  <li><strong>추가 능력 & 퀘스트북</strong>: 추가 능력 확인 및 퀘스트북으로 바로 이동할 수 있습니다.</li>
+                  <li><strong>내 정보</strong>: 내 프로필, 티어, 아티팩트, 직업 현황을 확인합니다.</li>
+                  <li><strong>기타 · 퀘스트 · 텔레포트 · 마을</strong>: 서버의 주요 편의 메뉴로 바로 이동할 수 있습니다.</li>
+                  <li><strong>우측 상단 아이콘</strong>: 우편함과 개인 설정을 열 수 있습니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>프로필 화면 구성</h3>
+                <img src="assets/clover-profile.jpg" alt="네잎클로버 프로필 UI" style="width:100%;max-width:720px;display:block;margin:0.6rem auto 0.9rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
+                <ul>
+                  <li><strong>왼쪽 직업 탭</strong>: 농사 · 채광 · 요리 · 연금술 등 각 직업의 현황을 바로 확인합니다.</li>
+                  <li><strong>플레이 타임 &amp; 캐릭터</strong>: 좌측 카드 상단에서 누적 플레이 타임을 확인할 수 있습니다.</li>
+                  <li><strong>닉네임 변경</strong>: 우측 상단 닉네임 옆 연필 아이콘을 눌러 닉네임을 변경할 수 있습니다.</li>
+                  <li><strong>모험가 티어 &amp; EXP</strong>: 현재 티어 아이콘과 다음 티어 승급까지 필요한 경험치 진행도를 표시합니다.</li>
+                  <li><strong>아티팩트 슬롯 (최대 3개)</strong>: 장착 중인 아티팩트와 각인 단계(★)를 확인하고, 슬롯을 눌러 장착·각인하거나 <strong>전체 해제</strong>할 수 있습니다.</li>
+                  <li><strong>추가 옵션</strong>: 현재 적용 중인 <strong>최대 체력 · 치명타 확률 · 치명타 피해</strong> 보너스 스탯을 한눈에 확인합니다.</li>
                 </ul>
               </div>
               <div class="tip-box">
@@ -190,8 +469,9 @@ window.GUIDE_DATA = [
             excerpt: "어디서나 여는 개인 가방의 슬롯 확장과 업그레이드 가이드입니다.",
             essential: true,
             readTime: "3분",
-            keywords: ["가방", "개인 가방", "창고", "인벤토리", "업그레이드", "슬롯 확장", "165칸", "철", "금", "다이아", "에메랄드", "네더라이트", "사파이어", "루비", "오팔", "쉬프트 우클릭"],
+            keywords: ["가방", "개인 가방", "창고", "인벤토리", "업그레이드", "슬롯 확장", "가방 확장권", "도감", "165칸", "철", "금", "다이아", "에메랄드", "네더라이트", "사파이어", "루비", "오팔", "쉬프트 우클릭"],
             content: `
+              <img src="assets/personal-bag.png" alt="개인 가방 UI" style="width:100%;max-width:520px;display:block;margin:0 auto 1rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
               <div>
                 <h3>개인 가방 이용 방법</h3>
                 <ul>
@@ -202,14 +482,15 @@ window.GUIDE_DATA = [
               </div>
               <div>
                 <h3>가방 슬롯 확장 (최대 3개)</h3>
-                <p>기본적으로 1번 가방 슬롯이 해금되어 있으며, 골드를 사용해 2번·3번 가방 슬롯을 추가로 확장할 수 있습니다.</p>
+                <img src="assets/bag-select.png" alt="가방 선택 및 슬롯 확장 UI" style="width:100%;max-width:720px;display:block;margin:0.6rem auto 0.9rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
+                <p>기본적으로 1번 가방 슬롯이 해금되어 있으며, <strong>가방 확장권</strong>을 사용해 2번·3번 가방 슬롯을 추가로 확장할 수 있습니다.</p>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
-                    <thead><tr><th>슬롯</th><th>해금 조건 / 비용</th></tr></thead>
+                    <thead><tr><th>슬롯</th><th>해금 조건 / 획득처</th></tr></thead>
                     <tbody>
                       <tr><td><strong>1번 가방</strong></td><td>기본 해금</td></tr>
-                      <tr><td><strong>2번 가방</strong></td><td>50,000 골드</td></tr>
-                      <tr><td><strong>3번 가방</strong></td><td>100,000 골드</td></tr>
+                      <tr><td><strong>2번 가방</strong></td><td><strong>가방 확장권 1개</strong> (도감 네더·요리 테마 완성 보상)</td></tr>
+                      <tr><td><strong>3번 가방</strong></td><td><strong>가방 확장권 1개</strong> (도감 네더·요리 테마 완성 보상)</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -241,17 +522,23 @@ window.GUIDE_DATA = [
           {
             id: "clover-teleport",
             title: "텔레포트 & 이동",
-            excerpt: "홈 지정 이동과 플레이어 간 TPA 요청·수락 기능을 안내합니다.",
+            excerpt: "야생 랜덤 TP, 홈 1~3 지정 이동, 마을·광장 TP와 플레이어 간 TPA 기능을 안내합니다.",
             essential: true,
-            readTime: "1분",
-            keywords: ["텔레포트", "이동", "홈", "홈 지정", "TPA", "워프"],
+            readTime: "2분",
+            keywords: ["텔레포트", "이동", "홈", "홈 지정", "Home 1", "Home 2", "Home 3", "야생 랜덤 TP", "마을 TP", "광장 TP", "TPA", "워프", "마르코"],
             content: `
+              <img src="assets/tp-menu.png" alt="텔레포트 UI" style="width:100%;max-width:720px;display:block;margin:0 auto 1rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
               <div>
                 <h3>지원 이동 기능</h3>
                 <ul>
-                  <li><strong>홈 지정</strong>: 지정해 둔 포인트로 빠르게 이동할 수 있습니다.</li>
+                  <li><strong>야생 랜덤 TP</strong>: 안전한 야생 좌표로 무작위 이동합니다. (카운트다운 중 이동 시 취소)</li>
+                  <li><strong>홈 지정 (Home 1 ~ 3)</strong>: 지정해 둔 포인트로 빠르게 이동할 수 있습니다. (Home 2: 브론즈 승급 해금 · Home 3: 골드 승급 해금)</li>
+                  <li><strong>마을 TP / 광장 TP</strong>: 소속 마을이나 광장으로 즉시 이동합니다.</li>
                   <li><strong>TPA</strong>: 다른 플레이어에게 텔레포트를 요청하거나 요청을 수락해 합류할 수 있습니다.</li>
                 </ul>
+              </div>
+              <div class="tip-box">
+                <strong>팁:</strong> 네잎클로버 메뉴뿐 아니라 <strong>마르코 NPC</strong>를 통해서도 텔레포트 메뉴를 열 수 있습니다.
               </div>
             `
           },
@@ -265,6 +552,7 @@ window.GUIDE_DATA = [
             content: `
               <div>
                 <h3>마을 기본 이용 안내</h3>
+                <img src="assets/village-join.png" alt="마을 생성 및 가입 UI" style="width:100%;max-width:720px;display:block;margin:0.6rem auto 0.9rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
                 <ul>
                   <li><strong>마을 생성</strong>: 네잎클로버 메뉴에서 <strong>10,000 골드</strong>로 나만의 마을을 생성할 수 있습니다.</li>
                   <li><strong>안전한 전용 차원</strong>: 마을 전용 차원에서 운영되며, 야생의 위험으로부터 안전하게 건축과 농사를 즐길 수 있습니다.</li>
@@ -273,6 +561,7 @@ window.GUIDE_DATA = [
               </div>
               <div>
                 <h3>마을 레벨 &amp; 누적 기부금</h3>
+                <img src="assets/village-main.png" alt="마을 정보 및 기부 UI" style="width:100%;max-width:720px;display:block;margin:0.6rem auto 0.9rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
                 <p>마을원들이 골드를 기부하면 누적 기부금에 따라 마을 레벨이 오르며, 활동 가능한 마을 경계 반경이 넓어집니다.</p>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
@@ -344,16 +633,49 @@ window.GUIDE_DATA = [
           {
             id: "clover-settings",
             title: "개인 설정",
-            excerpt: "착용 갑옷 외형 투명화, 실시간 장비 내구도 HUD 등 편의 설정을 관리합니다.",
+            excerpt: "야간투시, 배경음악(BGM), 갑옷 숨기기, 내구도 HUD, UI 텍스트 보정 등 편의 설정을 관리합니다.",
             essential: false,
             readTime: "2분",
-            keywords: ["설정", "옵션", "갑옷 숨기기", "투명화", "내구도", "HUD"],
+            keywords: ["설정", "옵션", "야간투시", "배경음악", "BGM", "TPA 차단", "송금 차단", "갑옷 숨기기", "투명화", "내구도", "HUD", "UI 텍스트 보정", "리딤코드"],
             content: `
+              <img src="assets/settings.png" alt="서버 환경 설정 UI" style="width:100%;max-width:720px;display:block;margin:0 auto 1rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
               <div>
                 <h3>지원 편의 설정</h3>
                 <ul>
-                  <li><strong>갑옷 숨기기</strong>: 착용 중인 갑옷의 방어력과 능력치는 그대로 유지하면서 외형만 투명하게 숨길 수 있습니다.</li>
-                  <li><strong>내구도 HUD</strong>: 장착 중인 도구와 방어구의 남은 내구도를 화면에서 실시간으로 확인할 수 있습니다.</li>
+                  <li><strong>야간투시</strong>: 야간투시 효과를 자유롭게 켜거나 끌 수 있습니다.</li>
+                  <li><strong>배경음악 (BGM)</strong>: 광장·야생·마을 등 차원별 전용 배경음악을 켜거나 끌 수 있습니다.</li>
+                  <li><strong>TPA 받지않기 / 송금 받지않기</strong>: 다른 플레이어의 TPA 요청이나 송금 수신을 차단할 수 있습니다.</li>
+                  <li><strong>갑옷 숨기기</strong>: 착용 중인 갑옷의 방어력과 내구도는 유지하면서 외형만 투명하게 숨깁니다.</li>
+                  <li><strong>갑옷 내구도 표시 (HUD)</strong>: 장착 중인 장비와 방어구의 남은 내구도를 화면에서 실시간으로 확인합니다.</li>
+                  <li><strong>UI 텍스트 보정</strong>: 화면 환경에 맞게 UI 배율을 <strong>기본 / 크게 / 작게</strong>로 조절할 수 있습니다.</li>
+                  <li><strong>리딤코드</strong>: 이벤트·보상 코드를 입력해 아이템을 수령할 수 있습니다.</li>
+                </ul>
+              </div>
+            `
+          },
+          {
+            id: "mail-attendance",
+            title: "우편함 & 출석부",
+            excerpt: "네잎클로버 우편함 보상 수령 방법과 매일 자정 초기화되는 출석부 안내입니다.",
+            essential: false,
+            readTime: "2분",
+            keywords: ["우편함", "우편", "보상", "출석", "출석부", "일일 출석", "알림"],
+            content: `
+              <div>
+                <h3>우편함</h3>
+                <img src="assets/mail.jpg" alt="우편함 UI" style="width:100%;max-width:720px;display:block;margin:0.6rem auto 0.9rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
+                <ul>
+                  <li>네잎클로버 메뉴에서 우편함을 열어 공지·이벤트·전체 발송 우편과 첨부 보상을 수령할 수 있습니다.</li>
+                  <li>최대 <strong>12통</strong>까지 보관되며, 오프라인 중 발송된 우편도 다음 접속 시 자동으로 도착합니다.</li>
+                  <li>우편 도착 알림은 튜토리얼 야생 일일 퀘스트 구간부터 활성화됩니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>출석부</h3>
+                <img src="assets/attendance.png" alt="주간 출석 보상 UI" style="width:100%;max-width:720px;display:block;margin:0.6rem auto 0.9rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
+                <ul>
+                  <li><strong>열기</strong>: <code>/출석</code> 명령어 사용 또는 네잎클로버 메뉴 접속 시 확인</li>
+                  <li>매일 자정(KST) 초기화되며, 일차별 출석 보상을 받을 수 있습니다.</li>
                 </ul>
               </div>
             `
@@ -361,10 +683,10 @@ window.GUIDE_DATA = [
           {
             id: "currency-exchange",
             title: "재화 종류 & 환전소",
-            excerpt: "골드, 젬, 코인, 카지노 칩의 용도와 릴리 NPC 환전 비율을 안내합니다.",
+            excerpt: "골드, 젬, 코인, 황금 클로버의 용도와 릴리 NPC 환전 비율을 안내합니다.",
             essential: true,
             readTime: "3분",
-            keywords: ["골드", "젬", "코인", "환전", "릴리", "카지노", "칩"],
+            keywords: ["골드", "젬", "코인", "황금 클로버", "클로버 잎사귀", "환전", "릴리"],
             content: `
               <div>
                 <h3>서버 재화 종류</h3>
@@ -372,17 +694,77 @@ window.GUIDE_DATA = [
                   <li><strong>골드</strong>: 상점 거래, 티어 승급, 장비 강화·수리 등 기본 화폐</li>
                   <li><strong>젬</strong>: 상위 티어 승급, 특수 상점 등에 사용하는 고급 재화</li>
                   <li><strong>코인</strong>: 실물 화폐 아이템. 소원 분수대 투척 및 골드 환전 가능</li>
-                  <li><strong>카지노 칩</strong>: 1 / 5 / 10 / 50 / 100 단위 칩 </li>
+                  <li><strong>황금 클로버</strong>: 마르코의 <strong>일일 무역선</strong> 납품 보상으로 획득. 희귀 물품 상점 전용 재화</li>
+                  <li><strong>클로버 잎사귀</strong>: 가챠 교환 상점에서 사용하는 쿠폰 아이템</li>
                 </ul>
               </div>
               <div>
                 <h3>릴리 NPC 환전 비율</h3>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
-                    <thead><tr><th>구분</th><th>교환 비율</th></tr></thead>
+                    <thead><tr><th>구분</th><th>교환 비율</th><th>비고</th></tr></thead>
                     <tbody>
-                      <tr><td>코인 ↔ 골드</td><td>코인 1개 ↔ 1,000 골드</td></tr>
-                      <tr><td>젬 → 골드</td><td>젬 10개 → 1,000 골드</td></tr>
+                      <tr><td>코인 ↔ 골드</td><td>코인 1개 ↔ 1,000 골드</td><td>1회 / 10회 / 전부 / 직접 입력</td></tr>
+                      <tr><td>젬 → 골드</td><td>젬 10개 → 1,000 골드</td><td>1회 / 10회 / 전부 / 직접 입력</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            `
+          }
+        ]
+      },
+      {
+        title: "도감 시스템",
+        icon: "book-open",
+        cards: [
+          {
+            id: "personal-codex",
+            title: "개인 도감",
+            excerpt: "오버월드·네더·요리·스페셜 4대 테마 295종을 수집해 전설 겉날개 스킨과 가방 확장권을 획득하세요.",
+            essential: true,
+            readTime: "3분",
+            keywords: ["도감", "개인 도감", "수집", "오버월드", "네더", "요리", "스페셜", "로즈 선셋", "푸른 달빛", "가방 확장권", "보상"],
+            content: `
+              <img src="assets/codex.jpg" alt="개인 도감 UI" style="width:100%;max-width:720px;display:block;margin:0 auto 1rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
+              <div>
+                <h3>도감 이용 방법</h3>
+                <ul>
+                  <li>도감을 실행하면 앞쪽이 트인 공간에 <strong>3D 도감 책</strong>이 펼쳐집니다. (소유자가 4칸 이상 멀어지면 자동 소멸)</li>
+                  <li>4개 테마별 목표 수량의 아이템을 등록해 수집을 진행하며, 테마를 100% 완성하면 전용 보상을 받습니다.</li>
+                  <li>각 테마를 100% 완성하고 보상을 수령하려면 인벤토리에 빈 공간을 <strong>1칸 이상</strong> 비워 두어야 합니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>테마별 구성 &amp; 완성 보상</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>테마</th><th>총 항목 수</th><th>세부 카테고리</th><th>완성 보상</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <td><strong>오버월드</strong></td>
+                        <td><strong>127종</strong></td>
+                        <td>나무(10), 광물(30), 흙(5), 일반 작물(18), 몬스터(5), 동물(18), 음식(17), 꽃(24)</td>
+                        <td>전설 겉날개 스킨 <strong>[로즈 선셋]</strong></td>
+                      </tr>
+                      <tr>
+                        <td><strong>네더</strong></td>
+                        <td><strong>15종</strong></td>
+                        <td>광물(2), 식물(10), 몬스터(3)</td>
+                        <td><strong>가방 확장권 1개</strong></td>
+                      </tr>
+                      <tr>
+                        <td><strong>요리</strong></td>
+                        <td><strong>90종</strong></td>
+                        <td>파머스 작물(6), 그릇 요리(29), 고기·생선(14), 파이·잔치(9), 샌드위치·일식(12), 디저트·음료(13), 재료·간편식(7)</td>
+                        <td><strong>가방 확장권 1개</strong></td>
+                      </tr>
+                      <tr>
+                        <td><strong>스페셜</strong></td>
+                        <td><strong>63종</strong></td>
+                        <td>머리(5), 염료(16), 음반(23), 형판(19)</td>
+                        <td>전설 겉날개 스킨 <strong>[푸른 달빛]</strong></td>
+                      </tr>
                     </tbody>
                   </table>
                 </div>
@@ -404,6 +786,45 @@ window.GUIDE_DATA = [
             keywords: ["티어", "새싹", "나무", "브론즈", "실버", "골드", "다이아", "마스터", "시험의 인장", "치명타", "최대 체력"],
             content: `
               <div>
+                <h3>티어 성장 단계</h3>
+                <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0.45rem;margin:0.75rem 0 1.25rem;padding:1rem;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;">
+                  <div style="display:flex;flex-direction:column;align-items:center;gap:0.25rem;min-width:56px;">
+                    <img src="assets/tiers/TierIcon1.png" alt="새싹" style="width:40px;height:40px;image-rendering:pixelated;" />
+                    <span style="font-size:0.75rem;color:#d4d4d4;font-weight:600;">새싹</span>
+                  </div>
+                  <span style="color:#666;font-size:0.85rem;">›</span>
+                  <div style="display:flex;flex-direction:column;align-items:center;gap:0.25rem;min-width:56px;">
+                    <img src="assets/tiers/TierIcon2.png" alt="나무" style="width:40px;height:40px;image-rendering:pixelated;" />
+                    <span style="font-size:0.75rem;color:#d4d4d4;font-weight:600;">나무</span>
+                  </div>
+                  <span style="color:#666;font-size:0.85rem;">›</span>
+                  <div style="display:flex;flex-direction:column;align-items:center;gap:0.25rem;min-width:56px;">
+                    <img src="assets/tiers/TierIcon3.png" alt="브론즈" style="width:40px;height:40px;image-rendering:pixelated;" />
+                    <span style="font-size:0.75rem;color:#d4d4d4;font-weight:600;">브론즈</span>
+                  </div>
+                  <span style="color:#666;font-size:0.85rem;">›</span>
+                  <div style="display:flex;flex-direction:column;align-items:center;gap:0.25rem;min-width:56px;">
+                    <img src="assets/tiers/TierIcon4.png" alt="실버" style="width:40px;height:40px;image-rendering:pixelated;" />
+                    <span style="font-size:0.75rem;color:#d4d4d4;font-weight:600;">실버</span>
+                  </div>
+                  <span style="color:#666;font-size:0.85rem;">›</span>
+                  <div style="display:flex;flex-direction:column;align-items:center;gap:0.25rem;min-width:56px;">
+                    <img src="assets/tiers/TierIcon5.png" alt="골드" style="width:40px;height:40px;image-rendering:pixelated;" />
+                    <span style="font-size:0.75rem;color:#facc15;font-weight:600;">골드</span>
+                  </div>
+                  <span style="color:#666;font-size:0.85rem;">›</span>
+                  <div style="display:flex;flex-direction:column;align-items:center;gap:0.25rem;min-width:56px;">
+                    <img src="assets/tiers/TierIcon6.png" alt="다이아" style="width:40px;height:40px;image-rendering:pixelated;" />
+                    <span style="font-size:0.75rem;color:#38bdf8;font-weight:600;">다이아</span>
+                  </div>
+                  <span style="color:#666;font-size:0.85rem;">›</span>
+                  <div style="display:flex;flex-direction:column;align-items:center;gap:0.25rem;min-width:56px;">
+                    <img src="assets/tiers/TierIcon7.png" alt="마스터" style="width:40px;height:40px;image-rendering:pixelated;" />
+                    <span style="font-size:0.75rem;color:#e879f9;font-weight:700;">마스터</span>
+                  </div>
+                </div>
+              </div>
+              <div>
                 <h3>티어별 승급 조건 및 보상</h3>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
@@ -411,19 +832,105 @@ window.GUIDE_DATA = [
                       <tr><th>티어</th><th>요구 EXP</th><th>요구 재화 / 조건</th><th>영구 보너스 & 보상</th></tr>
                     </thead>
                     <tbody>
-                      <tr><td><strong>1. 새싹</strong></td><td>-</td><td>기본 시작</td><td>-</td></tr>
-                      <tr><td><strong>2. 나무</strong></td><td>500</td><td>5,000 G + 튜토리얼 완료</td><td>치명타 확률 +5%, 직업 해금 티켓 2장</td></tr>
-                      <tr><td><strong>3. 브론즈</strong></td><td>5,000</td><td>10,000 G + 초급 시험의 인장</td><td>최대 체력 영구 +4</td></tr>
-                      <tr><td><strong>4. 실버</strong></td><td>10,000</td><td>150,000 G + 10 젬</td><td>치명타 피해 +10%</td></tr>
-                      <tr><td><strong>5. 골드</strong></td><td>30,000</td><td>500,000 G + 25 젬 + 중급 시험의 인장</td><td>최대 체력 영구 +4</td></tr>
-                      <tr><td><strong>6. 다이아</strong></td><td>50,000</td><td>1,000,000 G + 50 젬</td><td>치명타 확률 +5%, 치명타 피해 +10%</td></tr>
-                      <tr><td><strong>7. 마스터</strong></td><td>100,000</td><td>5,000,000 G + 500 젬 + 상급 시험의 인장</td><td>최대 체력 영구 +4</td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon1.png" alt="새싹" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>1. 새싹</strong></div></td><td>-</td><td>기본 시작</td><td>-</td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon2.png" alt="나무" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>2. 나무</strong></div></td><td>500</td><td>5,000 G + 튜토리얼 완료</td><td>치명타 확률 +5%, 직업 해금 티켓 2장</td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon3.png" alt="브론즈" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>3. 브론즈</strong></div></td><td>5,000</td><td>10,000 G + 초급 시험의 인장</td><td>최대 체력 영구 +4, <strong>Home 2 해금</strong></td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon4.png" alt="실버" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>4. 실버</strong></div></td><td>10,000</td><td>150,000 G + 10 젬</td><td>치명타 피해 +10%</td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon5.png" alt="골드" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>5. 골드</strong></div></td><td>30,000</td><td>500,000 G + 25 젬 + 중급 시험의 인장</td><td>최대 체력 영구 +4, <strong>Home 3 해금</strong></td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon6.png" alt="다이아" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>6. 다이아</strong></div></td><td>50,000</td><td>1,000,000 G + 50 젬</td><td>치명타 확률 +5%, 치명타 피해 +10%</td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon7.png" alt="마스터" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>7. 마스터</strong></div></td><td>100,000</td><td>5,000,000 G + 500 젬 + 상급 시험의 인장</td><td>최대 체력 영구 +4</td></tr>
                     </tbody>
                   </table>
                 </div>
               </div>
               <div class="tip-box">
                 <strong>최종 누적 보너스:</strong> 치명타 확률 <strong>+10%</strong>, 치명타 피해 <strong>+20%</strong>, 최대 체력 <strong>+12</strong>가 영구 적용됩니다.
+              </div>
+              <div>
+                <h3>시험의 인장 제작법 (작업대)</h3>
+                <p style="margin-bottom:0.85rem;color:#a3a3a3;font-size:0.86rem;">브론즈·골드·마스터 승급에 필요한 시험의 인장 3종은 모두 <strong>작업대</strong>에서 아래 조합으로 제작합니다.</p>
+                <div style="display:flex;flex-direction:column;gap:0.9rem;">
+                  <div style="padding:1rem;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:12px;">
+                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.75rem;">
+                      <img src="assets/seals/pa_trial_seal_beginner.png" alt="초급 시험의 인장" style="width:28px;height:28px;image-rendering:pixelated;" />
+                      <strong style="font-size:0.98rem;">초급 시험의 인장</strong>
+                      <span style="font-size:0.76rem;color:#a3a3a3;">· 브론즈 티어 승급용</span>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;">
+                      <div style="display:grid;grid-template-columns:repeat(3,56px);gap:4px;padding:6px;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.14);border-radius:8px;">
+                        <div title="참나무 원목" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/log_oak_3d.png" alt="참나무 원목" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="철 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/iron_block_3d.png" alt="철 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="참나무 원목" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/log_oak_3d.png" alt="참나무 원목" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="철 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/iron_block_3d.png" alt="철 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="위더 스켈레톤 해골" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/wither_skeleton_skull_3d.png" alt="위더 스켈레톤 해골" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="철 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/iron_block_3d.png" alt="철 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="참나무 원목" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/log_oak_3d.png" alt="참나무 원목" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="철 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/iron_block_3d.png" alt="철 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="참나무 원목" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/log_oak_3d.png" alt="참나무 원목" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                      </div>
+                      <span style="font-size:1.3rem;color:#a3a3a3;">→</span>
+                      <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;padding:0.65rem 0.9rem;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.18);border-radius:8px;min-width:96px;">
+                        <img src="assets/seals/pa_trial_seal_beginner.png" alt="초급 시험의 인장" style="width:44px;height:44px;image-rendering:pixelated;" />
+                        <span style="font-size:0.72rem;color:#f5f5f5;font-weight:600;">초급 인장 ×1</span>
+                      </div>
+                    </div>
+                    <p style="margin:0.65rem 0 0;font-size:0.82rem;color:#c4c4c4;">재료 합계: 참나무 원목 <strong>4개</strong> · 철 블록 <strong>4개</strong> · 위더 스켈레톤 해골 <strong>1개</strong></p>
+                  </div>
+
+                  <div style="padding:1rem;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:12px;">
+                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.75rem;">
+                      <img src="assets/seals/pa_trial_seal_intermediate.png" alt="중급 시험의 인장" style="width:28px;height:28px;image-rendering:pixelated;" />
+                      <strong style="font-size:0.98rem;">중급 시험의 인장</strong>
+                      <span style="font-size:0.76rem;color:#a3a3a3;">· 골드 티어 승급용</span>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;">
+                      <div style="display:grid;grid-template-columns:repeat(3,56px);gap:4px;padding:6px;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.14);border-radius:8px;">
+                        <div title="메아리 조각" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/echo_shard.png" alt="메아리 조각" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="다이아몬드 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/diamond_block_3d.png" alt="다이아몬드 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="메아리 조각" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/echo_shard.png" alt="메아리 조각" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="다이아몬드 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/diamond_block_3d.png" alt="다이아몬드 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="네더의 별" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/nether_star.png" alt="네더의 별" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="다이아몬드 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/diamond_block_3d.png" alt="다이아몬드 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="메아리 조각" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/echo_shard.png" alt="메아리 조각" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="다이아몬드 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/diamond_block_3d.png" alt="다이아몬드 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="메아리 조각" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/echo_shard.png" alt="메아리 조각" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                      </div>
+                      <span style="font-size:1.3rem;color:#a3a3a3;">→</span>
+                      <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;padding:0.65rem 0.9rem;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.18);border-radius:8px;min-width:96px;">
+                        <img src="assets/seals/pa_trial_seal_intermediate.png" alt="중급 시험의 인장" style="width:44px;height:44px;image-rendering:pixelated;" />
+                        <span style="font-size:0.72rem;color:#f5f5f5;font-weight:600;">중급 인장 ×1</span>
+                      </div>
+                    </div>
+                    <p style="margin:0.65rem 0 0;font-size:0.82rem;color:#c4c4c4;">재료 합계: 메아리 조각 <strong>4개</strong> · 다이아몬드 블록 <strong>4개</strong> · 네더의 별 <strong>1개</strong></p>
+                  </div>
+
+                  <div style="padding:1rem;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:12px;">
+                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.75rem;">
+                      <img src="assets/seals/pa_trial_seal_advanced.png" alt="상급 시험의 인장" style="width:28px;height:28px;image-rendering:pixelated;" />
+                      <strong style="font-size:0.98rem;">상급 시험의 인장</strong>
+                      <span style="font-size:0.76rem;color:#a3a3a3;">· 마스터 티어 승급용</span>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;">
+                      <div style="display:grid;grid-template-columns:repeat(3,56px);gap:4px;padding:6px;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.14);border-radius:8px;">
+                        <div title="에메랄드" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/emerald.png" alt="에메랄드" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="네더라이트 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/netherite_block_3d.png" alt="네더라이트 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="에메랄드" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/emerald.png" alt="에메랄드" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="네더라이트 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/netherite_block_3d.png" alt="네더라이트 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="드래곤 알" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/dragon_egg_3d.png" alt="드래곤 알" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="네더라이트 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/netherite_block_3d.png" alt="네더라이트 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="에메랄드" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/emerald.png" alt="에메랄드" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="네더라이트 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/netherite_block_3d.png" alt="네더라이트 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="에메랄드" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/emerald.png" alt="에메랄드" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                      </div>
+                      <span style="font-size:1.3rem;color:#a3a3a3;">→</span>
+                      <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;padding:0.65rem 0.9rem;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.18);border-radius:8px;min-width:96px;">
+                        <img src="assets/seals/pa_trial_seal_advanced.png" alt="상급 시험의 인장" style="width:44px;height:44px;image-rendering:pixelated;" />
+                        <span style="font-size:0.72rem;color:#f5f5f5;font-weight:600;">상급 인장 ×1</span>
+                      </div>
+                    </div>
+                    <p style="margin:0.65rem 0 0;font-size:0.82rem;color:#c4c4c4;">재료 합계: 에메랄드 <strong>4개</strong> · 네더라이트 블록 <strong>4개</strong> · 드래곤 알 <strong>1개</strong></p>
+                  </div>
+                </div>
               </div>
             `
           }
@@ -462,37 +969,244 @@ window.GUIDE_DATA = [
           {
             id: "special-items",
             title: "특수 기능 아이템 & 재료",
-            excerpt: "충전형 무제한 폭죽, 비행권, 부유석, 엔드 재료 등 서버 전용 특수 아이템 목록입니다.",
+            excerpt: "충전형 무제한 폭죽, 겉날개, 비행석, 오색빛 결정, 용의 심장 등 특수 아이템의 제작법과 획득처입니다.",
             essential: false,
-            readTime: "3분",
-            keywords: ["무제한 폭죽", "비행권", "부유석", "비행석 파편", "프리즘 수정", "바람 수정", "엔더 깃털", "엔드 캡슐"],
+            readTime: "4분",
+            keywords: ["무제한 폭죽", "겉날개", "플라이 티켓", "플라이", "자동 심기 티켓", "자심", "비행석", "부유석", "비행석 파편", "오색빛 결정", "프리즘 수정", "바람의 크리스탈", "응축된 메아리 핵", "엔드 깃털", "엔드 깃털 묶음", "엔드 캡슐", "용의 심장", "드래곤 알", "강화 코인"],
             content: `
               <div>
-                <h3>주요 특수 아이템</h3>
-                <ul>
-                  <li><strong>충전형 무제한 폭죽 (<code>pa:u_firework</code>)</strong>: 사용 시 에너지 5% 소모, 초당 1% 자동 충전 (최대 100%)</li>
-                  <li><strong>이동 / 비행 관련</strong>: 비행권(<code>pa:fly_ticket</code>), 부유석(<code>pa:levitaion_stone</code>), 비행석 파편(<code>pa:sharttered_flightstone_fragment</code>)</li>
-                  <li><strong>특수 결정 & 엔드 재료</strong>: 프리즘 수정(<code>pa:prismatic_crystal</code>), 바람 수정(<code>pa:wind_crystal</code>), 엔더 깃털·묶음(<code>pa:end_feather</code>), 엔드 캡슐(<code>pa:end_capsule</code>)</li>
-                </ul>
+                <h3>제작 가능한 특수 아이템 (작업대)</h3>
+                <div style="display:flex;flex-direction:column;gap:0.9rem;">
+                  <div style="padding:1rem;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:12px;">
+                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.45rem;">
+                      <img src="assets/materials/pa_u_firework.png" alt="충전형 무제한 폭죽" style="width:28px;height:28px;image-rendering:pixelated;" />
+                      <strong style="font-size:0.98rem;">충전형 무제한 폭죽</strong>
+                      <span style="font-size:0.76rem;color:#a3a3a3;">· 골드 티어 해금 (무형 조합)</span>
+                    </div>
+                    <p style="margin:0 0 0.75rem;font-size:0.84rem;color:#c4c4c4;">사용 시 에너지 <strong>5%</strong> 소모, 초당 <strong>1%</strong> 자동 충전 (최대 100%). 배치 위치에 관계없이 4개 재료를 넣으면 제작됩니다.</p>
+                    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;">
+                      <div style="display:grid;grid-template-columns:repeat(3,56px);gap:4px;padding:6px;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.14);border-radius:8px;">
+                        <div title="종이" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/paper.png" alt="종이" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="화약" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/gunpowder.png" alt="화약" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div title="비행석" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_levitaion_stone.png" alt="비행석" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="응축된 메아리 핵" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_condensed_echo_core.png" alt="응축된 메아리 핵" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                      </div>
+                      <span style="font-size:1.3rem;color:#a3a3a3;">→</span>
+                      <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;padding:0.65rem 0.9rem;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.18);border-radius:8px;min-width:104px;">
+                        <img src="assets/materials/pa_u_firework.png" alt="충전형 무제한 폭죽" style="width:44px;height:44px;image-rendering:pixelated;" />
+                        <span style="font-size:0.72rem;color:#f5f5f5;font-weight:600;">무제한 폭죽 ×1</span>
+                      </div>
+                    </div>
+                    <p style="margin:0.65rem 0 0;font-size:0.82rem;color:#c4c4c4;">재료 합계: 종이 <strong>1개</strong> · 화약 <strong>1개</strong> · 비행석 <strong>1개</strong> · 응축된 메아리 핵 <strong>1개</strong></p>
+                  </div>
+
+                  <div style="padding:1rem;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:12px;">
+                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.75rem;">
+                      <img src="assets/materials/elytra.png" alt="겉날개" style="width:28px;height:28px;image-rendering:pixelated;" />
+                      <strong style="font-size:0.98rem;">겉날개</strong>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;">
+                      <div style="display:grid;grid-template-columns:repeat(3,56px);gap:4px;padding:6px;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.14);border-radius:8px;">
+                        <div title="브리즈 막대기" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/breeze_rod.png" alt="브리즈 막대기" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div title="브리즈 막대기" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/breeze_rod.png" alt="브리즈 막대기" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="엔드 깃털 묶음" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_end_feathers_bundle.png" alt="엔드 깃털 묶음" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="비행석" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_levitaion_stone.png" alt="비행석" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="엔드 깃털 묶음" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_end_feathers_bundle.png" alt="엔드 깃털 묶음" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="엔드 깃털 묶음" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_end_feathers_bundle.png" alt="엔드 깃털 묶음" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div title="엔드 깃털 묶음" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_end_feathers_bundle.png" alt="엔드 깃털 묶음" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                      </div>
+                      <span style="font-size:1.3rem;color:#a3a3a3;">→</span>
+                      <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;padding:0.65rem 0.9rem;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.18);border-radius:8px;min-width:104px;">
+                        <img src="assets/materials/elytra.png" alt="겉날개" style="width:44px;height:44px;image-rendering:pixelated;" />
+                        <span style="font-size:0.72rem;color:#f5f5f5;font-weight:600;">겉날개 ×1</span>
+                      </div>
+                    </div>
+                    <p style="margin:0.65rem 0 0;font-size:0.82rem;color:#c4c4c4;">재료 합계: 브리즈 막대기 <strong>2개</strong> · 엔드 깃털 묶음 <strong>4개</strong> · 비행석 <strong>1개</strong></p>
+                  </div>
+
+                  <div style="padding:1rem;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:12px;">
+                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.45rem;">
+                      <img src="assets/materials/pa_levitaion_stone.png" alt="비행석" style="width:28px;height:28px;image-rendering:pixelated;" />
+                      <strong style="font-size:0.98rem;">비행석</strong>
+                      <span style="font-size:0.76rem;color:#a3a3a3;">· 엔드 캡슐 0.5% 드롭</span>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;">
+                      <div style="display:grid;grid-template-columns:repeat(3,56px);gap:4px;padding:6px;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.14);border-radius:8px;">
+                        <div title="부숴진 비행석 파편" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_sharttered_flightstone_fragment.png" alt="부숴진 비행석 파편" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="부숴진 비행석 파편" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_sharttered_flightstone_fragment.png" alt="부숴진 비행석 파편" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="부숴진 비행석 파편" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_sharttered_flightstone_fragment.png" alt="부숴진 비행석 파편" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="부숴진 비행석 파편" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_sharttered_flightstone_fragment.png" alt="부숴진 비행석 파편" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="바람의 크리스탈" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_wind_crystal.png" alt="바람의 크리스탈" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="부숴진 비행석 파편" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_sharttered_flightstone_fragment.png" alt="부숴진 비행석 파편" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="부숴진 비행석 파편" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_sharttered_flightstone_fragment.png" alt="부숴진 비행석 파편" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="부숴진 비행석 파편" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_sharttered_flightstone_fragment.png" alt="부숴진 비행석 파편" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="부숴진 비행석 파편" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_sharttered_flightstone_fragment.png" alt="부숴진 비행석 파편" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                      </div>
+                      <span style="font-size:1.3rem;color:#a3a3a3;">→</span>
+                      <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;padding:0.65rem 0.9rem;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.18);border-radius:8px;min-width:104px;">
+                        <img src="assets/materials/pa_levitaion_stone.png" alt="비행석" style="width:44px;height:44px;image-rendering:pixelated;" />
+                        <span style="font-size:0.72rem;color:#f5f5f5;font-weight:600;">비행석 ×1</span>
+                      </div>
+                    </div>
+                    <p style="margin:0.65rem 0 0;font-size:0.82rem;color:#c4c4c4;">재료 합계: 부숴진 비행석 파편 <strong>8개</strong> · 바람의 크리스탈 <strong>1개</strong></p>
+                  </div>
+
+                  <div style="padding:1rem;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:12px;">
+                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.75rem;">
+                      <img src="assets/materials/pa_end_feathers_bundle.png" alt="엔드 깃털 묶음" style="width:28px;height:28px;image-rendering:pixelated;" />
+                      <strong style="font-size:0.98rem;">엔드 깃털 묶음</strong>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;">
+                      <div style="display:grid;grid-template-columns:repeat(3,56px);gap:4px;padding:6px;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.14);border-radius:8px;">
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div title="엔드 깃털" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_end_feather.png" alt="엔드 깃털" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div title="엔드 깃털" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_end_feather.png" alt="엔드 깃털" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="실" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/string.png" alt="실" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="엔드 깃털" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_end_feather.png" alt="엔드 깃털" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div title="엔드 깃털" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_end_feather.png" alt="엔드 깃털" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                      </div>
+                      <span style="font-size:1.3rem;color:#a3a3a3;">→</span>
+                      <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;padding:0.65rem 0.9rem;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.18);border-radius:8px;min-width:104px;">
+                        <img src="assets/materials/pa_end_feathers_bundle.png" alt="엔드 깃털 묶음" style="width:44px;height:44px;image-rendering:pixelated;" />
+                        <span style="font-size:0.72rem;color:#f5f5f5;font-weight:600;">깃털 묶음 ×1</span>
+                      </div>
+                    </div>
+                    <p style="margin:0.65rem 0 0;font-size:0.82rem;color:#c4c4c4;">재료 합계: 엔드 깃털 <strong>4개</strong> · 실 <strong>1개</strong></p>
+                  </div>
+
+                  <div style="padding:1rem;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:12px;">
+                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.45rem;">
+                      <img src="assets/materials/pa_prismatic_crystal.png" alt="오색빛 결정" style="width:28px;height:28px;image-rendering:pixelated;" />
+                      <strong style="font-size:0.98rem;">오색빛 결정</strong>
+                      <span style="font-size:0.76rem;color:#a3a3a3;">· 무형 조합 · 마르코 상점 · 주간 출석 7일차</span>
+                    </div>
+                    <p style="margin:0 0 0.75rem;font-size:0.84rem;color:#c4c4c4;">아티팩트 제작 및 각인의 핵심 재료입니다. 배치 위치에 관계없이 3종 보석을 넣으면 제작됩니다.</p>
+                    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;">
+                      <div style="display:grid;grid-template-columns:repeat(3,56px);gap:4px;padding:6px;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.14);border-radius:8px;">
+                        <div title="사파이어" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_sapphire.png" alt="사파이어" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="오팔" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_opal.png" alt="오팔" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="루비" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_ruby.png" alt="루비" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                        <div style="width:56px;height:56px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:5px;"></div>
+                      </div>
+                      <span style="font-size:1.3rem;color:#a3a3a3;">→</span>
+                      <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;padding:0.65rem 0.9rem;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.18);border-radius:8px;min-width:104px;">
+                        <img src="assets/materials/pa_prismatic_crystal.png" alt="오색빛 결정" style="width:44px;height:44px;image-rendering:pixelated;" />
+                        <span style="font-size:0.72rem;color:#f5f5f5;font-weight:600;">오색빛 결정 ×1</span>
+                      </div>
+                    </div>
+                    <p style="margin:0.65rem 0 0;font-size:0.82rem;color:#c4c4c4;">재료 합계: 사파이어 <strong>1개</strong> · 오팔 <strong>1개</strong> · 루비 <strong>1개</strong></p>
+                  </div>
+
+                  <div style="padding:1rem;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:12px;">
+                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.75rem;">
+                      <img src="assets/materials/dragon_egg_3d.png" alt="드래곤 알" style="width:28px;height:28px;image-rendering:pixelated;" />
+                      <strong style="font-size:0.98rem;">드래곤 알</strong>
+                      <span style="font-size:0.76rem;color:#a3a3a3;">· 상급 시험의 인장 재료</span>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;">
+                      <div style="display:grid;grid-template-columns:repeat(3,56px);gap:4px;padding:6px;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.14);border-radius:8px;">
+                        <div title="응축된 메아리 핵" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_condensed_echo_core.png" alt="응축된 메아리 핵" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="흑요석" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/obsidian_3d.png" alt="흑요석" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="응축된 메아리 핵" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_condensed_echo_core.png" alt="응축된 메아리 핵" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="흑요석" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/obsidian_3d.png" alt="흑요석" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="용의 심장" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_dragon_heart.png" alt="용의 심장" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="흑요석" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/obsidian_3d.png" alt="흑요석" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="응축된 메아리 핵" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_condensed_echo_core.png" alt="응축된 메아리 핵" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="흑요석" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/obsidian_3d.png" alt="흑요석" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="응축된 메아리 핵" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/pa_condensed_echo_core.png" alt="응축된 메아리 핵" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                      </div>
+                      <span style="font-size:1.3rem;color:#a3a3a3;">→</span>
+                      <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;padding:0.65rem 0.9rem;background:rgba(0,0,0,0.4);border:1px solid rgba(255,255,255,0.18);border-radius:8px;min-width:104px;">
+                        <img src="assets/materials/dragon_egg_3d.png" alt="드래곤 알" style="width:44px;height:44px;image-rendering:pixelated;" />
+                        <span style="font-size:0.72rem;color:#f5f5f5;font-weight:600;">드래곤 알 ×1</span>
+                      </div>
+                    </div>
+                    <p style="margin:0.65rem 0 0;font-size:0.82rem;color:#c4c4c4;">재료 합계: 응축된 메아리 핵 <strong>4개</strong> · 흑요석 <strong>4개</strong> · 용의 심장 <strong>1개</strong></p>
+                  </div>
+                </div>
               </div>
-            `
-          },
-          {
-            id: "cosmetic-weapons",
-            title: "코스메틱 무기 외형 시리즈",
-            excerpt: "강화(재조정)도 지원하는 시계 검, 달 창, 드래곤 도끼 시리즈를 소개합니다.",
-            essential: false,
-            readTime: "2분",
-            keywords: ["코스메틱", "시계 검", "달 창", "드래곤 도끼", "무기 외형"],
-            content: `
               <div>
-                <h3>커스텀 외형 무기 3종 시리즈</h3>
-                <ul>
-                  <li><strong>시계 검 시리즈</strong> (<code>pa_clock_*_sword</code>)</li>
-                  <li><strong>달 창 시리즈</strong> (<code>pa_moon_*_spear</code>)</li>
-                  <li><strong>드래곤 도끼 시리즈</strong> (<code>pa_dragon_*_axe</code>)</li>
-                </ul>
-                <p style="margin-top:0.5rem;">모든 코스메틱 무기 외형은 대장간 브루노의 <strong>무기 재조정(강화)</strong> 대상으로 정상 지원됩니다.</p>
+                <h3>핵심 재료 &amp; 특수 아이템 획득처</h3>
+                <div class="artifact-list">
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/materials/pa_end_capsule.png" alt="엔드 캡슐" class="artifact-icon" style="image-rendering:pixelated;" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">엔드 캡슐</span><span class="artifact-badge is-combat">엔드 레이드</span></div>
+                      <p class="artifact-desc"><strong>획득처</strong>: 주간 엔드 레이드 참여 보상 (피해량 20 초과). 개봉 시 엔드 깃털, 부숴진 비행석 파편, 비행석(0.5%)을 획득합니다.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/materials/pa_end_feather.png" alt="엔드 깃털" class="artifact-icon" style="image-rendering:pixelated;" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">엔드 깃털</span><span class="artifact-badge is-exploration">캡슐 · 상점</span></div>
+                      <p class="artifact-desc"><strong>획득처</strong>: 엔드 캡슐 개봉(3 / 5 / 11개) · 마르코 주간 상점(황금 클로버 20개).</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/materials/pa_sharttered_flightstone_fragment.png" alt="부숴진 비행석 파편" class="artifact-icon" style="image-rendering:pixelated;" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">부숴진 비행석 파편</span><span class="artifact-badge is-exploration">캡슐 · 분수대 · 상점</span></div>
+                      <p class="artifact-desc"><strong>획득처</strong>: 엔드 캡슐 개봉(1~3개 확정) · 소원 분수대(0.7%) · 클로버 잎사귀 상점(350개) · 마르코 주간 상점(황금 클로버 30개).</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/materials/pa_wind_crystal.png" alt="바람의 크리스탈" class="artifact-icon" style="image-rendering:pixelated;" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">바람의 크리스탈</span><span class="artifact-badge is-combat">몬스터 드롭</span></div>
+                      <p class="artifact-desc"><strong>획득처</strong>: 시련의 회당 <strong>브리즈</strong> 처치 시 <strong>10% 확률</strong>로 드롭 (약탈 인챈트당 +3%). 비행석 및 바람의 펜던트 재료.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/materials/pa_condensed_echo_core.png" alt="응축된 메아리 핵" class="artifact-icon" style="image-rendering:pixelated;" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">응축된 메아리 핵</span><span class="artifact-badge is-combat">보스 드롭</span></div>
+                      <p class="artifact-desc"><strong>획득처</strong>: 고대 도시 <strong>워든</strong> 처치 시 <strong>100% 확정 드롭</strong> (1개). 강화 포션·무제한 폭죽·드래곤 알·아티팩트 제작 재료.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/materials/pa_dragon_heart.png" alt="용의 심장" class="artifact-icon" style="image-rendering:pixelated;" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">용의 심장</span><span class="artifact-badge is-combat">분수대 · 상점</span></div>
+                      <p class="artifact-desc"><strong>획득처</strong>: 소원 분수대(<strong>0.1%</strong>) · 클로버 잎사귀 상점 천장 교환(<strong>1,000개</strong>). 드래곤 알 제작의 핵심 재료.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/materials/pa_reforge_coin.png" alt="빛나는 강화 코인" class="artifact-icon" style="image-rendering:pixelated;" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">빛나는 강화 코인</span><span class="artifact-badge is-survival">출석 · 상점</span></div>
+                      <p class="artifact-desc"><strong>획득처</strong>: 주간 출석 6일차(2개) · 마르코 일일(5개)·주간(10개) 상점. 대장장이 브루노 무기 강화 재료.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/materials/pa_fly_ticket.png" alt="플라이 티켓" class="artifact-icon" style="image-rendering:pixelated;" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">플라이 티켓</span><span class="artifact-badge is-survival">마을 상점</span></div>
+                      <p class="artifact-desc"><strong>획득처</strong>: 마을 상점에서 골드로 구매. 사용 시 소속 마을 내 비행 가능 시간을 충전합니다. (최대 72시간 누적)</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/materials/pa_auto_plant_ticket.png" alt="자동 심기 티켓" class="artifact-icon" style="image-rendering:pixelated;" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">자동 심기 티켓</span><span class="artifact-badge is-survival">마을 상점</span></div>
+                      <p class="artifact-desc"><strong>획득처</strong>: 마을 상점에서 골드로 구매. 사용 시 작물 수확 후 자동으로 다시 심어주는 횟수를 적립합니다. (최대 25,000회 누적)</p>
+                    </div>
+                  </div>
+                </div>
               </div>
             `
           }
@@ -504,47 +1218,180 @@ window.GUIDE_DATA = [
         cards: [
           {
             id: "end-raid",
-            title: "주간 엔드 레이드 (매주 일요일 20:00)",
-            excerpt: "엔드 포탈 개방 시간, 웨이브·점프 패드 기믹과 드래곤 피해 기여 보상 조건입니다.",
+            title: "주간 엔드 레이드",
+            banner: "assets/end-raid.jpg",
+            excerpt: "엔드 포탈 개방 일정, 실드·크리스탈·그로기·전멸기 기믹과 피해량 비례 보상·엔드 캡슐 확률표입니다.",
             essential: true,
-            readTime: "3분",
-            keywords: ["엔드 레이드", "일요일", "20시", "드래곤", "웨이브", "점프 패드", "보상"],
+            readTime: "5분",
+            keywords: ["엔드 레이드", "일요일", "20시", "드래곤", "웨이브", "점프 패드", "실드", "크리스탈", "그로기", "전멸기", "공허 대붕괴", "엔드 캡슐", "엔드 깃털", "비행석", "보상"],
             content: `
               <div>
-                <h3>레이드 일정 및 규칙</h3>
+                <h3>1. 일정 &amp; 입장 방법</h3>
                 <ul>
-                  <li><strong>오픈 시간</strong>: 매주 <strong>일요일 20:00 (KST)</strong> 엔드 포탈 개방</li>
-                  <li><strong>전투 기믹</strong>: 웨이브 몹 소환 및 전용 점프 패드 기믹 작동</li>
-                  <li><strong>보상 조건</strong>: 엔더 드래곤에게 <strong>일정 피해량(20 초과)</strong> 이상 기여 시 레이드 보상 지급</li>
+                  <li><strong>오픈 시간</strong>: 매주 <strong>일요일 20:00 (KST)</strong></li>
+                  <li><strong>입장 방법</strong>: 광장 분수대에 열리는 <strong>엔드 포탈</strong>로 입장</li>
+                  <li><strong>제한 시간</strong>: <strong>1시간</strong> (드래곤 처치 또는 시간 종료 시 잠시 후 광장으로 자동 귀환)</li>
+                  <li><strong>안전지대 &amp; 점프 패드</strong>: 시작 지점 주변은 안전한 대기 구역이며, 점프 패드를 밟아 전장으로 바로 진입할 수 있습니다.</li>
                 </ul>
+              </div>
+              <div>
+                <h3>2. 전투 특징</h3>
+                <ul>
+                  <li><strong>협동 공략</strong>: 참여 인원이 많을수록 드래곤의 방어가 단단해져, 다 함께 힘을 합쳐 공략해야 합니다.</li>
+                  <li><strong>웨이브 몬스터</strong>: 전투 중 좀비·보그드·파괴수 등의 몬스터가 지속적으로 나타나 플레이어를 방해합니다.</li>
+                  <li><strong>바닥 장판 &amp; 브레스</strong>: 바닥에 표시되는 위험 구역은 잠시 후 폭발하며 브레스 장판을 남기므로 빠르게 벗어나세요.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>3. 실드 패턴 (체력 30% 이하)</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>단계</th><th>내용</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <td style="white-space:nowrap;"><strong>패턴 발동</strong></td>
+                        <td>드래곤이 중앙으로 이동해 보호막을 펼치고 외곽에 <strong>크리스탈 10개</strong>를 소환합니다.<br /><span style="color:#a3a3a3;font-size:0.82rem;">※ 제한 시간 <strong>40초</strong> · 보호막 주변 좀비에게 가까이 가거나 공격받으면 위더와 이동 불가 효과가 걸립니다.</span></td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;"><strong>저지 성공</strong><br /><span style="color:#4ade80;font-size:0.78rem;">그로기</span></td>
+                        <td>제한 시간 안에 크리스탈 10개를 모두 파괴하면 보호막이 깨지며 드래곤이 <strong>15초간 그로기</strong> 상태에 빠져 큰 피해를 입습니다.</td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;"><strong>저지 실패</strong><br /><span style="color:#f87171;font-size:0.78rem;">전멸기</span></td>
+                        <td>드래곤이 <strong>전멸기</strong>를 시전해 전장 전체에 치명적인 폭발을 일으키며, 체력을 회복합니다.<br /><span style="color:#a3a3a3;font-size:0.82rem;">※ <strong>불사의 토템</strong> 또는 초월 아티팩트 <strong>&lt;회생&gt;</strong>으로 생존할 수 있습니다.</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>4. 피해 기여 보상</h3>
+                <p>엔더 드래곤에게 <strong>일정 피해량(20 초과)</strong> 이상 기여하면 순위 발표와 함께 아래 보상을 받습니다.</p>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>보상 항목</th><th>지급량</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>골드</strong></td><td><strong>피해량 × 1,000 G</strong></td></tr>
+                      <tr><td><strong>젬</strong></td><td><strong>피해량 × 10 젬</strong></td></tr>
+                      <tr><td><strong>엔드 캡슐</strong></td><td>1개</td></tr>
+                      <tr><td><strong>1위 특별 보상</strong></td><td>전설 겉날개 스킨 <strong>[공허의 흑룡]</strong> (우편함 지급)</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>5. 엔드 캡슐 보상 확률표</h3>
+                <p style="margin-bottom:0.5rem;color:#a3a3a3;font-size:0.86rem;">※ 개봉 시 인벤토리에 빈 공간을 <strong>5칸 이상</strong> 비워 두세요.</p>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>보상 아이템</th><th>수량</th><th>확률</th></tr></thead>
+                    <tbody>
+                      <tr><td rowspan="3"><strong>엔드 깃털</strong></td><td>3개</td><td>55%</td></tr>
+                      <tr><td>5개</td><td>35%</td></tr>
+                      <tr><td>11개</td><td>10%</td></tr>
+                      <tr><td><strong>부숴진 비행석 파편</strong></td><td>1 ~ 3개</td><td><strong>확정</strong></td></tr>
+                      <tr><td><strong>비행석</strong></td><td>1개</td><td><strong>0.5%</strong> (추가 행운)</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="tip-box">
+                <strong>팁:</strong> 전멸기는 전장 전체에 피해를 주므로, 실드 패턴이 시작되면 크리스탈 10개 파괴를 최우선으로 집중하세요!
+              </div>
+            `
+          },
+          {
+            id: "marco-trade-ship",
+            title: "마르코 일일 무역선 & 희귀 물품 상점",
+            excerpt: "직업 품목 납품으로 황금 클로버를 얻고, 시즌·일일·주간 한정 희귀 물품을 구매하세요.",
+            essential: true,
+            readTime: "4분",
+            keywords: ["마르코", "무역선", "일일 무역선", "황금 클로버", "희귀 물품", "상점", "해파리 우산", "강화 코인", "오색빛 결정", "불사의 토템", "비행석 파편"],
+            content: `
+              <div>
+                <h3>일일 무역선 (납품 보상)</h3>
+                <img src="assets/marco-trade-ship.png" alt="일일 무역선 UI" style="width:100%;max-width:720px;display:block;margin:0.6rem auto 0.9rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
+                <p><strong>마르코 NPC</strong>에게 광부·농부·요리사·연금술사 판매 품목을 납품해 포인트를 쌓으면, 매일 최대 <strong>황금 클로버 50개</strong>를 획득할 수 있습니다.</p>
+                <ul>
+                  <li>매일 서로 다른 직업에서 선정된 <strong>오늘의 인기 품목 3종</strong>은 <strong>2배 포인트</strong>가 적용됩니다.</li>
+                  <li>초기화: 한국 시간(KST) <strong>매일 00:00</strong></li>
+                </ul>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>단계</th><th>필요 누적 포인트</th><th>황금 클로버 보상</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>1단계</strong></td><td>3,000 P</td><td>3개</td></tr>
+                      <tr><td><strong>2단계</strong></td><td>8,000 P</td><td>5개</td></tr>
+                      <tr><td><strong>3단계</strong></td><td>16,000 P</td><td>8개</td></tr>
+                      <tr><td><strong>4단계</strong></td><td>30,000 P</td><td>14개</td></tr>
+                      <tr><td><strong>5단계</strong></td><td>50,000 P</td><td>20개</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>희귀 물품 상점 (황금 클로버 구매)</h3>
+                <img src="assets/marco-rare-shop.jpg" alt="마르코의 희귀 물품 상점 UI" style="width:100%;max-width:720px;display:block;margin:0.6rem auto 0.9rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>구분</th><th>상품</th><th>가격</th><th>구매 한도</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>시즌 한정</strong></td><td>전설 겉날개 스킨 : <strong>해파리 우산</strong></td><td>500개</td><td>계정당 1회</td></tr>
+                      <tr><td rowspan="4"><strong>일일 리셋</strong><br /><span style="font-size:0.75rem;color:#a3a3a3;">매일 00:00</span></td><td>빛나는 강화 코인 ×1</td><td>5개</td><td>5회</td></tr>
+                      <tr><td>오색빛 결정 ×1</td><td>10개</td><td>1회</td></tr>
+                      <tr><td>황금 당근 ×32</td><td>10개</td><td>2회</td></tr>
+                      <tr><td>불사의 토템 ×1</td><td>25개</td><td>1회</td></tr>
+                      <tr><td rowspan="6"><strong>주간 리셋</strong><br /><span style="font-size:0.75rem;color:#a3a3a3;">매주 월 00:00</span></td><td>마법이 부여된 황금 사과 ×1</td><td>20개</td><td>1회</td></tr>
+                      <tr><td>일반 겉날개 스킨 소환석 ×1</td><td>50개</td><td>3회</td></tr>
+                      <tr><td>엔드 깃털 ×1</td><td>20개</td><td>5회</td></tr>
+                      <tr><td>부숴진 비행석 파편 ×1</td><td>30개</td><td>3회</td></tr>
+                      <tr><td>오색빛 결정 ×1</td><td>20개</td><td>5회</td></tr>
+                      <tr><td>빛나는 강화 코인 ×1</td><td>10개</td><td>20회</td></tr>
+                    </tbody>
+                  </table>
+                </div>
               </div>
             `
           },
           {
             id: "wish-fountain-gacha",
-            title: "소원 분수대 & 가챠 쿠폰 상점",
-            excerpt: "코인 투척 보상과 가챠 쿠폰으로 교환 가능한 4종 아이템 목록입니다.",
+            title: "소원 분수대 & 클로버 잎사귀 상점",
+            excerpt: "코인 투척 확률표와 클로버 잎사귀로 교환 가능한 5종 아이템 목록입니다.",
             essential: false,
             readTime: "3분",
-            keywords: ["소원 분수대", "가챠", "가챠 쿠폰", "다이아몬드", "네더라이트 형판", "비행석 파편", "겉날개 스킨 소환석"],
+            keywords: ["소원 분수대", "가챠", "가챠 쿠폰", "클로버 잎사귀", "다이아몬드", "네더라이트 형판", "비행석 파편", "겉날개 스킨 소환석", "용의 심장", "드래곤 하트"],
             content: `
               <div>
                 <h3>소원 분수대</h3>
                 <ul>
-                  <li>메인맵 분수대에 <strong>코인(<code>pa:coin</code>)</strong>을 던지면 보상을 획득할 수 있습니다.</li>
+                  <li>메인맵 분수대에 <strong>코인</strong>을 던지면 아래 확률로 보상을 획득할 수 있습니다.</li>
                   <li>코인이 아닌 일반 쓰레기 아이템을 투기하면 경고와 함께 피해를 입습니다.</li>
                 </ul>
-              </div>
-              <div>
-                <h3>가챠 쿠폰(<code>pa:gacha_coupon</code>) 상점 교환표</h3>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
-                    <thead><tr><th>교환 아이템</th><th>필요 쿠폰</th></tr></thead>
+                    <thead><tr><th>보상 아이템</th><th>확률</th></tr></thead>
                     <tbody>
-                      <tr><td>다이아몬드</td><td>20장</td></tr>
-                      <tr><td>네더라이트 형판</td><td>100장</td></tr>
-                      <tr><td>비행석 파편</td><td>350장</td></tr>
-                      <tr><td>겉날개 스킨 소환석 (<code>pa:gacha_capsule01</code>)</td><td>500장</td></tr>
+                      <tr><td>클로버 잎사귀</td><td>83.4%</td></tr>
+                      <tr><td>다이아몬드</td><td>13.0%</td></tr>
+                      <tr><td>네더라이트 형판</td><td>2.5%</td></tr>
+                      <tr><td>부숴진 비행석 파편</td><td>0.7%</td></tr>
+                      <tr><td>일반 겉날개 스킨 소환석</td><td>0.3%</td></tr>
+                      <tr><td><strong>용의 심장</strong></td><td><strong>0.1%</strong></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>클로버 잎사귀 상점 교환표</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>교환 아이템</th><th>필요 클로버 잎사귀</th></tr></thead>
+                    <tbody>
+                      <tr><td>다이아몬드</td><td>20개</td></tr>
+                      <tr><td>네더라이트 형판</td><td>100개</td></tr>
+                      <tr><td>비행석 파편</td><td>350개</td></tr>
+                      <tr><td>일반 겉날개 스킨 소환석</td><td>500개</td></tr>
+                      <tr><td><strong>용의 심장</strong></td><td><strong>1,000개</strong></td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -559,37 +1406,37 @@ window.GUIDE_DATA = [
         cards: [
           {
             id: "elytra-skins",
-            title: "겉날개 스킨 12종 목록",
-            excerpt: "가챠 소환석 등으로 획득할 수 있는 12종의 커스텀 겉날개 스킨 리스트입니다.",
+            title: "겉날개 스킨 13종 목록",
+            excerpt: "가챠 소환석, 도감 보상, 마르코 상점 등에서 획득할 수 있는 13종의 커스텀 겉날개 스킨입니다.",
             essential: false,
-            readTime: "2분",
-            keywords: ["겉날개", "스킨", "페어리", "프로스트 아쿠아", "템페스트 우드", "천뢰의 빛", "골든 선셋", "순록의 계시", "스텔라", "황금의 시간", "한밤의 은빛", "오팔 엔젤", "푸른 달빛", "공허의 흑룡"],
+            readTime: "3분",
+            keywords: ["겉날개", "스킨", "전설 겉날개", "페어리", "프로스트 아쿠아", "템페스트 우드", "천뢰의 빛", "골든 선셋", "순록의 계시", "스텔라", "황금의 시간", "푸른 달빛", "공허의 흑룡", "로즈 선셋", "해파리 우산", "봄날의 클로버", "미리보기"],
             content: `
               <div>
-                <h3>구현된 겉날개 스킨 (총 12종)</h3>
+                <h3>일반 겉날개 스킨 (7종)</h3>
                 <ul>
                   <li>페어리 · 프로스트 아쿠아 · 템페스트 우드 · 천뢰의 빛</li>
-                  <li>골든 선셋 · 순록의 계시 · 스텔라 · 황금의 시간</li>
-                  <li>한밤의 은빛 · 오팔 엔젤 · 푸른 달빛 · 공허의 흑룡</li>
+                  <li>골든 선셋 · 순록의 계시 · 스텔라</li>
                 </ul>
               </div>
-            `
-          },
-          {
-            id: "armor-trim-skins",
-            title: "갑옷 장식 스킨 (18패턴 × 10광물)",
-            excerpt: "갑옷 장식 변경권으로 투구·흉갑·레깅스·부츠를 자유롭게 꾸미고 미리보기할 수 있습니다.",
-            essential: false,
-            readTime: "2분",
-            keywords: ["갑옷 장식", "변경권", "패턴", "광물", "미리보기", "스킨"],
-            content: `
               <div>
-                <h3>갑옷 장식 커스터마이징</h3>
-                <ul>
-                  <li><strong>필요 아이템</strong>: 갑옷 장식 변경권 (<code>pa:armor_trim_ticket</code>)</li>
-                  <li><strong>조합 자유도</strong>: <strong>18종 패턴 × 10종 광물</strong> 조합을 투구, 흉갑, 레깅스, 부츠 부위별로 각각 적용 가능</li>
-                  <li>적용 전 <strong>미리보기</strong> 기능을 지원합니다.</li>
-                </ul>
+                <h3>전설 겉날개 스킨 (6종 · 전용 도구/무기 외형 변경)</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>스킨명</th><th>효과</th><th>주요 획득처</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>황금의 시간</strong></td><td>검 외형 변경</td><td>-</td></tr>
+                      <tr><td><strong>푸른 달빛</strong></td><td>창 외형 변경</td><td>도감 <strong>스페셜</strong> 테마 완성 보상</td></tr>
+                      <tr><td><strong>공허의 흑룡</strong></td><td>도끼 외형 변경</td><td><strong>주간 엔드 레이드 1위 보상</strong> (우편함 지급)</td></tr>
+                      <tr><td><strong>로즈 선셋</strong></td><td>창 외형 변경</td><td>도감 <strong>오버월드</strong> 테마 완성 보상</td></tr>
+                      <tr><td><strong>해파리 우산</strong></td><td>활 외형 변경</td><td>마르코 희귀 물품 상점 <strong>시즌 한정</strong> (황금 클로버 500개)</td></tr>
+                      <tr><td><strong>봄날의 클로버</strong></td><td>괭이 외형 변경</td><td><strong>메인 퀘스트(야생·직업) 전체 완주 보상</strong></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="tip-box">
+                <strong>팁:</strong> 각인서를 사용하면 소모 전 <strong>거치대 미리보기</strong>로 착용 모습을 먼저 확인할 수 있으며, 다른 각인서를 적용하면 기존 각인서는 인벤토리로 반환됩니다.
               </div>
             `
           }
@@ -678,7 +1525,7 @@ window.GUIDE_DATA = [
                   <table class="wiki-table">
                     <thead><tr><th>레벨</th><th>효과</th></tr></thead>
                     <tbody>
-                      <tr><td><strong>Lv.1</strong></td><td>농부 직업 해금, 작물 수확 EXP 획득 및 농부 상점 이용</td></tr>
+                      <tr><td><strong>Lv.1</strong></td><td>농부 직업 해금, <strong>파머스 작물 심기·수확 해금</strong>, 작물 수확 EXP 획득 및 농부 상점 이용</td></tr>
                       <tr><td><strong>Lv.2</strong></td><td><strong>초보 숙련가</strong> — 수확물 판매 시 <strong>+20% 추가 수익</strong></td></tr>
                       <tr><td><strong>Lv.3</strong></td><td><strong>중급 숙련가</strong> — 수확 시 <strong>30% 확률</strong>로 같은 작물 1개 추가 드롭</td></tr>
                       <tr><td><strong>Lv.4</strong></td><td><strong>고급 숙련가</strong> — 괭이를 들고 수확 시 <strong>5×5 광역 수확</strong></td></tr>
@@ -797,7 +1644,6 @@ window.GUIDE_DATA = [
               <div>
                 <h3>🎁 기본 지급 아이템</h3>
                 <ul>
-                  <li><strong>철 곡괭이</strong> ×1</li>
                   <li><strong>화로</strong> ×1</li>
                   <li><strong>석탄</strong> ×16</li>
                 </ul>
@@ -952,7 +1798,7 @@ window.GUIDE_DATA = [
                         <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.1</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">14종</span></td>
                         <td>
                           <div class="dish-list">
-                            <span class="dish-chip">달콤한 베리 쿠키 <span class="dish-price">300G</span></span>
+                            <span class="dish-chip">달콤한 베리 쿠키 <span class="dish-price">50G</span></span>
                             <span class="dish-chip">달콤한 쿠키 <span class="dish-price">300G</span></span>
                             <span class="dish-chip">수박 주스 <span class="dish-price">450G</span></span>
                             <span class="dish-chip">혼합 샐러드 <span class="dish-price">450G</span></span>
@@ -1249,6 +2095,9 @@ window.GUIDE_DATA = [
                   </table>
                 </div>
               </div>
+              <div class="tip-box">
+                <strong>★ 완주 보상:</strong> 야생(광활한 세계)과 직업(생업 전선) 메인 퀘스트를 모두 완료하면 <strong>전설 겉날개 스킨 [봄날의 클로버]</strong>를 획득할 수 있습니다.
+              </div>
             `
           },
           {
@@ -1269,31 +2118,31 @@ window.GUIDE_DATA = [
                         <td style="white-space:nowrap;"><strong>2-1 직업 기초 생활</strong></td>
                         <td>테오(농부) · 에밀리(요리사) · 알프레드(광부) · 라스티야(연금술사)에게 말을 걸어 4개 직업 해금</td>
                         <td>직업 해금 티켓 1장</td>
-                        <td>미정</td>
+                        <td>3,000 G · 10 젬</td>
                       </tr>
                       <tr>
                         <td style="white-space:nowrap;"><strong>2-2 초급자</strong></td>
                         <td>농부 · 요리사 · 광부 · 연금술사 <strong>Lv.2</strong> 달성</td>
                         <td>500 EXP + 직업 레벨업 티켓 1장</td>
-                        <td>미정</td>
+                        <td>8,000 G · 25 젬</td>
                       </tr>
                       <tr>
                         <td style="white-space:nowrap;"><strong>2-3 숙련자</strong></td>
                         <td>농부 · 요리사 · 광부 · 연금술사 <strong>Lv.3</strong> 달성</td>
                         <td>2,000 EXP + 직업 레벨업 티켓 2장</td>
-                        <td>미정</td>
+                        <td>20,000 G · 50 젬</td>
                       </tr>
                       <tr>
                         <td style="white-space:nowrap;"><strong>2-4 전문가</strong></td>
                         <td>농부 · 요리사 · 광부 · 연금술사 <strong>Lv.4</strong> 달성</td>
                         <td>5,000 EXP + 직업 레벨업 티켓 3장</td>
-                        <td>미정</td>
+                        <td>50,000 G · 100 젬</td>
                       </tr>
                       <tr>
                         <td style="white-space:nowrap;"><strong>2-5 마스터</strong></td>
                         <td>농부 · 요리사 · 광부 · 연금술사 <strong>Lv.5</strong> 달성</td>
                         <td>20,000 EXP + 직업 레벨업 티켓 4장</td>
-                        <td>미정</td>
+                        <td>120,000 G · 200 젬</td>
                       </tr>
                     </tbody>
                   </table>
@@ -1301,7 +2150,7 @@ window.GUIDE_DATA = [
               </div>
               <div class="tip-box">
                 <div class="cell-with-action">
-                  <span><strong>💡 팁:</strong> 직업 해금 티켓은 모험가 협회(티어 승급), 직업 레벨업 티켓은 일일 퀘스트 보상으로 획득할 수 있습니다.</span>
+                  <span><strong>★ 완주 보상:</strong> 야생(광활한 세계)과 직업(생업 전선) 메인 퀘스트를 모두 완료하면 <strong>전설 겉날개 스킨 [봄날의 클로버]</strong>를 획득할 수 있습니다.<br /><strong>💡 팁:</strong> 직업 해금 티켓은 모험가 협회(티어 승급), 직업 레벨업 티켓은 일일 퀘스트 보상으로 획득할 수 있습니다.</span>
                   <button type="button" class="inline-doc-btn" data-jump-category="jobs">직업 가이드 <i data-lucide="chevron-right" class="icon-xs"></i></button>
                 </div>
               </div>
@@ -1559,6 +2408,7 @@ window.GUIDE_DATA = [
               "네더의 별"
             ],
             content: `
+              <img src="assets/artifact-craft.jpg" alt="아티팩트 제작 UI" style="width:100%;max-width:720px;display:block;margin:0 auto 1rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
               <div class="quote-box">
                 연금술사 <strong>Lv.5 이상</strong>부터 연금 합성대를 이용할 수 있습니다.
               </div>
@@ -1694,6 +2544,7 @@ window.GUIDE_DATA = [
               <hr class="article-divider" />
               <div>
                 <h3>2. 초월 아티팩트 제작</h3>
+                <img src="assets/artifact-transcendent.jpg" alt="초월 아티팩트 제작 UI" style="width:100%;max-width:720px;display:block;margin:0.6rem auto 0.9rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
                 <p style="margin-bottom:0.85rem;"><strong>+5 풀각인 일반 아티팩트 2개</strong> + <strong>테마 핵심 재료 1종</strong> + <code>오색빛 결정 ×3</code>으로 원하는 초월 아티팩트를 <strong>100% 확정 제작</strong>합니다.</p>
                 <div class="artifact-list">
                   <div class="artifact-profile is-transcendent">
@@ -1800,6 +2651,7 @@ window.GUIDE_DATA = [
               "경고 팝업"
             ],
             content: `
+              <img src="assets/artifact-synthesis.jpg" alt="아티팩트 합성 UI" style="width:100%;max-width:720px;display:block;margin:0 auto 1rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
               <div class="quote-box">
                 중복되거나 남는 <strong>일반 아티팩트 3개</strong>를 넣어 새로운 일반 아티팩트 1개로 재합성합니다.
               </div>
@@ -1839,10 +2691,11 @@ window.GUIDE_DATA = [
                 </div>
               </div>
               <div>
-                <h3>▸ 실수 방지 기능</h3>
+                <h3>▸ 실수 방지 기능 &amp; 안내</h3>
                 <ul>
                   <li><strong>+2 이상(각인이 1회라도 진행된)</strong> 아티팩트를 재료로 선택할 때마다 <strong>경고 팝업</strong>이 표시되어, 실수로 각인된 아티팩트를 소모하는 일을 방지합니다.</li>
                   <li>하단의 <strong>확률표</strong> 버튼으로 현재 투입 조합의 전체 등장 확률을 실시간으로 확인할 수 있습니다.</li>
+                  <li>마녀의 탑 NPC <strong>아델리아</strong>에게서도 아티팩트·초월 아티팩트·중복 교환 안내를 받을 수 있습니다.</li>
                 </ul>
               </div>
             `
@@ -2007,7 +2860,7 @@ window.GUIDE_DATA = [
                     <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact21.png" alt="불멸의 시간" class="artifact-icon" /></div>
                     <div class="artifact-info">
                       <div class="artifact-head"><span class="artifact-name">불멸의 시간</span><span class="artifact-badge is-transcendent">초월</span></div>
-                      <p class="artifact-desc">치명적 피해를 입을 시 <strong>&lt;회생&gt;</strong> 발동(쿨타임 30초): 즉시 체력 <strong>100% 회복</strong> + 5초간 신속 I · 재생 II · 화염 저항 II · 저항 II 획득.</p>
+                      <p class="artifact-desc">죽음에 이르는 치명적 피해를 입을 시 <strong>&lt;회생&gt;</strong> 발동(쿨타임 <strong>5분</strong>): 즉시 체력 <strong>100% 회복</strong> + <strong>30초간</strong> 신속 I · 재생 II · 화염 저항 II · 저항 II 획득.</p>
                     </div>
                   </div>
                   <div class="artifact-profile is-transcendent">
@@ -2035,7 +2888,7 @@ window.GUIDE_DATA = [
                     <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact25.png" alt="잿빛 용의 인장" class="artifact-icon" /></div>
                     <div class="artifact-info">
                       <div class="artifact-head"><span class="artifact-name">잿빛 용의 인장</span><span class="artifact-badge is-transcendent">초월</span></div>
-                      <p class="artifact-desc">공격 피해의 <strong>20%</strong>를 주위 3칸 내 모든 엔티티에게 전파하고 <strong>&lt;열화&gt;</strong> 스택을 부여합니다. 3스택 후 공격 시 <strong>5×5 범위 150% 광역 공격</strong> 발동.</p>
+                      <p class="artifact-desc">공격 피해의 <strong>20%</strong>를 주위 3칸 내 모든 엔티티에게 전파하고, <strong>본인에게 &lt;열화&gt; 1스택</strong>을 부여합니다. 3스택이 쌓인 후 공격 시 대상 위치에 <strong>5×5 범위 150% 광역 공격</strong>을 발동합니다.<span class="hint-hover" tabindex="0">ⓘ 제외 대상<span class="hint-hover-pop"><strong>광역 공격 제외 엔티티</strong><br />• <strong>플레이어 · 길들인 펫</strong><br />• <strong>주민 · 상인</strong>: 주민, 떠돌이 상인<br />• <strong>가축 · 탑승물</strong>: 소, 무쉬룸, 돼지, 양, 닭, 말, 당나귀, 노새, 라마, 상인 라마, 낙타, 스트라이더<br />• <strong>야생 · 소형 동물</strong>: 고양이, 오실롯, 앵무새, 토끼, 여우, 판다, 거북, 돌고래, 아홀로틀, 개구리, 올챙이, 스니퍼, 아르마딜로, 알레이, 박쥐<br />• <strong>골렘 · 수중 생물</strong>: 철 골렘, 눈 골렘, 오징어, 발광 오징어, 대구, 연어, 열대어, 복어</span></span></p>
                     </div>
                   </div>
                 </div>
