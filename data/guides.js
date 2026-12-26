@@ -1734,13 +1734,13 @@ window.GUIDE_DATA = [
                         <td style="white-space:nowrap;vertical-align:top;"><strong>상자</strong></td>
                         <td>
                           <div class="dish-list">
-                            <span class="dish-chip">쌀 포대 <span class="dish-price">120G</span></span>
-                            <span class="dish-chip">감자 상자 <span class="dish-price">150G</span></span>
-                            <span class="dish-chip">당근 상자 <span class="dish-price">150G</span></span>
-                            <span class="dish-chip">비트 상자 <span class="dish-price">170G</span></span>
-                            <span class="dish-chip">양배추 상자 <span class="dish-price">200G</span></span>
-                            <span class="dish-chip">토마토 상자 <span class="dish-price">200G</span></span>
-                            <span class="dish-chip">양파 상자 <span class="dish-price">200G</span></span>
+                            <span class="dish-chip">쌀 포대 <span class="dish-price">108G</span></span>
+                            <span class="dish-chip">감자 상자 <span class="dish-price">135G</span></span>
+                            <span class="dish-chip">당근 상자 <span class="dish-price">135G</span></span>
+                            <span class="dish-chip">비트 상자 <span class="dish-price">153G</span></span>
+                            <span class="dish-chip">양배추 상자 <span class="dish-price">180G</span></span>
+                            <span class="dish-chip">토마토 상자 <span class="dish-price">180G</span></span>
+                            <span class="dish-chip">양파 상자 <span class="dish-price">180G</span></span>
                           </div>
                         </td>
                       </tr>
@@ -1945,7 +1945,7 @@ window.GUIDE_DATA = [
               </div>
               <div>
                 <h3>📈 요리별 제작 EXP</h3>
-                <p style="margin-bottom:0.55rem;color:#a3a3a3;font-size:0.84rem;">요리 제작 시 기본 판매가 기준(<code>판매가 ÷ 100</code> 올림)으로 EXP가 지급됩니다.</p>
+                <p style="margin-bottom:0.55rem;color:#a3a3a3;font-size:0.84rem;">요리 제작 시 레벨과 1회 생산 수량 기준으로 개당 EXP가 지급됩니다.</p>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
                     <thead><tr><th>레벨</th><th>요리별 제작 EXP (50종)</th></tr></thead>
@@ -1955,19 +1955,19 @@ window.GUIDE_DATA = [
                         <td>
                           <div class="dish-list">
                             <span class="dish-chip">달콤한 베리 쿠키 <span class="dish-price">+1</span></span>
-                            <span class="dish-chip">달콤한 쿠키 <span class="dish-price">+3</span></span>
-                            <span class="dish-chip">수박 주스 <span class="dish-price">+5</span></span>
-                            <span class="dish-chip">혼합 샐러드 <span class="dish-price">+5</span></span>
+                            <span class="dish-chip">달콤한 쿠키 <span class="dish-price">+1</span></span>
+                            <span class="dish-chip">대구 롤 <span class="dish-price">+4</span></span>
+                            <span class="dish-chip">연어 롤 <span class="dish-price">+4</span></span>
                             <span class="dish-chip">과일 샐러드 <span class="dish-price">+6</span></span>
                             <span class="dish-chip">달걀 샌드위치 <span class="dish-price">+6</span></span>
+                            <span class="dish-chip">버섯밥 <span class="dish-price">+6</span></span>
+                            <span class="dish-chip">베이컨 샌드위치 <span class="dish-price">+6</span></span>
+                            <span class="dish-chip">수박 주스 <span class="dish-price">+6</span></span>
                             <span class="dish-chip">수박바 <span class="dish-price">+6</span></span>
+                            <span class="dish-chip">양파 수프 <span class="dish-price">+6</span></span>
                             <span class="dish-chip">채소 수프 <span class="dish-price">+6</span></span>
                             <span class="dish-chip">켈프 롤 <span class="dish-price">+6</span></span>
-                            <span class="dish-chip">대구 롤 <span class="dish-price">+8</span></span>
-                            <span class="dish-chip">버섯밥 <span class="dish-price">+8</span></span>
-                            <span class="dish-chip">베이컨 샌드위치 <span class="dish-price">+8</span></span>
-                            <span class="dish-chip">양파 수프 <span class="dish-price">+8</span></span>
-                            <span class="dish-chip">연어 롤 <span class="dish-price">+8</span></span>
+                            <span class="dish-chip">혼합 샐러드 <span class="dish-price">+6</span></span>
                           </div>
                         </td>
                       </tr>
@@ -1975,20 +1975,20 @@ window.GUIDE_DATA = [
                         <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.2</strong></td>
                         <td>
                           <div class="dish-list">
-                            <span class="dish-chip">사과 에이드 <span class="dish-price">+8</span></span>
-                            <span class="dish-chip">코코아 <span class="dish-price">+8</span></span>
-                            <span class="dish-chip">볶음밥 <span class="dish-price">+9</span></span>
-                            <span class="dish-chip">속을 채운 구운감자 <span class="dish-price">+9</span></span>
-                            <span class="dish-chip">닭고기 수프 <span class="dish-price">+11</span></span>
-                            <span class="dish-chip">만두 <span class="dish-price">+11</span></span>
-                            <span class="dish-chip">베이컨과 달걀 <span class="dish-price">+11</span></span>
-                            <span class="dish-chip">생선 스튜 <span class="dish-price">+11</span></span>
-                            <span class="dish-chip">소고기 스튜 <span class="dish-price">+11</span></span>
-                            <span class="dish-chip">양배추 롤 <span class="dish-price">+11</span></span>
-                            <span class="dish-chip">치킨 샌드위치 <span class="dish-price">+11</span></span>
-                            <span class="dish-chip">미트볼 파스타 <span class="dish-price">+12</span></span>
-                            <span class="dish-chip">양갈비 파스타 <span class="dish-price">+12</span></span>
-                            <span class="dish-chip">햄버거 <span class="dish-price">+12</span></span>
+                            <span class="dish-chip">만두 <span class="dish-price">+6</span></span>
+                            <span class="dish-chip">닭고기 수프 <span class="dish-price">+10</span></span>
+                            <span class="dish-chip">미트볼 파스타 <span class="dish-price">+10</span></span>
+                            <span class="dish-chip">베이컨과 달걀 <span class="dish-price">+10</span></span>
+                            <span class="dish-chip">볶음밥 <span class="dish-price">+10</span></span>
+                            <span class="dish-chip">사과 에이드 <span class="dish-price">+10</span></span>
+                            <span class="dish-chip">생선 스튜 <span class="dish-price">+10</span></span>
+                            <span class="dish-chip">소고기 스튜 <span class="dish-price">+10</span></span>
+                            <span class="dish-chip">속을 채운 구운감자 <span class="dish-price">+10</span></span>
+                            <span class="dish-chip">양갈비 파스타 <span class="dish-price">+10</span></span>
+                            <span class="dish-chip">양배추 롤 <span class="dish-price">+10</span></span>
+                            <span class="dish-chip">치킨 샌드위치 <span class="dish-price">+10</span></span>
+                            <span class="dish-chip">코코아 <span class="dish-price">+10</span></span>
+                            <span class="dish-chip">햄버거 <span class="dish-price">+10</span></span>
                           </div>
                         </td>
                       </tr>
@@ -1996,17 +1996,17 @@ window.GUIDE_DATA = [
                         <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.3</strong></td>
                         <td>
                           <div class="dish-list">
-                            <span class="dish-chip">라따뚜이 <span class="dish-price">+11</span></span>
-                            <span class="dish-chip">채소 국수 <span class="dish-price">+11</span></span>
-                            <span class="dish-chip">구운 대구 스튜 <span class="dish-price">+12</span></span>
-                            <span class="dish-chip">국수 수프 <span class="dish-price">+12</span></span>
-                            <span class="dish-chip">바베큐 구이 <span class="dish-price">+12</span></span>
-                            <span class="dish-chip">양고기 랩 <span class="dish-price">+12</span></span>
-                            <span class="dish-chip">호박 수프 <span class="dish-price">+12</span></span>
-                            <span class="dish-chip">구운 양갈비 정식 <span class="dish-price">+14</span></span>
-                            <span class="dish-chip">속 채운 호박 <span class="dish-price">+14</span></span>
-                            <span class="dish-chip">스테이크와 감자 <span class="dish-price">+14</span></span>
-                            <span class="dish-chip">훈제 연어 회 <span class="dish-price">+14</span></span>
+                            <span class="dish-chip">구운 대구 스튜 <span class="dish-price">+13</span></span>
+                            <span class="dish-chip">구운 양갈비 정식 <span class="dish-price">+13</span></span>
+                            <span class="dish-chip">국수 수프 <span class="dish-price">+13</span></span>
+                            <span class="dish-chip">라따뚜이 <span class="dish-price">+13</span></span>
+                            <span class="dish-chip">바베큐 구이 <span class="dish-price">+13</span></span>
+                            <span class="dish-chip">속 채운 호박 <span class="dish-price">+13</span></span>
+                            <span class="dish-chip">스테이크와 감자 <span class="dish-price">+13</span></span>
+                            <span class="dish-chip">양고기 랩 <span class="dish-price">+13</span></span>
+                            <span class="dish-chip">채소 국수 <span class="dish-price">+13</span></span>
+                            <span class="dish-chip">호박 수프 <span class="dish-price">+13</span></span>
+                            <span class="dish-chip">훈제 연어 회 <span class="dish-price">+13</span></span>
                           </div>
                         </td>
                       </tr>
@@ -2014,8 +2014,8 @@ window.GUIDE_DATA = [
                         <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.4</strong></td>
                         <td>
                           <div class="dish-list">
-                            <span class="dish-chip">네더 샐러드 <span class="dish-price">+11</span></span>
-                            <span class="dish-chip">발광 열매 커스터드 <span class="dish-price">+12</span></span>
+                            <span class="dish-chip">네더 샐러드 <span class="dish-price">+8</span></span>
+                            <span class="dish-chip">발광 열매 커스터드 <span class="dish-price">+15</span></span>
                             <span class="dish-chip">오징어 먹물 파스타 <span class="dish-price">+15</span></span>
                           </div>
                         </td>
@@ -2024,14 +2024,14 @@ window.GUIDE_DATA = [
                         <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.5</strong></td>
                         <td>
                           <div class="dish-list">
-                            <span class="dish-chip">사과 파이 <span class="dish-price">+18</span></span>
-                            <span class="dish-chip">초콜릿 파이 <span class="dish-price">+21</span></span>
-                            <span class="dish-chip">달콤한 열매 치즈케이크 <span class="dish-price">+24</span></span>
-                            <span class="dish-chip">쌀 롤 메들리 잔치 블록 <span class="dish-price">+27</span></span>
-                            <span class="dish-chip">빛나는 샐러드 잔치 블록 <span class="dish-price">+30</span></span>
-                            <span class="dish-chip">셰퍼드 파이 잔치 블록 <span class="dish-price">+30</span></span>
-                            <span class="dish-chip">로스트 치킨 잔치 블록 <span class="dish-price">+33</span></span>
-                            <span class="dish-chip">꿀 바른 햄 잔치 블록 <span class="dish-price">+36</span></span>
+                            <span class="dish-chip">사과 파이 <span class="dish-price">+20</span></span>
+                            <span class="dish-chip">초콜릿 파이 <span class="dish-price">+20</span></span>
+                            <span class="dish-chip">달콤한 열매 치즈케이크 <span class="dish-price">+20</span></span>
+                            <span class="dish-chip">쌀 롤 메들리 잔치 블록 <span class="dish-price">+20</span></span>
+                            <span class="dish-chip">빛나는 샐러드 잔치 블록 <span class="dish-price">+20</span></span>
+                            <span class="dish-chip">셰퍼드 파이 잔치 블록 <span class="dish-price">+20</span></span>
+                            <span class="dish-chip">로스트 치킨 잔치 블록 <span class="dish-price">+20</span></span>
+                            <span class="dish-chip">꿀 바른 햄 잔치 블록 <span class="dish-price">+20</span></span>
                           </div>
                         </td>
                       </tr>
@@ -2050,20 +2050,20 @@ window.GUIDE_DATA = [
                         <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.1</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">14종</span></td>
                         <td>
                           <div class="dish-list">
-                            <span class="dish-chip">달콤한 베리 쿠키 <span class="dish-price">50G</span></span>
-                            <span class="dish-chip">달콤한 쿠키 <span class="dish-price">300G</span></span>
-                            <span class="dish-chip">수박 주스 <span class="dish-price">450G</span></span>
-                            <span class="dish-chip">혼합 샐러드 <span class="dish-price">450G</span></span>
-                            <span class="dish-chip">수박바 <span class="dish-price">600G</span></span>
-                            <span class="dish-chip">과일 샐러드 <span class="dish-price">600G</span></span>
-                            <span class="dish-chip">채소 수프 <span class="dish-price">600G</span></span>
-                            <span class="dish-chip">켈프 롤 <span class="dish-price">600G</span></span>
-                            <span class="dish-chip">달걀 샌드위치 <span class="dish-price">600G</span></span>
-                            <span class="dish-chip">양파 수프 <span class="dish-price">750G</span></span>
-                            <span class="dish-chip">버섯밥 <span class="dish-price">750G</span></span>
-                            <span class="dish-chip">대구 롤 <span class="dish-price">750G</span></span>
-                            <span class="dish-chip">연어 롤 <span class="dish-price">750G</span></span>
-                            <span class="dish-chip">베이컨 샌드위치 <span class="dish-price">750G</span></span>
+                            <span class="dish-chip">달콤한 베리 쿠키 <span class="dish-price">5G</span></span>
+                            <span class="dish-chip">달콤한 쿠키 <span class="dish-price">10G</span></span>
+                            <span class="dish-chip">대구 롤 <span class="dish-price">30G</span></span>
+                            <span class="dish-chip">연어 롤 <span class="dish-price">30G</span></span>
+                            <span class="dish-chip">수박 주스 <span class="dish-price">50G</span></span>
+                            <span class="dish-chip">수박바 <span class="dish-price">70G</span></span>
+                            <span class="dish-chip">과일 샐러드 <span class="dish-price">70G</span></span>
+                            <span class="dish-chip">혼합 샐러드 <span class="dish-price">80G</span></span>
+                            <span class="dish-chip">달걀 샌드위치 <span class="dish-price">80G</span></span>
+                            <span class="dish-chip">켈프 롤 <span class="dish-price">100G</span></span>
+                            <span class="dish-chip">버섯밥 <span class="dish-price">110G</span></span>
+                            <span class="dish-chip">베이컨 샌드위치 <span class="dish-price">120G</span></span>
+                            <span class="dish-chip">채소 수프 <span class="dish-price">150G</span></span>
+                            <span class="dish-chip">양파 수프 <span class="dish-price">200G</span></span>
                           </div>
                         </td>
                       </tr>
@@ -2071,20 +2071,20 @@ window.GUIDE_DATA = [
                         <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.2</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">14종</span></td>
                         <td>
                           <div class="dish-list">
-                            <span class="dish-chip">코코아 <span class="dish-price">750G</span></span>
-                            <span class="dish-chip">사과 에이드 <span class="dish-price">750G</span></span>
-                            <span class="dish-chip">속을 채운 구운감자 <span class="dish-price">900G</span></span>
-                            <span class="dish-chip">볶음밥 <span class="dish-price">900G</span></span>
-                            <span class="dish-chip">베이컨과 달걀 <span class="dish-price">1,050G</span></span>
-                            <span class="dish-chip">닭고기 수프 <span class="dish-price">1,050G</span></span>
-                            <span class="dish-chip">소고기 스튜 <span class="dish-price">1,050G</span></span>
-                            <span class="dish-chip">생선 스튜 <span class="dish-price">1,050G</span></span>
-                            <span class="dish-chip">양배추 롤 <span class="dish-price">1,050G</span></span>
-                            <span class="dish-chip">만두 <span class="dish-price">1,050G</span></span>
-                            <span class="dish-chip">치킨 샌드위치 <span class="dish-price">1,050G</span></span>
-                            <span class="dish-chip">양갈비 파스타 <span class="dish-price">1,200G</span></span>
-                            <span class="dish-chip">햄버거 <span class="dish-price">1,200G</span></span>
-                            <span class="dish-chip">미트볼 파스타 <span class="dish-price">1,200G</span></span>
+                            <span class="dish-chip">속을 채운 구운감자 <span class="dish-price">90G</span></span>
+                            <span class="dish-chip">만두 <span class="dish-price">90G</span></span>
+                            <span class="dish-chip">사과 에이드 <span class="dish-price">100G</span></span>
+                            <span class="dish-chip">베이컨과 달걀 <span class="dish-price">100G</span></span>
+                            <span class="dish-chip">양배추 롤 <span class="dish-price">110G</span></span>
+                            <span class="dish-chip">치킨 샌드위치 <span class="dish-price">110G</span></span>
+                            <span class="dish-chip">볶음밥 <span class="dish-price">130G</span></span>
+                            <span class="dish-chip">코코아 <span class="dish-price">140G</span></span>
+                            <span class="dish-chip">닭고기 수프 <span class="dish-price">140G</span></span>
+                            <span class="dish-chip">소고기 스튜 <span class="dish-price">140G</span></span>
+                            <span class="dish-chip">햄버거 <span class="dish-price">150G</span></span>
+                            <span class="dish-chip">미트볼 파스타 <span class="dish-price">200G</span></span>
+                            <span class="dish-chip">생선 스튜 <span class="dish-price">225G</span></span>
+                            <span class="dish-chip">양갈비 파스타 <span class="dish-price">225G</span></span>
                           </div>
                         </td>
                       </tr>
@@ -2092,17 +2092,17 @@ window.GUIDE_DATA = [
                         <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.3</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">11종</span></td>
                         <td>
                           <div class="dish-list">
-                            <span class="dish-chip">채소 국수 <span class="dish-price">1,050G</span></span>
-                            <span class="dish-chip">라따뚜이 <span class="dish-price">1,050G</span></span>
-                            <span class="dish-chip">바베큐 구이 <span class="dish-price">1,200G</span></span>
-                            <span class="dish-chip">구운 대구 스튜 <span class="dish-price">1,200G</span></span>
-                            <span class="dish-chip">호박 수프 <span class="dish-price">1,200G</span></span>
-                            <span class="dish-chip">국수 수프 <span class="dish-price">1,200G</span></span>
-                            <span class="dish-chip">양고기 랩 <span class="dish-price">1,200G</span></span>
-                            <span class="dish-chip">구운 양갈비 정식 <span class="dish-price">1,350G</span></span>
-                            <span class="dish-chip">훈제 연어 회 <span class="dish-price">1,350G</span></span>
-                            <span class="dish-chip">속 채운 호박 <span class="dish-price">1,350G</span></span>
-                            <span class="dish-chip">스테이크와 감자 <span class="dish-price">1,350G</span></span>
+                            <span class="dish-chip">훈제 연어 회 <span class="dish-price">100G</span></span>
+                            <span class="dish-chip">바베큐 구이 <span class="dish-price">110G</span></span>
+                            <span class="dish-chip">국수 수프 <span class="dish-price">130G</span></span>
+                            <span class="dish-chip">양고기 랩 <span class="dish-price">130G</span></span>
+                            <span class="dish-chip">구운 양갈비 정식 <span class="dish-price">130G</span></span>
+                            <span class="dish-chip">구운 대구 스튜 <span class="dish-price">150G</span></span>
+                            <span class="dish-chip">호박 수프 <span class="dish-price">150G</span></span>
+                            <span class="dish-chip">라따뚜이 <span class="dish-price">175G</span></span>
+                            <span class="dish-chip">스테이크와 감자 <span class="dish-price">175G</span></span>
+                            <span class="dish-chip">채소 국수 <span class="dish-price">200G</span></span>
+                            <span class="dish-chip">속 채운 호박 <span class="dish-price">225G</span></span>
                           </div>
                         </td>
                       </tr>
@@ -2110,9 +2110,9 @@ window.GUIDE_DATA = [
                         <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.4</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">3종</span></td>
                         <td>
                           <div class="dish-list">
-                            <span class="dish-chip">네더 샐러드 <span class="dish-price">1,050G</span></span>
-                            <span class="dish-chip">발광 열매 커스터드 <span class="dish-price">1,200G</span></span>
-                            <span class="dish-chip">오징어 먹물 파스타 <span class="dish-price">1,500G</span></span>
+                            <span class="dish-chip">네더 샐러드 <span class="dish-price">40G</span></span>
+                            <span class="dish-chip">발광 열매 커스터드 <span class="dish-price">110G</span></span>
+                            <span class="dish-chip">오징어 먹물 파스타 <span class="dish-price">225G</span></span>
                           </div>
                         </td>
                       </tr>
@@ -2120,14 +2120,14 @@ window.GUIDE_DATA = [
                         <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.5</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">8종</span></td>
                         <td>
                           <div class="dish-list">
-                            <span class="dish-chip">사과 파이 <span class="dish-price">1,800G</span></span>
-                            <span class="dish-chip">초콜릿 파이 <span class="dish-price">2,100G</span></span>
-                            <span class="dish-chip">달콤한 열매 치즈케이크 <span class="dish-price">2,400G</span></span>
-                            <span class="dish-chip">쌀 롤 메들리 잔치 블록 <span class="dish-price">2,700G</span></span>
-                            <span class="dish-chip">셰퍼드 파이 잔치 블록 <span class="dish-price">3,000G</span></span>
-                            <span class="dish-chip">빛나는 샐러드 잔치 블록 <span class="dish-price">3,000G</span></span>
-                            <span class="dish-chip">로스트 치킨 잔치 블록 <span class="dish-price">3,300G</span></span>
-                            <span class="dish-chip">꿀 바른 햄 잔치 블록 <span class="dish-price">3,600G</span></span>
+                            <span class="dish-chip">달콤한 열매 치즈케이크 <span class="dish-price">275G</span></span>
+                            <span class="dish-chip">사과 파이 <span class="dish-price">350G</span></span>
+                            <span class="dish-chip">셰퍼드 파이 잔치 블록 <span class="dish-price">375G</span></span>
+                            <span class="dish-chip">로스트 치킨 잔치 블록 <span class="dish-price">375G</span></span>
+                            <span class="dish-chip">꿀 바른 햄 잔치 블록 <span class="dish-price">375G</span></span>
+                            <span class="dish-chip">초콜릿 파이 <span class="dish-price">450G</span></span>
+                            <span class="dish-chip">빛나는 샐러드 잔치 블록 <span class="dish-price">450G</span></span>
+                            <span class="dish-chip">쌀 롤 메들리 잔치 블록 <span class="dish-price">650G</span></span>
                           </div>
                         </td>
                       </tr>
@@ -2286,13 +2286,14 @@ window.GUIDE_DATA = [
                         <td style="white-space:nowrap;vertical-align:top;"><strong>일반 포션</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">기본가</span></td>
                         <td>
                           <div class="dish-list">
-                            <span class="dish-chip">물병 <span class="dish-price">5G</span></span>
-                            <span class="dish-chip">평범한/진한 <span class="dish-price">10G</span></span>
-                            <span class="dish-chip">어색한 <span class="dish-price">15G</span></span>
-                            <span class="dish-chip">나약함 <span class="dish-price">60G</span></span>
+                            <span class="dish-chip">물병 <span class="dish-price">1G</span></span>
+                            <span class="dish-chip">평범한/진한 <span class="dish-price">5G</span></span>
+                            <span class="dish-chip">어색한 <span class="dish-price">10G</span></span>
+                            <span class="dish-chip">나약함 <span class="dish-price">40G</span></span>
+                            <span class="dish-chip">신속 <span class="dish-price">45G</span></span>
                             <span class="dish-chip">감염 <span class="dish-price">65G</span></span>
                             <span class="dish-chip">야간투시/구속 <span class="dish-price">70G</span></span>
-                            <span class="dish-chip">신속/점액/돌풍 <span class="dish-price">75G</span></span>
+                            <span class="dish-chip">점액/돌풍 <span class="dish-price">75G</span></span>
                             <span class="dish-chip">즉시피해/독/방적 <span class="dish-price">80G</span></span>
                             <span class="dish-chip">도약/느린낙하/수중호흡 <span class="dish-price">90G</span></span>
                             <span class="dish-chip">화염저항/치유 <span class="dish-price">100G</span></span>
@@ -2301,7 +2302,7 @@ window.GUIDE_DATA = [
                             <span class="dish-chip">거북도사 <span class="dish-price">130G</span></span>
                             <span class="dish-chip">시듦 <span class="dish-price">140G</span></span>
                           </div>
-                          <p style="margin-top:0.5rem;font-size:0.76rem;color:#a3a3a3;">※ 추가 보너스: 연장 +25G · 강화 +30G · 투척 +20G · 잔류 +45G</p>
+                          <p style="margin-top:0.5rem;font-size:0.76rem;color:#a3a3a3;">※ 추가 보너스: 연장 +10G · 강화 +15G · 투척 +10G · 잔류 +45G</p>
                         </td>
                       </tr>
                       <tr>
