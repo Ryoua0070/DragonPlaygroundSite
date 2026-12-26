@@ -700,6 +700,7 @@ window.GUIDE_DATA = [
               </div>
               <div>
                 <h3>릴리 NPC 환전 비율</h3>
+                <img src="assets/exchange.png" alt="릴리의 환전소 UI" style="width:100%;max-width:720px;display:block;margin:0.6rem auto 0.9rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
                     <thead><tr><th>구분</th><th>교환 비율</th><th>비고</th></tr></thead>
