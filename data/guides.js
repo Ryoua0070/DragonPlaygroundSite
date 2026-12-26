@@ -712,6 +712,67 @@ window.GUIDE_DATA = [
                 </div>
               </div>
             `
+          },
+          {
+            id: "commands-guide",
+            title: "명령어 모음",
+            excerpt: "기본·편의, 이동·소통·거래, 마을 등 서버에서 자주 사용하는 명령어 총정리입니다.",
+            essential: true,
+            readTime: "2분",
+            keywords: ["명령어", "커맨드", "클로버", "가방", "광장", "출석", "휴지통", "유저상점", "tpa", "tpahere", "거래", "마을"],
+            content: `
+              <div>
+                <h3>기본 &amp; 편의 명령어</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>명령어</th><th>기능</th></tr></thead>
+                    <tbody>
+                      <tr><td><code>/클로버</code></td><td>네잎클로버 지급 (미보유 시)</td></tr>
+                      <tr><td><code>/가방</code> / <code>/가방 1~3</code></td><td>개인 가방 선택 창 열기 또는 지정 번호 바로 소환</td></tr>
+                      <tr><td><code>/광장</code></td><td>광장으로 이동</td></tr>
+                      <tr><td><code>/출석</code></td><td>주간 출석부 열기</td></tr>
+                      <tr><td><code>/휴지통</code></td><td>아이템을 정리할 수 있는 휴지통 생성</td></tr>
+                      <tr><td><code>/유저상점</code></td><td>유저상점 메뉴 열기</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>이동 &amp; 거래 명령어</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>명령어</th><th>기능</th></tr></thead>
+                    <tbody>
+                      <tr><td><code>/tpa &lt;플레이어&gt;</code></td><td>상대방 위치로 순간이동 요청</td></tr>
+                      <tr><td><code>/tpahere &lt;플레이어&gt;</code></td><td>상대방을 내 위치로 소환 요청</td></tr>
+                      <tr><td><code>/거래 &lt;플레이어&gt;</code></td><td>상대방에게 1대1 거래 요청</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>마을 명령어</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>명령어</th><th>기능</th></tr></thead>
+                    <tbody>
+                      <tr><td><code>/마을</code></td><td>마을 메뉴 열기</td></tr>
+                      <tr><td><code>/마을 정보</code></td><td>소속 마을 정보 확인</td></tr>
+                      <tr><td><code>/마을 이동</code></td><td>소속 마을로 이동</td></tr>
+                      <tr><td><code>/마을 방문</code></td><td>다른 마을 방문 목록 열기</td></tr>
+                      <tr><td><code>/마을 생성</code></td><td>새 마을 생성</td></tr>
+                      <tr><td><code>/마을 가입</code></td><td>마을 가입 신청 목록 열기</td></tr>
+                      <tr><td><code>/마을 탈퇴</code></td><td>소속 마을 탈퇴</td></tr>
+                      <tr><td><code>/마을 기부</code></td><td>소속 마을에 골드 기부</td></tr>
+                      <tr><td><code>/마을 규칙</code></td><td>마을 규칙 확인</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="tip-box">
+                <strong>팁:</strong> 대부분의 기본·마을 기능은 <strong>네잎클로버 우클릭 메뉴</strong>에서도 편리하게 이용할 수 있습니다.
+              </div>
+            `
           }
         ]
       },
@@ -771,7 +832,7 @@ window.GUIDE_DATA = [
                 </div>
               </div>
             `
-          }
+          },
         ]
       },
       {
@@ -834,12 +895,12 @@ window.GUIDE_DATA = [
                     </thead>
                     <tbody>
                       <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon1.png" alt="새싹" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>1. 새싹</strong></div></td><td>-</td><td>기본 시작</td><td>-</td></tr>
-                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon2.png" alt="나무" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>2. 나무</strong></div></td><td>500</td><td>5,000 G + 튜토리얼 완료</td><td>치명타 확률 +5%, 직업 해금 티켓 2장</td></tr>
-                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon3.png" alt="브론즈" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>3. 브론즈</strong></div></td><td>5,000</td><td>10,000 G + 초급 시험의 인장</td><td>최대 체력 영구 +4, <strong>Home 2 해금</strong></td></tr>
-                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon4.png" alt="실버" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>4. 실버</strong></div></td><td>10,000</td><td>150,000 G + 10 젬</td><td>치명타 피해 +10%</td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon2.png" alt="나무" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>2. 나무</strong></div></td><td>1,000</td><td>5,000 G + 튜토리얼 완료</td><td>치명타 확률 +5%, 직업 해금 티켓 2장</td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon3.png" alt="브론즈" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>3. 브론즈</strong></div></td><td>8,000</td><td>10,000 G + 초급 시험의 인장</td><td>최대 체력 영구 +4, <strong>Home 2 해금</strong></td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon4.png" alt="실버" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>4. 실버</strong></div></td><td>11,500</td><td>150,000 G + 10 젬</td><td>치명타 피해 +10%</td></tr>
                       <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon5.png" alt="골드" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>5. 골드</strong></div></td><td>30,000</td><td>500,000 G + 25 젬 + 중급 시험의 인장</td><td>최대 체력 영구 +4, <strong>Home 3 해금</strong></td></tr>
-                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon6.png" alt="다이아" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>6. 다이아</strong></div></td><td>50,000</td><td>1,000,000 G + 50 젬</td><td>치명타 확률 +5%, 치명타 피해 +10%</td></tr>
-                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon7.png" alt="마스터" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>7. 마스터</strong></div></td><td>100,000</td><td>5,000,000 G + 500 젬 + 상급 시험의 인장</td><td>최대 체력 영구 +4</td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon6.png" alt="다이아" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>6. 다이아</strong></div></td><td>55,000</td><td>1,000,000 G + 50 젬</td><td>치명타 확률 +5%, 치명타 피해 +10%</td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon7.png" alt="마스터" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>7. 마스터</strong></div></td><td>85,000</td><td>5,000,000 G + 500 젬 + 상급 시험의 인장</td><td>최대 체력 영구 +4</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -863,7 +924,7 @@ window.GUIDE_DATA = [
                         <div title="철 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/iron_block_3d.png" alt="철 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
                         <div title="참나무 원목" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/log_oak_3d.png" alt="참나무 원목" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
                         <div title="철 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/iron_block_3d.png" alt="철 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
-                        <div title="위더 스켈레톤 해골" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/wither_skeleton_skull_3d.png" alt="위더 스켈레톤 해골" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
+                        <div title="블레이즈 막대" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/blaze_rod.png" alt="블레이즈 막대" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
                         <div title="철 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/iron_block_3d.png" alt="철 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
                         <div title="참나무 원목" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/log_oak_3d.png" alt="참나무 원목" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
                         <div title="철 블록" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:5px;"><img src="assets/materials/iron_block_3d.png" alt="철 블록" style="width:36px;height:36px;image-rendering:pixelated;" /></div>
@@ -875,7 +936,7 @@ window.GUIDE_DATA = [
                         <span style="font-size:0.72rem;color:#f5f5f5;font-weight:600;">초급 인장 ×1</span>
                       </div>
                     </div>
-                    <p style="margin:0.65rem 0 0;font-size:0.82rem;color:#c4c4c4;">재료 합계: 참나무 원목 <strong>4개</strong> · 철 블록 <strong>4개</strong> · 위더 스켈레톤 해골 <strong>1개</strong></p>
+                    <p style="margin:0.65rem 0 0;font-size:0.82rem;color:#c4c4c4;">재료 합계: 참나무 원목 <strong>4개</strong> · 철 블록 <strong>4개</strong> · 블레이즈 막대 <strong>1개</strong></p>
                   </div>
 
                   <div style="padding:1rem;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:12px;">
@@ -934,7 +995,7 @@ window.GUIDE_DATA = [
                 </div>
               </div>
             `
-          }
+          },
         ]
       },
       {
@@ -964,6 +1025,67 @@ window.GUIDE_DATA = [
                   <li><strong>치명타 확률 (CR)</strong>: 2% / 4% / 6% / 8% / 10%</li>
                   <li><strong>치명타 피해 (CDM)</strong>: 3% / 5% / 7% / 10%</li>
                 </ul>
+              </div>
+            `
+          },
+          {
+            id: "enchant-gacha",
+            title: "인챈트 뽑기",
+            excerpt: "마법 부여대에서 골드로 인챈트 북을 뽑고, 마법의 인장으로 원하는 인챈트를 교환할 수 있습니다.",
+            essential: true,
+            readTime: "3분",
+            keywords: ["인챈트", "인첸트", "마법 부여대", "뽑기", "가챠", "천장", "마법의 인장", "수선", "약탈", "행운", "보호", "효율", "섬세한 손길", "날카로움"],
+            content: `
+              <img src="assets/enchant-gacha.jpg" alt="인챈트 뽑기 UI" style="width:100%;max-width:720px;display:block;margin:0 auto 1rem;border-radius:12px;border:1px solid rgba(255,255,255,0.12);" />
+              <div>
+                <h3>이용 방법 &amp; 기본 규칙</h3>
+                <ul>
+                  <li><strong>진행 위치</strong>: <strong>마법 부여대(인챈트 테이블)</strong> 우클릭</li>
+                  <li><strong>뽑기 비용</strong>: 1회 <strong>2,000 G</strong> / 10회 <strong>20,000 G</strong></li>
+                  <li><strong>마법의 인장 적립</strong>: 1회 뽑기마다 <strong>마법의 인장 2개</strong>를 획득해 교환 상점에서 원하는 인챈트 북으로 바꿀 수 있습니다.</li>
+                  <li><strong>획득 레벨</strong>: 뽑기·교환으로 얻는 모든 인챈트 북은 <strong>레벨 1</strong> 기준으로 지급됩니다.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>확정(천장) 시스템</h3>
+                <ul>
+                  <li><strong>2티어 이상 확정</strong>: <strong>10회</strong>마다 2티어 이상 인챈트 1권 확정</li>
+                  <li><strong>1티어 확정</strong>: <strong>100회</strong>마다 1티어 인챈트 1권 확정</li>
+                </ul>
+              </div>
+              <div>
+                <h3>티어별 확률 · 교환 가격 · 목록</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>티어</th><th>확률</th><th>인장 교환가</th><th>등장 인챈트</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <td style="white-space:nowrap;"><strong>1티어</strong></td>
+                        <td><strong>2%</strong></td>
+                        <td>300개</td>
+                        <td style="text-align:left;">수선, 약탈, 행운, 보호</td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;"><strong>2티어</strong></td>
+                        <td><strong>8%</strong></td>
+                        <td>200개</td>
+                        <td style="text-align:left;">효율, 섬세한 손길, 날카로움, 가벼운 착지, 집전, 무한</td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;"><strong>3티어</strong></td>
+                        <td><strong>30%</strong></td>
+                        <td>120개</td>
+                        <td style="text-align:left;">내구성, 신속한 잠행, 힘, 화염, 발화, 돌진, 영혼 가속, 화염으로부터 보호, 폭발로부터 보호, 발사체로부터 보호, 물갈퀴, 돌풍, 육중</td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;"><strong>4티어</strong></td>
+                        <td><strong>60%</strong></td>
+                        <td>50개</td>
+                        <td style="text-align:left;">바다의 행운, 미끼, 밀치기, 밀어내기, 가시, 강타, 살충, 차가운 걸음, 격파, 관통, 빠른 장전, 다중 발사, 급류, 충성, 찌르기</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
               </div>
             `
           },
@@ -1210,7 +1332,7 @@ window.GUIDE_DATA = [
                 </div>
               </div>
             `
-          }
+          },
         ]
       },
       {
@@ -1398,7 +1520,7 @@ window.GUIDE_DATA = [
                 </div>
               </div>
             `
-          }
+          },
         ]
       },
       {
@@ -1477,7 +1599,7 @@ window.GUIDE_DATA = [
           <span class="level-req-ticket">직업 레벨업 티켓 4장</span>
         </div>
       </div>
-      <p class="level-req-note">※ 직업 해금 티켓은 모험가 협회(티어 승급 등)에서, 직업 레벨업 티켓은 일일 퀘스트 보상으로 획득할 수 있습니다.</p>
+      <p class="level-req-note">※ 직업 해금 티켓은 모험가 협회(티어 승급 등)에서, 직업 레벨업 티켓은 일일 퀘스트 보상(보유량·소모량 합산 최대 50장)으로 획득할 수 있습니다.</p>
     `,
     subsections: [
       {
@@ -1526,11 +1648,11 @@ window.GUIDE_DATA = [
                   <table class="wiki-table">
                     <thead><tr><th>레벨</th><th>효과</th></tr></thead>
                     <tbody>
-                      <tr><td><strong>Lv.1</strong></td><td>농부 직업 해금, <strong>파머스 작물 심기·수확 해금</strong>, 작물 수확 EXP 획득 및 농부 상점 이용</td></tr>
-                      <tr><td><strong>Lv.2</strong></td><td><strong>초보 숙련가</strong> — 수확물 판매 시 <strong>+20% 추가 수익</strong></td></tr>
-                      <tr><td><strong>Lv.3</strong></td><td><strong>중급 숙련가</strong> — 수확 시 <strong>30% 확률</strong>로 같은 작물 1개 추가 드롭</td></tr>
-                      <tr><td><strong>Lv.4</strong></td><td><strong>고급 숙련가</strong> — 괭이를 들고 수확 시 <strong>5×5 광역 수확</strong></td></tr>
-                      <tr><td><strong>Lv.5</strong></td><td><strong>직업 장인</strong> — 수확 시 낮은 확률로 특수 작물 1개 추가 획득</td></tr>
+                      <tr><td><strong>Lv.1</strong></td><td><strong>직업 배우기</strong> — 농부 전용 상점 이용</td></tr>
+                      <tr><td><strong>Lv.2</strong></td><td><strong>초보 숙련가</strong> — 수확물 판매 시 <strong>20% 추가 수익</strong></td></tr>
+                      <tr><td><strong>Lv.3</strong></td><td><strong>중급 숙련가</strong> — 수확 시 <strong>30% 확률</strong>로 같은 작물 1개 추가</td></tr>
+                      <tr><td><strong>Lv.4</strong></td><td><strong>고급 숙련가</strong> — 괭이 수확 범위 증가 (<strong>5 × 5</strong>)</td></tr>
+                      <tr><td><strong>Lv.5</strong></td><td><strong>직업 장인</strong> — 수확 시 낮은 확률로 <strong>특수 작물</strong> 획득 (골드: 50배 / 레인보우: 100배)</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -1540,6 +1662,19 @@ window.GUIDE_DATA = [
                 농부 <strong>Lv.5</strong> 달성 후 밀·당근·감자·비트를 수확하면 기본 드롭에 더해 낮은 확률로 특수 작물이 추가로 등장합니다.<br />
                 • <strong>✨ 골든 작물</strong>: 3% 확률 획득 · 기본 판매가의 <strong>50배</strong><br />
                 • <strong>🌈 레인보우 작물</strong>: 0.3% 확률 획득 · 기본 판매가의 <strong>100배</strong>
+              </div>
+              <div>
+                <h3>📈 작물별 수확 EXP</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>획득 EXP</th><th>대상 작물</th></tr></thead>
+                    <tbody>
+                      <tr><td style="white-space:nowrap;"><strong>+3 EXP</strong></td><td>비트, 코코아 콩</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>+2 EXP</strong></td><td>밀, 당근, 감자, 사탕수수, 쌀, 양파, 토마토, 양배추</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>0 EXP</strong></td><td>호박, 수박</td></tr>
+                    </tbody>
+                  </table>
+                </div>
               </div>
               <div>
                 <h3>🛒 상점 구매 목록</h3>
@@ -1655,11 +1790,31 @@ window.GUIDE_DATA = [
                   <table class="wiki-table">
                     <thead><tr><th>레벨</th><th>효과</th></tr></thead>
                     <tbody>
-                      <tr><td><strong>Lv.1</strong></td><td>광부 직업 해금, 광물 채굴 EXP 획득 및 광부 상점 이용</td></tr>
-                      <tr><td><strong>Lv.2</strong></td><td><strong>피버타임</strong> 해금 (곡괭이 채굴 시 게이지 누적 → 100 도달 시 발동)</td></tr>
-                      <tr><td><strong>Lv.3</strong></td><td><strong>숙련 보너스</strong> 해금 (광부 상점 광물 판매가 <strong>+20%</strong>)</td></tr>
-                      <tr><td><strong>Lv.4</strong></td><td><strong>시간제 전용 광산</strong> 해금 (전용 광산 입장권 구매 및 입장 가능)</td></tr>
-                      <tr><td><strong>Lv.5</strong></td><td><strong>광물 골렘</strong> 해금 (광물 채굴 시 일정 확률로 광물 골렘 소환)</td></tr>
+                      <tr><td><strong>Lv.1</strong></td><td><strong>직업 배우기</strong> — 광부 전용 상점 오픈</td></tr>
+                      <tr><td><strong>Lv.2</strong></td><td><strong>초보 숙련가</strong> — 광물·돌 채굴 시 피버 게이지 충전, 100% 도달 시 <strong>성급함 III (15초)</strong> 발동</td></tr>
+                      <tr><td><strong>Lv.3</strong></td><td><strong>중급 숙련가</strong> — 광물 판매 시 <strong>20% 추가 수익</strong></td></tr>
+                      <tr><td><strong>Lv.4</strong></td><td><strong>고급 숙련가</strong> — 광산 입장권 구매 및 사용 오픈</td></tr>
+                      <tr><td><strong>Lv.5</strong></td><td><strong>직업 장인</strong> — 광물 채굴 시 <strong>2.5% 확률</strong>로 광물 골렘 소환</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>📈 광물별 채굴 EXP</h3>
+                <p style="margin-bottom:0.5rem;color:#a3a3a3;font-size:0.84rem;">※ 심층암 광석 및 네더 금 광석도 일반 광석과 동일한 EXP가 지급됩니다.</p>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>획득 EXP</th><th>광물</th></tr></thead>
+                    <tbody>
+                      <tr><td style="white-space:nowrap;"><strong>+25 EXP</strong></td><td>오팔 광석</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>+20 EXP</strong></td><td>루비 광석</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>+15 EXP</strong></td><td>사파이어 광석</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>+10 EXP</strong></td><td>에메랄드 광석</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>+8 EXP</strong></td><td>다이아몬드 광석</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>+7 EXP</strong></td><td>금 광석, 레드스톤 광석, 청금석 광석</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>+5 EXP</strong></td><td>철 광석</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>+3 EXP</strong></td><td>구리 광석, 네더 석영 광석</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>+2 EXP</strong></td><td>석탄 광석</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -1774,11 +1929,11 @@ window.GUIDE_DATA = [
                   <table class="wiki-table">
                     <thead><tr><th>레벨</th><th>효과</th></tr></thead>
                     <tbody>
-                      <tr><td><strong>Lv.1</strong></td><td>요리사 직업 해금, <strong>레시피 14종 해금</strong> 및 요리 납품 상점 이용</td></tr>
-                      <tr><td><strong>Lv.2</strong></td><td><strong>레시피 14종 해금</strong>, 요리 판매 시 <strong>+10% 보너스</strong></td></tr>
-                      <tr><td><strong>Lv.3</strong></td><td><strong>레시피 11종 해금</strong></td></tr>
-                      <tr><td><strong>Lv.4</strong></td><td><strong>레시피 3종 해금</strong>, 요리 판매 시 <strong>+20% 보너스</strong></td></tr>
-                      <tr><td><strong>Lv.5</strong></td><td><strong>레시피 8종 해금</strong>, 요리 제작 시 일정 확률로 <strong>미슐랭 등급</strong> 탄생</td></tr>
+                      <tr><td><strong>Lv.1</strong></td><td><strong>직업 배우기</strong> — 요리사 전용 상점 오픈</td></tr>
+                      <tr><td><strong>Lv.2</strong></td><td><strong>초보 숙련가</strong> — 레시피 해금 · 판매 수익 <strong>10% 추가</strong></td></tr>
+                      <tr><td><strong>Lv.3</strong></td><td><strong>중급 숙련가</strong> — 레시피 해금</td></tr>
+                      <tr><td><strong>Lv.4</strong></td><td><strong>고급 숙련가</strong> — 레시피 해금 · 판매 수익 <strong>20% 추가</strong></td></tr>
+                      <tr><td><strong>Lv.5</strong></td><td><strong>직업 장인</strong> — 레시피 해금, 요리 완료 시 <strong>10% 확률</strong>로 <strong>미슐랭 효과</strong> 부여 (기본 판매가의 10배)</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -1787,6 +1942,102 @@ window.GUIDE_DATA = [
                 <strong>⭐ 미슐랭 등급이란?</strong><br />
                 요리사 <strong>Lv.5</strong> 달성 후 요리를 직접 제작하면 <strong>10% 확률</strong>로 <code>등급 : 미슐랭</code>이 부여됩니다.<br />
                 • 미슐랭 요리는 에밀리 상점에 납품할 때 기본 판매가의 <strong>10배</strong> 가격으로 매입되며, 레벨 판매 보너스(+20%)도 함께 적용됩니다.
+              </div>
+              <div>
+                <h3>📈 요리별 제작 EXP</h3>
+                <p style="margin-bottom:0.55rem;color:#a3a3a3;font-size:0.84rem;">요리 제작 시 기본 판매가 기준(<code>판매가 ÷ 100</code> 올림)으로 EXP가 지급됩니다.</p>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>레벨</th><th>요리별 제작 EXP (50종)</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.1</strong></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">달콤한 베리 쿠키 <span class="dish-price">+1</span></span>
+                            <span class="dish-chip">달콤한 쿠키 <span class="dish-price">+3</span></span>
+                            <span class="dish-chip">수박 주스 <span class="dish-price">+5</span></span>
+                            <span class="dish-chip">혼합 샐러드 <span class="dish-price">+5</span></span>
+                            <span class="dish-chip">과일 샐러드 <span class="dish-price">+6</span></span>
+                            <span class="dish-chip">달걀 샌드위치 <span class="dish-price">+6</span></span>
+                            <span class="dish-chip">수박바 <span class="dish-price">+6</span></span>
+                            <span class="dish-chip">채소 수프 <span class="dish-price">+6</span></span>
+                            <span class="dish-chip">켈프 롤 <span class="dish-price">+6</span></span>
+                            <span class="dish-chip">대구 롤 <span class="dish-price">+8</span></span>
+                            <span class="dish-chip">버섯밥 <span class="dish-price">+8</span></span>
+                            <span class="dish-chip">베이컨 샌드위치 <span class="dish-price">+8</span></span>
+                            <span class="dish-chip">양파 수프 <span class="dish-price">+8</span></span>
+                            <span class="dish-chip">연어 롤 <span class="dish-price">+8</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.2</strong></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">사과 에이드 <span class="dish-price">+8</span></span>
+                            <span class="dish-chip">코코아 <span class="dish-price">+8</span></span>
+                            <span class="dish-chip">볶음밥 <span class="dish-price">+9</span></span>
+                            <span class="dish-chip">속을 채운 구운감자 <span class="dish-price">+9</span></span>
+                            <span class="dish-chip">닭고기 수프 <span class="dish-price">+11</span></span>
+                            <span class="dish-chip">만두 <span class="dish-price">+11</span></span>
+                            <span class="dish-chip">베이컨과 달걀 <span class="dish-price">+11</span></span>
+                            <span class="dish-chip">생선 스튜 <span class="dish-price">+11</span></span>
+                            <span class="dish-chip">소고기 스튜 <span class="dish-price">+11</span></span>
+                            <span class="dish-chip">양배추 롤 <span class="dish-price">+11</span></span>
+                            <span class="dish-chip">치킨 샌드위치 <span class="dish-price">+11</span></span>
+                            <span class="dish-chip">미트볼 파스타 <span class="dish-price">+12</span></span>
+                            <span class="dish-chip">양갈비 파스타 <span class="dish-price">+12</span></span>
+                            <span class="dish-chip">햄버거 <span class="dish-price">+12</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.3</strong></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">라따뚜이 <span class="dish-price">+11</span></span>
+                            <span class="dish-chip">채소 국수 <span class="dish-price">+11</span></span>
+                            <span class="dish-chip">구운 대구 스튜 <span class="dish-price">+12</span></span>
+                            <span class="dish-chip">국수 수프 <span class="dish-price">+12</span></span>
+                            <span class="dish-chip">바베큐 구이 <span class="dish-price">+12</span></span>
+                            <span class="dish-chip">양고기 랩 <span class="dish-price">+12</span></span>
+                            <span class="dish-chip">호박 수프 <span class="dish-price">+12</span></span>
+                            <span class="dish-chip">구운 양갈비 정식 <span class="dish-price">+14</span></span>
+                            <span class="dish-chip">속 채운 호박 <span class="dish-price">+14</span></span>
+                            <span class="dish-chip">스테이크와 감자 <span class="dish-price">+14</span></span>
+                            <span class="dish-chip">훈제 연어 회 <span class="dish-price">+14</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.4</strong></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">네더 샐러드 <span class="dish-price">+11</span></span>
+                            <span class="dish-chip">발광 열매 커스터드 <span class="dish-price">+12</span></span>
+                            <span class="dish-chip">오징어 먹물 파스타 <span class="dish-price">+15</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.5</strong></td>
+                        <td>
+                          <div class="dish-list">
+                            <span class="dish-chip">사과 파이 <span class="dish-price">+18</span></span>
+                            <span class="dish-chip">초콜릿 파이 <span class="dish-price">+21</span></span>
+                            <span class="dish-chip">달콤한 열매 치즈케이크 <span class="dish-price">+24</span></span>
+                            <span class="dish-chip">쌀 롤 메들리 잔치 블록 <span class="dish-price">+27</span></span>
+                            <span class="dish-chip">빛나는 샐러드 잔치 블록 <span class="dish-price">+30</span></span>
+                            <span class="dish-chip">셰퍼드 파이 잔치 블록 <span class="dish-price">+30</span></span>
+                            <span class="dish-chip">로스트 치킨 잔치 블록 <span class="dish-price">+33</span></span>
+                            <span class="dish-chip">꿀 바른 햄 잔치 블록 <span class="dish-price">+36</span></span>
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
               </div>
               <div>
                 <h3>🛒 상점 구매 & 판매 목록</h3>
@@ -1925,11 +2176,11 @@ window.GUIDE_DATA = [
                   <table class="wiki-table">
                     <thead><tr><th>레벨</th><th>효과</th></tr></thead>
                     <tbody>
-                      <tr><td><strong>Lv.1</strong></td><td>연금술사 직업 해금, 양조대 사용 및 포션 판매 상점 이용</td></tr>
-                      <tr><td><strong>Lv.2</strong></td><td><strong>재료 반환</strong> 해금 (양조 시 <strong>30% 확률</strong>로 재료 반환)</td></tr>
-                      <tr><td><strong>Lv.3</strong></td><td><strong>정화</strong> 해금 (양조 시 <strong>60% 확률</strong>로 정화 효과 발동)</td></tr>
-                      <tr><td><strong>Lv.4</strong></td><td><strong>강화 포션 6종 레시피</strong> 구매 및 양조 해금 (응축된 메아리 핵 사용)</td></tr>
-                      <tr><td><strong>Lv.5</strong></td><td><div class="cell-with-action"><span><strong>아티펙트 제작 해금</strong></span><button type="button" class="inline-doc-btn" data-jump-category="artifacts">아티펙트 문서 <i data-lucide="chevron-right" class="icon-xs"></i></button></div></td></tr>
+                      <tr><td><strong>Lv.1</strong></td><td><strong>직업 배우기</strong> — 연금술사 전용 상점 오픈</td></tr>
+                      <tr><td><strong>Lv.2</strong></td><td><strong>초보 숙련가</strong> — 양조 완료 시 <strong>30% 확률</strong>로 양조 재료 반환</td></tr>
+                      <tr><td><strong>Lv.3</strong></td><td><strong>중급 숙련가</strong> — 해로운 상태이상 부여 시 <strong>20% 확률</strong>로 즉시 정화</td></tr>
+                      <tr><td><strong>Lv.4</strong></td><td><strong>고급 숙련가</strong> — 강화 포션 레시피 구매 및 제작 가능</td></tr>
+                      <tr><td><strong>Lv.5</strong></td><td><div class="cell-with-action"><span><strong>직업 장인</strong> — 아티팩트 제작 해금</span><button type="button" class="inline-doc-btn" data-jump-category="artifacts">아티팩트 문서 <i data-lucide="chevron-right" class="icon-xs"></i></button></div></td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -1988,6 +2239,19 @@ window.GUIDE_DATA = [
                 • <strong>획득처</strong>: 고대도시의 <strong>워든(Warden)</strong> 처치 시 <strong>100% 확정 드롭 (1개)</strong><br />
                 • <strong>활용처</strong>: ① Lv.4 <strong>강화 포션 6종 양조</strong> 재료 · ② Lv.5 <strong>연금 합성대 일반 아티팩트 제작</strong> 선택 재료(도감 미등록 아티팩트 등장 가중치 ×3배)<br />
                 • <strong>참고</strong>: 강화 포션 6종은 직접 전투 버프로 쓸 뿐만 아니라, Lv.5 일반 아티팩트 제작 시 원하는 아티팩트를 저격하는 핵심 재료로도 사용됩니다.
+              </div>
+              <div>
+                <h3>📈 양조 단계별 EXP</h3>
+                <div class="wiki-table-wrap">
+                  <table class="wiki-table">
+                    <thead><tr><th>양조 단계</th><th>예시</th><th>획득 EXP</th></tr></thead>
+                    <tbody>
+                      <tr><td style="white-space:nowrap;"><strong>중간 → 중간</strong></td><td>물병 → 평범한 / 어색한 / 진한 물약</td><td><strong>+1 EXP</strong></td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>중간 → 완성</strong></td><td>어색한 물약 → 힘 / 신속 / 재생 등 기본 포션</td><td><strong>+3 EXP</strong></td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>완성 → 완성</strong></td><td>강화(II), 연장, 투척, 잔류 변환 등</td><td><strong>+2 EXP</strong></td></tr>
+                    </tbody>
+                  </table>
+                </div>
               </div>
               <div>
                 <h3>🛒 상점 구매 목록</h3>
@@ -2156,7 +2420,7 @@ window.GUIDE_DATA = [
                 </div>
               </div>
             `
-          }
+          },
         ]
       },
       {
@@ -2206,9 +2470,9 @@ window.GUIDE_DATA = [
                   <table class="wiki-table">
                     <thead><tr><th>성급</th><th>골드</th><th>젬</th><th>모험 EXP</th><th>추가 보상</th></tr></thead>
                     <tbody>
-                      <tr><td><strong>★☆☆ </strong></td><td>2,000 G</td><td>5 젬</td><td>100 EXP</td><td>직업 레벨업 티켓 1장</td></tr>
-                      <tr><td><strong>★★☆ </strong></td><td>3,000 G</td><td>10 젬</td><td>200 EXP</td><td>직업 레벨업 티켓 1장</td></tr>
-                      <tr><td><strong>★★★ </strong></td><td>7,000 G</td><td>40 젬</td><td>350 EXP</td><td>직업 레벨업 티켓 1장</td></tr>
+                      <tr><td><strong>★☆☆ </strong></td><td>2,000 G</td><td>5 젬</td><td>500 EXP</td><td>직업 레벨업 티켓 1장</td></tr>
+                      <tr><td><strong>★★☆ </strong></td><td>3,000 G</td><td>10 젬</td><td>900 EXP</td><td>직업 레벨업 티켓 1장</td></tr>
+                      <tr><td><strong>★★★ </strong></td><td>7,000 G</td><td>40 젬</td><td>1,500 EXP</td><td>직업 레벨업 티켓 1장</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -2257,7 +2521,8 @@ window.GUIDE_DATA = [
                 <strong>※ 카운트 주의사항</strong><br />
                 • <strong>광질</strong>: <code>섬세한 손길</code> 인챈트 도구로 캔 광석은 카운트되지 않습니다.<br />
                 • <strong>골드 벌기</strong>: 송금 · 유저상점 판매 · 출석 보상으로 얻은 골드는 제외됩니다.<br />
-                • <strong>나무 베기</strong>: 플레이어가 직접 설치한 원목을 다시 캐는 경우는 제외됩니다.
+                • <strong>나무 베기</strong>: 플레이어가 직접 설치한 원목을 다시 캐는 경우는 제외됩니다.<br />
+                • <strong>직업 레벨업 티켓 한도</strong>: 보유량과 직업 승급에 소모한 수량을 합쳐 최대 <strong>50장</strong>까지만 획득할 수 있습니다.
               </div>
             `
           },
