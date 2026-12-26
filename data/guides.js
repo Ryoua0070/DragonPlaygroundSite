@@ -2351,17 +2351,17 @@ window.GUIDE_DATA = [
                   <table class="wiki-table">
                     <thead><tr><th>단계</th><th>목표</th><th>보상</th></tr></thead>
                     <tbody>
-                      <tr><td><strong>1-1 야생 기초 생활</strong></td><td>철 곡괭이, 철 갑옷 전신, 용광로·훈연기 제작</td><td>2,000 G</td></tr>
-                      <tr><td><strong>1-2 더욱 좋은 것으로</strong></td><td>다이아 채광, 다이아 곡괭이, 흑요석 채광, 인챈트 테이블 상호작용</td><td>5,000 G</td></tr>
-                      <tr><td><strong>1-3 새로운 곳으로</strong></td><td>네더 입장, 석영 32개 채광, 블레이즈 2마리 처치</td><td>7,000 G</td></tr>
-                      <tr><td><strong>1-4 숙련된 야생 전문가</strong></td><td>고대 잔해 4개 채광, 네더라이트 도구 제작, 엔드 레이드 참여·보상</td><td>25,000 G</td></tr>
-                      <tr><td><strong>1-5 여정의 끝</strong></td><td>겉날개 제작, 충전형 무제한 폭죽 제작, 마스터 티어 달성</td><td>100,000 G</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>1-1 야생 기초 생활</strong></td><td style="text-align:left;">• 철 곡괭이 제작<br />• 철 갑옷 전신 착용<br />• 용광로·훈연기 각각 제작</td><td>2,000 G</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>1-2 더욱 좋은 것으로</strong></td><td style="text-align:left;">• 다이아몬드 채광<br />• 다이아몬드 곡괭이 제작<br />• 흑요석 채광<br />• 인챈트 테이블 상호작용</td><td>5,000 G</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>1-3 새로운 곳으로</strong></td><td style="text-align:left;">• 네더 입장<br />• 석영 32개 채광<br />• 블레이즈 2마리 처치</td><td>7,000 G</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>1-4 숙련된 야생 전문가</strong></td><td style="text-align:left;">• 고대 잔해 4개 채광<br />• 네더라이트 도구 1개 제작<br />• 엔드 레이드 참여 및 보상 획득</td><td>25,000 G</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>1-5 여정의 끝</strong></td><td style="text-align:left;">• 겉날개 제작<br />• 충전형 무제한 폭죽 제작<br />• 최고 티어 달성</td><td>100,000 G</td></tr>
                     </tbody>
                   </table>
                 </div>
               </div>
               <div class="tip-box">
-                <strong>★ 완주 보상:</strong> 야생(광활한 세계)과 직업(생업 전선) 메인 퀘스트를 모두 완료하면 <strong>전설 겉날개 스킨 [봄날의 클로버]</strong>를 획득할 수 있습니다.
+                <strong>★ 완주 보상:</strong> 야생(광활한 세계)과 직업(생업 전선) 메인 퀘스트를 모두 완료하면 <strong>전설 겉날개 스킨 각인서 [봄날의 클로버]</strong>를 획득할 수 있습니다.
               </div>
             `
           },
@@ -2381,31 +2381,31 @@ window.GUIDE_DATA = [
                     <tbody>
                       <tr>
                         <td style="white-space:nowrap;"><strong>2-1 직업 기초 생활</strong></td>
-                        <td>테오(농부) · 에밀리(요리사) · 알프레드(광부) · 라스티야(연금술사)에게 말을 걸어 4개 직업 해금</td>
+                        <td style="text-align:left;">• 테오에게 말을 걸어 &lt;농부&gt; 직업을 해금하세요<br />• 에밀리에게 말을 걸어 &lt;요리사&gt; 직업을 해금하세요<br />• 알프레드에게 말을 걸어 &lt;광부&gt; 직업을 해금하세요<br />• 라스티야에게 말을 걸어 &lt;연금술사&gt; 직업을 해금하세요</td>
                         <td>직업 해금 티켓 1장</td>
                         <td>3,000 G · 10 젬</td>
                       </tr>
                       <tr>
                         <td style="white-space:nowrap;"><strong>2-2 초급자</strong></td>
-                        <td>농부 · 요리사 · 광부 · 연금술사 <strong>Lv.2</strong> 달성</td>
+                        <td style="text-align:left;">• &lt;농부&gt;의 레벨을 2로 올리세요<br />• &lt;요리사&gt;의 레벨을 2로 올리세요<br />• &lt;광부&gt;의 레벨을 2로 올리세요<br />• &lt;연금술사&gt;의 레벨을 2로 올리세요</td>
                         <td>500 EXP + 직업 레벨업 티켓 1장</td>
                         <td>8,000 G · 25 젬</td>
                       </tr>
                       <tr>
                         <td style="white-space:nowrap;"><strong>2-3 숙련자</strong></td>
-                        <td>농부 · 요리사 · 광부 · 연금술사 <strong>Lv.3</strong> 달성</td>
+                        <td style="text-align:left;">• &lt;농부&gt;의 레벨을 3로 올리세요<br />• &lt;요리사&gt;의 레벨을 3로 올리세요<br />• &lt;광부&gt;의 레벨을 3로 올리세요<br />• &lt;연금술사&gt;의 레벨을 3로 올리세요</td>
                         <td>2,000 EXP + 직업 레벨업 티켓 2장</td>
                         <td>20,000 G · 50 젬</td>
                       </tr>
                       <tr>
                         <td style="white-space:nowrap;"><strong>2-4 전문가</strong></td>
-                        <td>농부 · 요리사 · 광부 · 연금술사 <strong>Lv.4</strong> 달성</td>
+                        <td style="text-align:left;">• &lt;농부&gt;의 레벨을 4로 올리세요<br />• &lt;요리사&gt;의 레벨을 4로 올리세요<br />• &lt;광부&gt;의 레벨을 4로 올리세요<br />• &lt;연금술사&gt;의 레벨을 4로 올리세요</td>
                         <td>5,000 EXP + 직업 레벨업 티켓 3장</td>
                         <td>50,000 G · 100 젬</td>
                       </tr>
                       <tr>
                         <td style="white-space:nowrap;"><strong>2-5 마스터</strong></td>
-                        <td>농부 · 요리사 · 광부 · 연금술사 <strong>Lv.5</strong> 달성</td>
+                        <td style="text-align:left;">• &lt;농부&gt;의 레벨을 5로 올리세요<br />• &lt;요리사&gt;의 레벨을 5로 올리세요<br />• &lt;광부&gt;의 레벨을 5로 올리세요<br />• &lt;연금술사&gt;의 레벨을 5로 올리세요</td>
                         <td>20,000 EXP + 직업 레벨업 티켓 4장</td>
                         <td>120,000 G · 200 젬</td>
                       </tr>
@@ -2415,7 +2415,7 @@ window.GUIDE_DATA = [
               </div>
               <div class="tip-box">
                 <div class="cell-with-action">
-                  <span><strong>★ 완주 보상:</strong> 야생(광활한 세계)과 직업(생업 전선) 메인 퀘스트를 모두 완료하면 <strong>전설 겉날개 스킨 [봄날의 클로버]</strong>를 획득할 수 있습니다.<br /><strong>💡 팁:</strong> 직업 해금 티켓은 모험가 협회(티어 승급), 직업 레벨업 티켓은 일일 퀘스트 보상으로 획득할 수 있습니다.</span>
+                  <span><strong>★ 완주 보상:</strong> 야생(광활한 세계)과 직업(생업 전선) 메인 퀘스트를 모두 완료하면 <strong>전설 겉날개 스킨 각인서 [봄날의 클로버]</strong>를 획득할 수 있습니다.<br /><strong>💡 팁:</strong> 직업 해금 티켓은 모험가 협회(티어 승급), 직업 레벨업 티켓은 일일 퀘스트 보상으로 획득할 수 있습니다.</span>
                   <button type="button" class="inline-doc-btn" data-jump-category="jobs">직업 가이드 <i data-lucide="chevron-right" class="icon-xs"></i></button>
                 </div>
               </div>
