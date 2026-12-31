@@ -435,6 +435,7 @@ window.GUIDE_DATA = [
                 <ul>
                   <li><strong>우클릭</strong>: 네잎클로버 메인 메뉴 열기</li>
                   <li><strong>쉬프트 + 우클릭</strong>: <strong>개인 가방</strong> 바로 열기</li>
+                  <li><strong>왼손 장착 + 웅크리기</strong>: <strong>줌(확대)</strong> 기능 사용 (마우스 휠로 배율 조절)</li>
                   <li><strong>다른 플레이어 우클릭</strong>: 상대방 프로필 확인, 송금하기, 거래하기</li>
                 </ul>
               </div>
@@ -452,10 +453,10 @@ window.GUIDE_DATA = [
                 <ul>
                   <li><strong>왼쪽 직업 탭</strong>: 농사 · 채광 · 요리 · 연금술 등 각 직업의 현황을 바로 확인합니다.</li>
                   <li><strong>플레이 타임 &amp; 캐릭터</strong>: 좌측 카드 상단에서 누적 플레이 타임을 확인할 수 있습니다.</li>
-                  <li><strong>닉네임 변경</strong>: 우측 상단 닉네임 옆 연필 아이콘을 눌러 닉네임을 변경할 수 있습니다.</li>
+                  <li><strong>닉네임 변경</strong>: 우측 상단 닉네임 옆 연필 아이콘을 눌러 닉네임을 변경할 수 있습니다. (비용 <strong>100 젬</strong> · <strong>2~6글자</strong> 한글/영문/숫자)</li>
                   <li><strong>모험가 티어 &amp; EXP</strong>: 현재 티어 아이콘과 다음 티어 승급까지 필요한 경험치 진행도를 표시합니다.</li>
                   <li><strong>아티팩트 슬롯 (최대 3개)</strong>: 장착 중인 아티팩트와 각인 단계(★)를 확인하고, 슬롯을 눌러 장착·각인하거나 <strong>전체 해제</strong>할 수 있습니다.</li>
-                  <li><strong>추가 옵션</strong>: 현재 적용 중인 <strong>최대 체력 · 치명타 확률 · 치명타 피해</strong> 보너스 스탯을 한눈에 확인합니다.</li>
+                  <li><strong>추가 옵션</strong>: 현재 적용 중인 <strong>최대 체력 · 치명타 확률 · 치명타 피해</strong> 보너스 스탯과 보유 중인 <strong>직업 확장 티켓 · 레벨업 티켓</strong> 수량을 한눈에 확인합니다.</li>
                 </ul>
               </div>
               <div class="tip-box">
@@ -476,8 +477,9 @@ window.GUIDE_DATA = [
                 <h3>개인 가방 이용 방법</h3>
                 <ul>
                   <li><strong>빠른 열기</strong>: 네잎클로버를 들고 <strong>쉬프트 + 우클릭</strong>하면 즉시 열립니다.</li>
-                  <li><strong>메뉴에서 열기</strong>: 네잎클로버 메인 메뉴의 가방 아이콘을 클릭해도 이용할 수 있습니다.</li>
+                  <li><strong>메뉴에서 열기</strong>: 네잎클로버 메인 메뉴의 가방 아이콘 또는 <code>/가방</code> 명령어로 이용할 수 있습니다.</li>
                   <li><strong>보관 용량</strong>: 가방 슬롯 최대 <strong>3개</strong> × 최대 <strong>165칸</strong>까지 확장할 수 있습니다.</li>
+                  <li><strong>가방 색상 변경</strong>: 제작한 각 가방은 <code>/가방</code> 메뉴에서 <strong>11가지 색상</strong>(기본 올리브 · 빨강 · 연보라 · 보라 · 파랑 · 초록 · 노랑 · 핑크 · 흰색 · 검정 · 회색)으로 자유롭게 꾸밀 수 있습니다.</li>
                 </ul>
               </div>
               <div>
@@ -531,7 +533,9 @@ window.GUIDE_DATA = [
               <div>
                 <h3>지원 이동 기능</h3>
                 <ul>
-                  <li><strong>야생 랜덤 TP</strong>: 안전한 야생 좌표로 무작위 이동합니다. (카운트다운 중 이동 시 취소)</li>
+                  <li><strong>야생 랜덤 TP / 복귀 TP</strong>: 광장·마을 등 야생 밖에서 누르면 <strong>마지막으로 머물렀던 안전한 야생 위치</strong>로 복귀하며, 야생(오버월드 <code>±10,000</code>)에서는 무작위 좌표로 이동합니다.</li>
+                  <li><strong>지옥 랜덤 TP</strong>: 네더 내부에서 야생 TP를 사용하면 지옥 내 안전 좌표(<code>±2,500</code>)로 무작위 이동합니다.</li>
+                  <li><strong>쿨타임 &amp; 보호</strong>: 야생·지옥 랜덤 TP는 <strong>4분 쿨타임</strong>이 적용되며(카운트다운 중 이동 시 취소), 야생 TP·복귀 TP·야생/네더 홈 이동 직후 <strong>10초간 무적</strong>이 부여됩니다.</li>
                   <li><strong>홈 지정 (Home 1 ~ 3)</strong>: 지정해 둔 포인트로 빠르게 이동할 수 있습니다. (Home 2: 브론즈 승급 해금 · Home 3: 골드 승급 해금)</li>
                   <li><strong>마을 TP / 광장 TP</strong>: 소속 마을이나 광장으로 즉시 이동합니다.</li>
                   <li><strong>TPA</strong>: 다른 플레이어에게 텔레포트를 요청하거나 요청을 수락해 합류할 수 있습니다.</li>
@@ -577,8 +581,8 @@ window.GUIDE_DATA = [
                 </div>
               </div>
               <div>
-                  <h3>마을 상점 — 플라이 티켓</h3>
-                  <p>소속된 마을 내에서 자유롭게 비행할 수 있는 시간을 적립합니다. (최대 <strong>72시간</strong>까지 누적 가능)</p>
+                  <h3>마을 상점 — 플라이 티켓 (마을 Lv.2 이상)</h3>
+                  <p>소속된 마을 내에서 자유롭게 비행할 수 있는 시간을 적립합니다. (<strong>마을 Lv.2 이상</strong> 구매 가능 · 최대 <strong>72시간</strong>까지 누적 가능)</p>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
                   
@@ -594,20 +598,28 @@ window.GUIDE_DATA = [
                 </div>
               </div>
               <div>
-                <h3>마을 상점 — 자동 심기 티켓</h3>
-                <p>작물 수확 시 자동으로 다시 심어주는 횟수를 적립합니다. (최대 <strong>25,000회</strong>까지 누적 가능)</p>
+                <h3>마을 상점 — 자동 심기 티켓 (마을 Lv.2 이상)</h3>
+                <p>작물 수확 시 자동으로 다시 심어주는 횟수를 적립합니다. (<strong>마을 Lv.2 이상</strong> 구매 가능 · 최대 <strong>25,000회</strong>까지 누적 가능)</p>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
                     <thead><tr><th>상품</th><th>가격</th></tr></thead>
                     <tbody>
-                      <tr><td>자심 250회</td><td>10,000 G</td></tr>
-                      <tr><td>자심 500회</td><td>20,000 G</td></tr>
-                      <tr><td>자심 1,000회</td><td>35,000 G</td></tr>
-                      <tr><td>자심 5,000회</td><td>110,000 G</td></tr>
-                      <tr><td>자심 10,000회</td><td>200,000 G</td></tr>
+                      <tr><td>자심 500회</td><td>10,000 G</td></tr>
+                      <tr><td>자심 1,000회</td><td>20,000 G</td></tr>
+                      <tr><td>자심 2,000회</td><td>35,000 G</td></tr>
+                      <tr><td>자심 10,000회</td><td>110,000 G</td></tr>
+                      <tr><td>자심 20,000회</td><td>200,000 G</td></tr>
                     </tbody>
                   </table>
                 </div>
+              </div>
+              <div>
+                <h3>마을 상점 — 마을 워프석 (마을 Lv.1 이상)</h3>
+                <p>마을 상점의 <strong>마을 시설</strong> 탭에서 <strong>50,000 G</strong>에 구매할 수 있는 마을 내 순간이동 시설입니다.</p>
+                <ul>
+                  <li><strong>설치 조건</strong>: 소속 마을 영역 내 블록에 우클릭 설치 (마을당 최대 <strong>12개</strong> · 워프석 간 최소 <strong>5블록</strong> 간격)</li>
+                  <li><strong>기능</strong>: 워프석 간 즉시 이동(마을원·방문자 모두 이용 가능), 이름 변경(1~16자), 활성화/비활성화, 회수 지원</li>
+                </ul>
               </div>
             `
           },
@@ -623,7 +635,7 @@ window.GUIDE_DATA = [
                 <h3>플레이어 우클릭 메뉴</h3>
                 <p>네잎클로버를 든 상태로 <strong>다른 플레이어를 우클릭</strong>하면 상호작용 메뉴가 열립니다.</p>
                 <ul>
-                  <li><strong>프로필 확인</strong>: 상대방의 모험가 티어, 직업, 장착 아티팩트 등 정보를 확인할 수 있습니다.</li>
+                  <li><strong>프로필 확인</strong>: 상대방의 닉네임(<code>@XboxID</code>), 모험가 티어, 소속 마을 정보를 확인할 수 있습니다.</li>
                   <li><strong>송금하기</strong>: 상대방에게 보유 중인 골드를 직접 전달할 수 있습니다.</li>
                   <li><strong>거래하기</strong>: 전용 거래 UI를 통해 안전하게 아이템과 재화를 교환할 수 있습니다.</li>
                 </ul>
@@ -691,11 +703,20 @@ window.GUIDE_DATA = [
               <div>
                 <h3>서버 재화 종류</h3>
                 <ul>
-                  <li><strong>골드</strong>: 상점 거래, 티어 승급, 장비 강화·수리 등 기본 화폐</li>
-                  <li><strong>젬</strong>: 상위 티어 승급, 특수 상점 등에 사용하는 고급 재화</li>
+                  <li><strong>골드</strong>: 상점 거래, 티어 승급, 장비 강화·수리, 유저상점 등 기본 화폐</li>
+                  <li><strong>젬</strong>: 상위 티어 승급, 닉네임 변경(100 젬), 특수 상점 등에 사용하는 고급 재화</li>
                   <li><strong>코인</strong>: 실물 화폐 아이템. 소원 분수대 투척 및 골드 환전 가능</li>
+                  <li><strong>카지노 칩</strong>: 카지노 전용 화폐 (카지노 입장 시 HUD에 표시)</li>
                   <li><strong>황금 클로버</strong>: 마르코의 <strong>일일 무역선</strong> 납품 보상으로 획득. 희귀 물품 상점 전용 재화</li>
                   <li><strong>클로버 잎사귀</strong>: 가챠 교환 상점에서 사용하는 쿠폰 아이템</li>
+                </ul>
+              </div>
+              <div>
+                <h3>유저상점 (<code>/유저상점</code>)</h3>
+                <ul>
+                  <li><strong>수수료 0%</strong>: 골드 전용 거래소로 등록·판매 수수료가 없습니다.</li>
+                  <li><strong>등록 제한</strong>: 판매자당 최대 <strong>54개</strong>까지 동시 등록 가능하며, <code>/유저상점 등록 &lt;가격&gt; &lt;수량&gt;</code>으로 간편 등록할 수 있습니다.</li>
+                  <li><strong>시세 조회 &amp; 검색</strong>: 최근 5건 거래 단가와 평균 시세를 확인하고 아이템명으로 검색할 수 있습니다.</li>
                 </ul>
               </div>
               <div>
@@ -730,15 +751,19 @@ window.GUIDE_DATA = [
                       <tr><td><code>/클로버</code></td><td>네잎클로버 지급 (미보유 시)</td></tr>
                       <tr><td><code>/가방</code> / <code>/가방 1~3</code></td><td>개인 가방 선택 창 열기 또는 지정 번호 바로 소환</td></tr>
                       <tr><td><code>/광장</code></td><td>광장으로 이동</td></tr>
+                      <tr><td><code>/야생</code></td><td>야생 랜덤 이동 또는 마지막 야생 위치로 복귀</td></tr>
+                      <tr><td><code>/퀘스트</code></td><td>클로버 퀘스트 창 열기</td></tr>
+                      <tr><td><code>/정보</code></td><td>클로버 내 정보(프로필) 창 열기</td></tr>
+                      <tr><td><code>/우편함</code></td><td>클로버 우편함 열기</td></tr>
                       <tr><td><code>/출석</code></td><td>주간 출석부 열기</td></tr>
                       <tr><td><code>/휴지통</code></td><td>아이템을 정리할 수 있는 휴지통 생성</td></tr>
-                      <tr><td><code>/유저상점</code></td><td>유저상점 메뉴 열기</td></tr>
+                      <tr><td><code>/유저상점</code></td><td>유저상점 메뉴 열기 (<code>/유저상점 등록 &lt;가격&gt; &lt;수량&gt;</code>)</td></tr>
                     </tbody>
                   </table>
                 </div>
               </div>
               <div>
-                <h3>이동 &amp; 거래 명령어</h3>
+                <h3>이동 · 채팅 · 거래 명령어</h3>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
                     <thead><tr><th>명령어</th><th>기능</th></tr></thead>
@@ -746,6 +771,11 @@ window.GUIDE_DATA = [
                       <tr><td><code>/tpa &lt;플레이어&gt;</code></td><td>상대방 위치로 순간이동 요청</td></tr>
                       <tr><td><code>/tpahere &lt;플레이어&gt;</code></td><td>상대방을 내 위치로 소환 요청</td></tr>
                       <tr><td><code>/거래 &lt;플레이어&gt;</code></td><td>상대방에게 1대1 거래 요청</td></tr>
+                      <tr><td><code>/귓속말 &lt;플레이어&gt; &lt;메시지&gt;</code></td><td>현재 채팅 채널과 무관하게 즉시 귓속말 전송</td></tr>
+                      <tr><td><code>/귓 &lt;닉네임&gt; [메시지]</code></td><td>귓속말 채널 전환 또는 바로 전송</td></tr>
+                      <tr><td><code>/지역채팅</code></td><td>지역 채팅 채널로 전환</td></tr>
+                      <tr><td><code>/마을채팅 [메시지]</code></td><td>마을 채팅 채널 전환 또는 바로 전송</td></tr>
+                      <tr><td><code>/확성기 [메시지]</code></td><td>확성기 채팅 전환 또는 전체 방송</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -756,15 +786,15 @@ window.GUIDE_DATA = [
                   <table class="wiki-table">
                     <thead><tr><th>명령어</th><th>기능</th></tr></thead>
                     <tbody>
-                      <tr><td><code>/마을</code></td><td>마을 메뉴 열기</td></tr>
+                      <tr><td><code>/마을</code> / <code>/마을 이동</code></td><td>소속 마을로 즉시 이동</td></tr>
                       <tr><td><code>/마을 정보</code></td><td>소속 마을 정보 확인</td></tr>
-                      <tr><td><code>/마을 이동</code></td><td>소속 마을로 이동</td></tr>
                       <tr><td><code>/마을 방문</code></td><td>다른 마을 방문 목록 열기</td></tr>
                       <tr><td><code>/마을 생성</code></td><td>새 마을 생성</td></tr>
                       <tr><td><code>/마을 가입</code></td><td>마을 가입 신청 목록 열기</td></tr>
                       <tr><td><code>/마을 탈퇴</code></td><td>소속 마을 탈퇴</td></tr>
                       <tr><td><code>/마을 기부</code></td><td>소속 마을에 골드 기부</td></tr>
                       <tr><td><code>/마을 규칙</code></td><td>마을 규칙 확인</td></tr>
+                      <tr><td><code>/마을 도움말</code></td><td>마을 명령어 도움말 출력</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -783,7 +813,7 @@ window.GUIDE_DATA = [
           {
             id: "personal-codex",
             title: "개인 도감",
-            excerpt: "오버월드·네더·요리·스페셜 4대 테마 295종을 수집해 전설 겉날개 스킨과 가방 확장권을 획득하세요.",
+            excerpt: "오버월드·네더·요리·스페셜 4대 테마 293종을 수집해 전설 겉날개 스킨과 가방 확장권을 획득하세요.",
             essential: true,
             readTime: "3분",
             keywords: ["도감", "개인 도감", "수집", "오버월드", "네더", "요리", "스페셜", "로즈 선셋", "푸른 달빛", "가방 확장권", "보상"],
@@ -805,8 +835,8 @@ window.GUIDE_DATA = [
                     <tbody>
                       <tr>
                         <td><strong>오버월드</strong></td>
-                        <td><strong>127종</strong></td>
-                        <td>나무(10), 광물(30), 흙(5), 일반 작물(18), 몬스터(5), 동물(18), 음식(17), 꽃(24)</td>
+                        <td><strong>126종</strong></td>
+                        <td>나무(10), 광물(30), 흙(5), 일반 작물(18), 몬스터(5), 동물(17), 음식(17), 꽃(24)</td>
                         <td>전설 겉날개 스킨 <strong>[로즈 선셋]</strong></td>
                       </tr>
                       <tr>
@@ -817,8 +847,8 @@ window.GUIDE_DATA = [
                       </tr>
                       <tr>
                         <td><strong>요리</strong></td>
-                        <td><strong>90종</strong></td>
-                        <td>파머스 작물(6), 그릇 요리(29), 고기·생선(14), 파이·잔치(9), 샌드위치·일식(12), 디저트·음료(13), 재료·간편식(7)</td>
+                        <td><strong>89종</strong></td>
+                        <td>파머스 작물(5), 그릇 요리(29), 고기·생선(14), 파이·잔치(9), 샌드위치·일식(12), 디저트·음료(13), 재료·간편식(7)</td>
                         <td><strong>가방 확장권 1개</strong></td>
                       </tr>
                       <tr>
@@ -896,9 +926,9 @@ window.GUIDE_DATA = [
                     <tbody>
                       <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon1.png" alt="새싹" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>1. 새싹</strong></div></td><td>-</td><td>기본 시작</td><td>-</td></tr>
                       <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon2.png" alt="나무" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>2. 나무</strong></div></td><td>1,000</td><td>5,000 G + 튜토리얼 완료</td><td>치명타 확률 +5%, 직업 해금 티켓 2장</td></tr>
-                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon3.png" alt="브론즈" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>3. 브론즈</strong></div></td><td>8,000</td><td>10,000 G + 초급 시험의 인장</td><td>최대 체력 영구 +4, <strong>Home 2 해금</strong></td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon3.png" alt="브론즈" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>3. 브론즈</strong></div></td><td>8,000</td><td>10,000 G + 초급 시험의 인장</td><td>최대 체력 영구 +4, 직업 해금 티켓 1장, <strong>Home 2 해금</strong></td></tr>
                       <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon4.png" alt="실버" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>4. 실버</strong></div></td><td>11,500</td><td>150,000 G + 10 젬</td><td>치명타 피해 +10%</td></tr>
-                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon5.png" alt="골드" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>5. 골드</strong></div></td><td>30,000</td><td>500,000 G + 25 젬 + 중급 시험의 인장</td><td>최대 체력 영구 +4, <strong>Home 3 해금</strong></td></tr>
+                      <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon5.png" alt="골드" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>5. 골드</strong></div></td><td>30,000</td><td>500,000 G + 25 젬 + 중급 시험의 인장</td><td>최대 체력 영구 +4, <strong>Home 3 해금</strong>, <strong>충전형 무제한 폭죽 레시피 해금</strong></td></tr>
                       <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon6.png" alt="다이아" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>6. 다이아</strong></div></td><td>55,000</td><td>1,000,000 G + 50 젬</td><td>치명타 확률 +5%, 치명타 피해 +10%</td></tr>
                       <tr><td style="white-space:nowrap;"><div style="display:inline-flex;align-items:center;gap:0.45rem;"><img src="assets/tiers/TierIcon7.png" alt="마스터" style="width:24px;height:24px;image-rendering:pixelated;" /><strong>7. 마스터</strong></div></td><td>85,000</td><td>5,000,000 G + 500 젬 + 상급 시험의 인장</td><td>최대 체력 영구 +4</td></tr>
                     </tbody>
@@ -1004,26 +1034,42 @@ window.GUIDE_DATA = [
         cards: [
           {
             id: "weapon-reforge",
-            title: "무기 강화 & 치명타 시스템",
-            excerpt: "대장장이 브루노를 통해 무기를 10단계까지 강화해 치명타 확률과 피해를 부여합니다.",
+            title: "무기 강화 · 수리 & 커스텀 모루",
+            excerpt: "대장장이 브루노의 무기 강화(치명타 부여)와 장비 수리 비용, 경험치 상한 5레벨 커스텀 모루 안내입니다.",
             essential: true,
-            readTime: "3분",
-            keywords: ["재조정", "강화", "치명타", "치명타 확률", "치명타 피해", "강화 코인", "브루노"],
+            readTime: "4분",
+            keywords: ["재조정", "강화", "치명타", "치명타 확률", "치명타 피해", "강화 코인", "브루노", "수리", "모루", "커스텀 모루"],
             content: `
               <div>
-                <h3>무기 재조정 규칙</h3>
+                <h3>무기 재조정 (치명타 강화)</h3>
                 <ul>
                   <li><strong>진행 위치</strong>: 대장간 NPC <strong>브루노</strong></li>
-                  <li><strong>비용</strong>: 강화 코인 1개 + <strong>5,000 골드</strong></li>
+                  <li><strong>비용</strong>: 빛나는 강화 코인 1개 + <strong>5,000 골드</strong></li>
                   <li><strong>대상 무기</strong>: 검, 도끼, 창, 삼지창 (코스메틱 외형 무기 포함)</li>
-                  <li><strong>강화 단계</strong>: 최대 10단계 시도 가능</li>
+                  <li><strong>강화 방식</strong>: 최대 10단계까지 누적 부여 (1회 시도 시 10회 굴림을 치명타 확률 <strong>3~7회</strong> + 나머지 치명타 피해로 무작위 분배)</li>
                 </ul>
               </div>
               <div>
-                <h3>부여 스탯 범위</h3>
+                <h3>부여 스탯 범위 (1회 굴림 기준)</h3>
                 <ul>
-                  <li><strong>치명타 확률 (CR)</strong>: 2% / 4% / 6% / 8% / 10%</li>
-                  <li><strong>치명타 피해 (CDM)</strong>: 3% / 5% / 7% / 10%</li>
+                  <li><strong>치명타 확률 (CR)</strong>: 2%(40%) / 4%(28%) / 6%(18%) / 8%(10%) / 10%(4%)</li>
+                  <li><strong>치명타 피해 (CDM)</strong>: 3%(45%) / 5%(30%) / 7%(17%) / 10%(8%)</li>
+                </ul>
+              </div>
+              <div>
+                <h3>브루노 장비 수리</h3>
+                <p>내구도가 소모된 장비를 손에 들고 브루노에게 수리를 맡기면 내구도를 100% 복구할 수 있습니다.</p>
+                <ul>
+                  <li><strong>기본 수리비</strong>: 소모된 내구도 × <strong>10 G</strong> (최대 <strong>7,000 G</strong> 상한)</li>
+                  <li><strong>인챈트 추가금</strong> (레벨당, 저주 제외): 1티어 <strong>+1,500 G</strong> · 2티어 <strong>+1,000 G</strong> · 3티어 <strong>+600 G</strong> · 4티어 <strong>+300 G</strong></li>
+                </ul>
+              </div>
+              <div>
+                <h3>커스텀 모루 시스템</h3>
+                <ul>
+                  <li><strong>경험치 상한 5레벨</strong>: 모든 모루 작업의 최대 경험치 비용이 <strong>5레벨</strong>로 제한되어 바닐라의 "너무 비쌉니다!" 제한 없이 합성·수리할 수 있습니다.</li>
+                  <li><strong>외형 보존</strong>: 합성·수리·이름 변경 시 갑옷 트림과 가죽 염색이 그대로 유지됩니다.</li>
+                  <li><strong>보호 아이템 제한</strong>: 겉날개 스킨 및 아티팩트는 이름 변경이 제한됩니다.</li>
                 </ul>
               </div>
             `
@@ -1326,7 +1372,28 @@ window.GUIDE_DATA = [
                     <div class="artifact-icon-box"><img src="assets/materials/pa_auto_plant_ticket.png" alt="자동 심기 티켓" class="artifact-icon" style="image-rendering:pixelated;" /></div>
                     <div class="artifact-info">
                       <div class="artifact-head"><span class="artifact-name">자동 심기 티켓</span><span class="artifact-badge is-survival">마을 상점</span></div>
-                      <p class="artifact-desc"><strong>획득처</strong>: 마을 상점에서 골드로 구매. 사용 시 작물 수확 후 자동으로 다시 심어주는 횟수를 적립합니다. (최대 25,000회 누적)</p>
+                      <p class="artifact-desc"><strong>획득처</strong>: 마을 상점에서 골드로 구매 (마을 Lv.2+). 사용 시 작물 수확 후 자동으로 다시 심어주는 횟수를 적립합니다. (최대 25,000회 누적)</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/materials/pa_warp_stone.png" alt="마을 워프석" class="artifact-icon" style="image-rendering:pixelated;" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">마을 워프석</span><span class="artifact-badge is-exploration">마을 상점</span></div>
+                      <p class="artifact-desc"><strong>획득처</strong>: 마을 상점(마을 시설)에서 <strong>50,000 G</strong>에 구매 (마을 Lv.1+). 소속 마을에 설치해 워프석 간 즉시 이동할 수 있습니다. (마을당 최대 12개)</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><img src="assets/materials/pa_armor_trim_ticket.png" alt="갑옷 장식 변경권" class="artifact-icon" style="image-rendering:pixelated;" /></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">갑옷 장식 변경권</span><span class="artifact-badge is-exploration">스킨</span></div>
+                      <p class="artifact-desc"><strong>기능</strong>: 사용 시 갑옷 트림 스킨 UI가 열리며, <strong>18종 문양 × 10종 광물 색상(총 180종)</strong>을 부위별 또는 전신에 미리보기 후 적용할 수 있습니다.</p>
+                    </div>
+                  </div>
+                  <div class="artifact-profile">
+                    <div class="artifact-icon-box"><i data-lucide="crosshair" class="icon-md" style="color:#a3a3a3;"></i></div>
+                    <div class="artifact-info">
+                      <div class="artifact-head"><span class="artifact-name">전투 훈련용 허수아비</span><span class="artifact-badge is-combat">전투 훈련</span></div>
+                      <p class="artifact-desc"><strong>기능</strong>: 타격 시 최근 피해량, 실시간 DPS, 누적 피해량, 타격 횟수를 측정해 보여줍니다. (5초간 타격이 없으면 자동 초기화)</p>
                     </div>
                   </div>
                 </div>
@@ -1562,6 +1629,28 @@ window.GUIDE_DATA = [
                 <strong>팁:</strong> 각인서를 사용하면 소모 전 <strong>거치대 미리보기</strong>로 착용 모습을 먼저 확인할 수 있으며, 다른 각인서를 적용하면 기존 각인서는 인벤토리로 반환됩니다.
               </div>
             `
+          },
+          {
+            id: "armor-trim-skins",
+            title: "갑옷 트림 스킨 (180종)",
+            excerpt: "갑옷 장식 변경권으로 18가지 문양과 10가지 광물 색상을 조합해 갑옷 외형을 자유롭게 꾸며보세요.",
+            essential: false,
+            readTime: "2분",
+            keywords: ["갑옷", "트림", "장식", "갑옷 장식 변경권", "스킨", "커스터마이징", "문양", "미리보기"],
+            content: `
+              <div>
+                <h3>갑옷 트림 스킨 이용 방법</h3>
+                <ul>
+                  <li><strong>사용 아이템</strong>: <strong>갑옷 장식 변경권</strong>을 사용하면 전용 트림 스킨 UI가 열립니다.</li>
+                  <li><strong>조합 종류</strong>: <strong>18종 문양 × 10종 광물 색상 = 총 180종</strong>의 트림 스타일을 지원합니다.</li>
+                  <li><strong>적용 범위</strong>: 투구 · 흉갑 · 레깅스 · 부츠 개별 부위 또는 착용 중인 전체 부위에 적용할 수 있습니다.</li>
+                  <li><strong>거치대 미리보기</strong>: 적용 전 갑옷 거치대에 미리보기 형태로 착용 모습을 확인한 뒤 확정할 수 있습니다.</li>
+                </ul>
+              </div>
+              <div class="tip-box">
+                <strong>팁:</strong> 커스텀 모루에서 갑옷을 수리하거나 인챈트를 합성해도 적용된 갑옷 트림과 가죽 염색은 그대로 유지됩니다.
+              </div>
+            `
           }
         ]
       }
@@ -1599,7 +1688,7 @@ window.GUIDE_DATA = [
           <span class="level-req-ticket">직업 레벨업 티켓 4장</span>
         </div>
       </div>
-      <p class="level-req-note">※ 직업 해금 티켓은 모험가 협회(티어 승급 등)에서, 직업 레벨업 티켓은 일일 퀘스트 보상(보유량·소모량 합산 최대 50장)으로 획득할 수 있습니다.</p>
+      <p class="level-req-note">※ 직업 해금 티켓은 모험가 협회(티어 승급 등)에서, 직업 레벨업 티켓은 일일 퀘스트 보상(보유량·소모량 합산 최대 <strong>40장</strong>, 초과 시 장당 <strong>1,000 G</strong> 자동 전환)으로 획득할 수 있습니다.<br />※ 모든 직업 상점은 품목별 <strong>일일 판매 제한</strong>이 적용되며 매일 <strong>00:00 (KST)</strong>에 초기화됩니다. (농부·광부 <strong>1,000개/일</strong> · 요리사·연금술사 <strong>500개/일</strong>)</p>
     `,
     subsections: [
       {
@@ -1669,8 +1758,10 @@ window.GUIDE_DATA = [
                   <table class="wiki-table">
                     <thead><tr><th>획득 EXP</th><th>대상 작물</th></tr></thead>
                     <tbody>
-                      <tr><td style="white-space:nowrap;"><strong>+3 EXP</strong></td><td>비트, 코코아 콩</td></tr>
-                      <tr><td style="white-space:nowrap;"><strong>+2 EXP</strong></td><td>밀, 당근, 감자, 사탕수수, 쌀, 양파, 토마토, 양배추</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>+5 EXP</strong></td><td>양파, 토마토, 양배추</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>+4 EXP</strong></td><td>쌀</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>+3 EXP</strong></td><td>비트, 코코아 콩, 네더 사마귀</td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>+2 EXP</strong></td><td>밀, 당근, 감자, 사탕수수</td></tr>
                       <tr><td style="white-space:nowrap;"><strong>0 EXP</strong></td><td>호박, 수박</td></tr>
                     </tbody>
                   </table>
@@ -1707,6 +1798,7 @@ window.GUIDE_DATA = [
               </div>
               <div>
                 <h3>💰 상점 판매 목록</h3>
+                <p style="margin-bottom:0.5rem;color:#a3a3a3;font-size:0.84rem;">※ 품목별 일일 판매 한도 <strong>1,000개/일</strong> (매일 00:00 KST 초기화)</p>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
                     <thead><tr><th>구분</th><th>품목 및 가격</th></tr></thead>
@@ -1794,10 +1886,13 @@ window.GUIDE_DATA = [
                       <tr><td><strong>Lv.2</strong></td><td><strong>초보 숙련가</strong> — 광물·돌 채굴 시 피버 게이지 충전, 100% 도달 시 <strong>성급함 III (15초)</strong> 발동</td></tr>
                       <tr><td><strong>Lv.3</strong></td><td><strong>중급 숙련가</strong> — 광물 판매 시 <strong>20% 추가 수익</strong></td></tr>
                       <tr><td><strong>Lv.4</strong></td><td><strong>고급 숙련가</strong> — 광산 입장권 구매 및 사용 오픈</td></tr>
-                      <tr><td><strong>Lv.5</strong></td><td><strong>직업 장인</strong> — 광물 채굴 시 <strong>2.5% 확률</strong>로 광물 골렘 소환</td></tr>
+                      <tr><td><strong>Lv.5</strong></td><td><strong>직업 장인</strong> — 광물 채굴 시 <strong>2.5% 확률</strong>로 광물 골렘 소환 (플레이어당 최대 2마리 · 30초 유지 · 채굴 광석 블록 또는 보석 1~3개 드롭)</td></tr>
                     </tbody>
                   </table>
                 </div>
+              </div>
+              <div class="tip-box">
+                <strong>※ 섬세한 손길 주의:</strong> <code>섬세한 손길</code> 인챈트 도구로 채굴할 때는 광부 EXP·피버 게이지 충전·광물 골렘 소환이 발동하지 않습니다.
               </div>
               <div>
                 <h3>📈 광물별 채굴 EXP</h3>
@@ -1831,7 +1926,7 @@ window.GUIDE_DATA = [
                           <div class="dish-list">
                             <span class="dish-chip">용암 양동이 <span class="dish-price">250G</span></span>
                             <span class="dish-chip">용광로 <span class="dish-price">500G</span></span>
-                            <span class="dish-chip">전용 광산 티켓 (Lv.4+) <span class="dish-price">10,000G</span></span>
+                            <span class="dish-chip">전용 광산 티켓 (Lv.4+ · 1일 2개 제한) <span class="dish-price">10,000G</span></span>
                           </div>
                         </td>
                       </tr>
@@ -1858,6 +1953,7 @@ window.GUIDE_DATA = [
               </div>
               <div>
                 <h3>💰 상점 판매 목록</h3>
+                <p style="margin-bottom:0.5rem;color:#a3a3a3;font-size:0.84rem;">※ 품목별 일일 판매 한도 <strong>1,000개/일</strong> (매일 00:00 KST 초기화)</p>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
                     <thead><tr><th>구분</th><th>품목 및 가격</th></tr></thead>
@@ -2041,7 +2137,7 @@ window.GUIDE_DATA = [
               </div>
               <div>
                 <h3>🛒 상점 구매 & 판매 목록</h3>
-                <p style="margin-bottom:0.6rem;color:#a3a3a3;font-size:0.86rem;">• <strong>구매</strong>: 각 레벨에 해당하는 요리 레시피를 개별 구매해 해금합니다.<br />• <strong>판매</strong>: 아래 50종 요리를 기본 판매가로 납품합니다. (Lv.2 +10% / Lv.4 +20% 보너스, 미슐랭 10배)</p>
+                <p style="margin-bottom:0.6rem;color:#a3a3a3;font-size:0.86rem;">• <strong>구매</strong>: 각 레벨에 해당하는 요리 레시피를 개별 구매해 해금합니다.<br />• <strong>판매</strong>: 아래 <strong>55종 요리</strong>(기본 50종 + 그릇에 담긴 만찬 5종)를 기본 판매가로 납품합니다. (Lv.2 +10% / Lv.4 +20% 보너스, 미슐랭 10배 · 품목별 일일 판매 한도 <strong>500개/일</strong>)</p>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
                     <thead><tr><th>레벨</th><th>해금 요리 및 기본 판매가</th></tr></thead>
@@ -2063,7 +2159,7 @@ window.GUIDE_DATA = [
                             <span class="dish-chip">버섯밥 <span class="dish-price">110G</span></span>
                             <span class="dish-chip">베이컨 샌드위치 <span class="dish-price">120G</span></span>
                             <span class="dish-chip">채소 수프 <span class="dish-price">150G</span></span>
-                            <span class="dish-chip">양파 수프 <span class="dish-price">200G</span></span>
+                            <span class="dish-chip">양파 수프 <span class="dish-price">100G</span></span>
                           </div>
                         </td>
                       </tr>
@@ -2082,14 +2178,14 @@ window.GUIDE_DATA = [
                             <span class="dish-chip">닭고기 수프 <span class="dish-price">140G</span></span>
                             <span class="dish-chip">소고기 스튜 <span class="dish-price">140G</span></span>
                             <span class="dish-chip">햄버거 <span class="dish-price">150G</span></span>
-                            <span class="dish-chip">미트볼 파스타 <span class="dish-price">200G</span></span>
+                            <span class="dish-chip">미트볼 파스타 <span class="dish-price">130G</span></span>
                             <span class="dish-chip">생선 스튜 <span class="dish-price">225G</span></span>
-                            <span class="dish-chip">양갈비 파스타 <span class="dish-price">225G</span></span>
+                            <span class="dish-chip">양갈비 파스타 <span class="dish-price">150G</span></span>
                           </div>
                         </td>
                       </tr>
                       <tr>
-                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.3</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">11종</span></td>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.3</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">12종</span></td>
                         <td>
                           <div class="dish-list">
                             <span class="dish-chip">훈제 연어 회 <span class="dish-price">100G</span></span>
@@ -2103,6 +2199,7 @@ window.GUIDE_DATA = [
                             <span class="dish-chip">스테이크와 감자 <span class="dish-price">175G</span></span>
                             <span class="dish-chip">채소 국수 <span class="dish-price">200G</span></span>
                             <span class="dish-chip">속 채운 호박 <span class="dish-price">225G</span></span>
+                            <span class="dish-chip">그릇에 담긴 속 채운 호박 <span class="dish-price">56G</span></span>
                           </div>
                         </td>
                       </tr>
@@ -2117,7 +2214,7 @@ window.GUIDE_DATA = [
                         </td>
                       </tr>
                       <tr>
-                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.5</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">8종</span></td>
+                        <td style="white-space:nowrap;vertical-align:top;"><strong>Lv.5</strong><br /><span style="color:#a3a3a3;font-size:0.75rem;">12종</span></td>
                         <td>
                           <div class="dish-list">
                             <span class="dish-chip">달콤한 열매 치즈케이크 <span class="dish-price">275G</span></span>
@@ -2128,6 +2225,10 @@ window.GUIDE_DATA = [
                             <span class="dish-chip">초콜릿 파이 <span class="dish-price">450G</span></span>
                             <span class="dish-chip">빛나는 샐러드 잔치 블록 <span class="dish-price">450G</span></span>
                             <span class="dish-chip">쌀 롤 메들리 잔치 블록 <span class="dish-price">650G</span></span>
+                            <span class="dish-chip">그릇에 담긴 셰퍼드 파이 <span class="dish-price">93G</span></span>
+                            <span class="dish-chip">그릇에 담긴 로스트 치킨 <span class="dish-price">93G</span></span>
+                            <span class="dish-chip">그릇에 담긴 꿀 바른 햄 <span class="dish-price">93G</span></span>
+                            <span class="dish-chip">그릇에 담긴 빛나는 샐러드 <span class="dish-price">112G</span></span>
                           </div>
                         </td>
                       </tr>
@@ -2176,9 +2277,9 @@ window.GUIDE_DATA = [
                   <table class="wiki-table">
                     <thead><tr><th>레벨</th><th>효과</th></tr></thead>
                     <tbody>
-                      <tr><td><strong>Lv.1</strong></td><td><strong>직업 배우기</strong> — 연금술사 전용 상점 오픈</td></tr>
+                      <tr><td><strong>Lv.1</strong></td><td><strong>직업 배우기</strong> — 양조기 사용 해금 · 연금술사 전용 상점 오픈</td></tr>
                       <tr><td><strong>Lv.2</strong></td><td><strong>초보 숙련가</strong> — 양조 완료 시 <strong>30% 확률</strong>로 양조 재료 반환</td></tr>
-                      <tr><td><strong>Lv.3</strong></td><td><strong>중급 숙련가</strong> — 해로운 상태이상 부여 시 <strong>20% 확률</strong>로 즉시 정화</td></tr>
+                      <tr><td><strong>Lv.3</strong></td><td><strong>중급 숙련가</strong> — 해로운 상태이상 부여 시 <strong>20% 확률</strong>로 즉시 정화 (엔드 차원 제외)</td></tr>
                       <tr><td><strong>Lv.4</strong></td><td><strong>고급 숙련가</strong> — 강화 포션 레시피 구매 및 제작 가능</td></tr>
                       <tr><td><strong>Lv.5</strong></td><td><div class="cell-with-action"><span><strong>직업 장인</strong> — 아티팩트 제작 해금</span><button type="button" class="inline-doc-btn" data-jump-category="artifacts">아티팩트 문서 <i data-lucide="chevron-right" class="icon-xs"></i></button></div></td></tr>
                     </tbody>
@@ -2246,9 +2347,9 @@ window.GUIDE_DATA = [
                   <table class="wiki-table">
                     <thead><tr><th>양조 단계</th><th>예시</th><th>획득 EXP</th></tr></thead>
                     <tbody>
-                      <tr><td style="white-space:nowrap;"><strong>중간 → 중간</strong></td><td>물병 → 평범한 / 어색한 / 진한 물약</td><td><strong>+1 EXP</strong></td></tr>
-                      <tr><td style="white-space:nowrap;"><strong>중간 → 완성</strong></td><td>어색한 물약 → 힘 / 신속 / 재생 등 기본 포션</td><td><strong>+3 EXP</strong></td></tr>
-                      <tr><td style="white-space:nowrap;"><strong>완성 → 완성</strong></td><td>강화(II), 연장, 투척, 잔류 변환 등</td><td><strong>+2 EXP</strong></td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>중간 → 중간</strong></td><td>물병 → 평범한 / 어색한 / 진한 물약</td><td><strong>+5 EXP</strong></td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>중간 → 완성</strong></td><td>어색한 물약 → 힘 / 신속 / 재생 등 기본 포션</td><td><strong>+15 EXP</strong></td></tr>
+                      <tr><td style="white-space:nowrap;"><strong>완성 → 완성</strong></td><td>강화(II), 연장, 투척, 잔류 변환 등</td><td><strong>+10 EXP</strong></td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -2278,6 +2379,7 @@ window.GUIDE_DATA = [
               </div>
               <div>
                 <h3>💰 상점 판매 목록</h3>
+                <p style="margin-bottom:0.5rem;color:#a3a3a3;font-size:0.84rem;">※ 포션 계열별 일일 판매 한도 <strong>500개/일</strong> (매일 00:00 KST 초기화)</p>
                 <div class="wiki-table-wrap">
                   <table class="wiki-table">
                     <thead><tr><th>구분</th><th>품목 및 가격</th></tr></thead>
@@ -2289,9 +2391,9 @@ window.GUIDE_DATA = [
                             <span class="dish-chip">물병 <span class="dish-price">1G</span></span>
                             <span class="dish-chip">평범한/진한 <span class="dish-price">5G</span></span>
                             <span class="dish-chip">어색한 <span class="dish-price">10G</span></span>
+                            <span class="dish-chip">감염 <span class="dish-price">35G</span></span>
                             <span class="dish-chip">나약함 <span class="dish-price">40G</span></span>
                             <span class="dish-chip">신속 <span class="dish-price">45G</span></span>
-                            <span class="dish-chip">감염 <span class="dish-price">65G</span></span>
                             <span class="dish-chip">야간투시/구속 <span class="dish-price">70G</span></span>
                             <span class="dish-chip">점액/돌풍 <span class="dish-price">75G</span></span>
                             <span class="dish-chip">즉시피해/독/방적 <span class="dish-price">80G</span></span>
@@ -2523,7 +2625,7 @@ window.GUIDE_DATA = [
                 • <strong>광질</strong>: <code>섬세한 손길</code> 인챈트 도구로 캔 광석은 카운트되지 않습니다.<br />
                 • <strong>골드 벌기</strong>: 송금 · 유저상점 판매 · 출석 보상으로 얻은 골드는 제외됩니다.<br />
                 • <strong>나무 베기</strong>: 플레이어가 직접 설치한 원목을 다시 캐는 경우는 제외됩니다.<br />
-                • <strong>직업 레벨업 티켓 한도</strong>: 보유량과 직업 승급에 소모한 수량을 합쳐 최대 <strong>50장</strong>까지만 획득할 수 있습니다.
+                • <strong>직업 레벨업 티켓 한도</strong>: 보유량과 직업 승급에 소모한 수량을 합쳐 최대 <strong>40장</strong>까지 획득할 수 있으며, 40장 초과분은 장당 <strong>+1,000 G</strong>로 자동 전환됩니다.
               </div>
             `
           },
@@ -3038,8 +3140,9 @@ window.GUIDE_DATA = [
                 <h3>장착 및 각인 규칙</h3>
                 <ul>
                   <li>네잎클로버 프로필 메뉴에서 <strong>최대 3개</strong>의 아티팩트를 장착할 수 있습니다.</li>
-                  <li>아티펙트를 우클릭 (홀드) 하거나, 장착한 상태에서 클로버에서 상호작용 할 시 아티펙트를 각인 할 수 있습니다.</li>
-                  <li>각인을 성공한 아티펙트는 더욱 더 강한 능력을 가집니다.</li>
+                  <li><strong>중복·초월 제한</strong>: 동일한 종류의 아티팩트는 중복 장착할 수 없으며, <strong>초월 아티팩트는 1개만</strong> 장착할 수 있습니다.</li>
+                  <li>아티팩트를 우클릭(홀드)하거나, 장착한 상태에서 클로버 프로필에서 상호작용해 각인할 수 있습니다.</li>
+                  <li>각인에 성공한 아티팩트는 단계(1~5각인)에 따라 효과가 강화됩니다.</li>
                 </ul>
               </div>
               <div>
@@ -3048,8 +3151,8 @@ window.GUIDE_DATA = [
                   <div class="artifact-profile">
                     <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact01.png" alt="가공된 화염석 반지" class="artifact-icon" /></div>
                     <div class="artifact-info">
-                      <div class="artifact-head"><span class="artifact-name">가공된 화염석 반지</span><span class="artifact-badge is-exploration">탐험</span></div>
-                      <p class="artifact-desc">광물을 채굴했을 때 <strong>20% / 40% / 60% / 80% / 100%</strong> 확률로 <strong>즉시 제련</strong>됩니다.</p>
+                      <div class="artifact-head"><span class="artifact-name">가공된 화염석 반지</span><span class="artifact-badge is-survival">생존</span></div>
+                      <p class="artifact-desc">철·구리·금 광석 및 고대 잔해를 채굴했을 때 <strong>20% / 40% / 60% / 80% / 100%</strong> 확률로 <strong>즉시 제련</strong>됩니다. (섬세한 손길 미발동)</p>
                     </div>
                   </div>
                   <div class="artifact-profile">
@@ -3070,7 +3173,7 @@ window.GUIDE_DATA = [
                     <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact04.png" alt="샐러맨더의 비늘" class="artifact-icon" /></div>
                     <div class="artifact-info">
                       <div class="artifact-head"><span class="artifact-name">샐러맨더의 비늘</span><span class="artifact-badge is-survival">생존</span></div>
-                      <p class="artifact-desc">화염 피해를 입으면 <strong>50% / 60% / 75% / 85% / 100%</strong> 확률로 <strong>화염 저항 II (30초)</strong>를 획득합니다. (쿨타임 1분)</p>
+                      <p class="artifact-desc">화염 피해를 입으면 <strong>50% / 60% / 75% / 85% / 100%</strong> 확률로 <strong>화염 저항 II (30초)</strong>를 획득합니다. (발동 쿨타임 1분 · 실패 시 판정 쿨타임 3초)</p>
                     </div>
                   </div>
                   <div class="artifact-profile">
@@ -3098,7 +3201,7 @@ window.GUIDE_DATA = [
                     <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact09.png" alt="풍요의 뿔피리" class="artifact-icon" /></div>
                     <div class="artifact-info">
                       <div class="artifact-head"><span class="artifact-name">풍요의 뿔피리</span><span class="artifact-badge is-survival">생존</span></div>
-                      <p class="artifact-desc">허기가 100%일 때 체력 회복 속도가 <strong>2배 ~ 3배</strong>로 빨라지지만, 허기짐도 2배 가속됩니다.</p>
+                      <p class="artifact-desc">허기가 100%일 때 체력 회복 속도가 <strong>2 / 2.25 / 2.5 / 2.75 / 3배</strong>로 빨라지지만, 허기짐도 2배 가속됩니다.</p>
                     </div>
                   </div>
                   <div class="artifact-profile">
@@ -3141,21 +3244,21 @@ window.GUIDE_DATA = [
                     <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact23.png" alt="바람의 펜던트" class="artifact-icon" /></div>
                     <div class="artifact-info">
                       <div class="artifact-head"><span class="artifact-name">바람의 펜던트</span><span class="artifact-badge is-transcendent">초월</span></div>
-                      <p class="artifact-desc">낙하 피해 <strong>90% 면제</strong>, <strong>더블 점프</strong> 활성화(쿨타임 10초) + 착지 시 이속 +20%. 더블 점프 시 소지 중인 겉날개를 자동 착용하고 착지 시 원래 갑옷으로 복구합니다.</p>
+                      <p class="artifact-desc">낙하 피해 <strong>90% 면제</strong>, <strong>더블 점프</strong> 활성화(쿨타임 10초) + 착지 시 이속 +20%(5초 유지 · 쿨타임 10초). 더블 점프 시 소지 중인 겉날개를 자동 착용하고 착지 시 원래 갑옷으로 복구합니다. (이미 겉날개 착용 중에는 자동 교체 미발동)</p>
                     </div>
                   </div>
                   <div class="artifact-profile is-transcendent">
                     <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact24.png" alt="대지 신의 풍요" class="artifact-icon" /></div>
                     <div class="artifact-info">
                       <div class="artifact-head"><span class="artifact-name">대지 신의 풍요</span><span class="artifact-badge is-transcendent">초월</span></div>
-                      <p class="artifact-desc">배고픔 감소 속도 <strong>80% 저하</strong>, 모든 <strong>허기·독 면역</strong>. 음식 섭취로 얻는 허기 초과량(20 초과)을 즉시 <strong>체력</strong>으로 전환합니다.</p>
+                      <p class="artifact-desc">배고픔 감소 속도 <strong>80% 저하</strong>, 모든 <strong>허기·독 면역</strong>. 음식 섭취로 얻는 허기 초과량(20 초과)을 즉시 <strong>체력</strong>으로 전환하며, 음식을 섭취할 때마다 <strong>보너스 하트 +2하트</strong>를 획득합니다. (최대 <strong>6하트</strong> 누적)</p>
                     </div>
                   </div>
                   <div class="artifact-profile is-transcendent">
                     <div class="artifact-icon-box"><img src="assets/artifacts/pa_artifact25.png" alt="잿빛 용의 인장" class="artifact-icon" /></div>
                     <div class="artifact-info">
                       <div class="artifact-head"><span class="artifact-name">잿빛 용의 인장</span><span class="artifact-badge is-transcendent">초월</span></div>
-                      <p class="artifact-desc">공격 피해의 <strong>20%</strong>를 주위 3칸 내 모든 엔티티에게 전파하고, <strong>본인에게 &lt;열화&gt; 1스택</strong>을 부여합니다. 3스택이 쌓인 후 공격 시 대상 위치에 <strong>5×5 범위 150% 광역 공격</strong>을 발동합니다.<span class="hint-hover" tabindex="0">ⓘ 제외 대상<span class="hint-hover-pop"><strong>광역 공격 제외 엔티티</strong><br />• <strong>플레이어 · 길들인 펫</strong><br />• <strong>주민 · 상인</strong>: 주민, 떠돌이 상인<br />• <strong>가축 · 탑승물</strong>: 소, 무쉬룸, 돼지, 양, 닭, 말, 당나귀, 노새, 라마, 상인 라마, 낙타, 스트라이더<br />• <strong>야생 · 소형 동물</strong>: 고양이, 오실롯, 앵무새, 토끼, 여우, 판다, 거북, 돌고래, 아홀로틀, 개구리, 올챙이, 스니퍼, 아르마딜로, 알레이, 박쥐<br />• <strong>골렘 · 수중 생물</strong>: 철 골렘, 눈 골렘, 오징어, 발광 오징어, 대구, 연어, 열대어, 복어</span></span></p>
+                      <p class="artifact-desc">공격 피해의 <strong>20%</strong>(치명타 반영)를 주위 3칸 내 모든 엔티티에게 전파하고, <strong>본인에게 &lt;열화&gt; 1스택</strong>을 부여합니다. 3스택이 쌓인 후 공격 시 대상 위치에 <strong>5×5 범위 150% 광역 공격</strong>(치명타 반영)을 발동합니다. (사망·장착 해제 시 스택 초기화)<span class="hint-hover" tabindex="0">ⓘ 제외 대상<span class="hint-hover-pop"><strong>광역 공격 제외 엔티티</strong><br />• <strong>플레이어 · 길들인 펫</strong><br />• <strong>주민 · 상인</strong>: 주민, 떠돌이 상인<br />• <strong>가축 · 탑승물</strong>: 소, 무쉬룸, 돼지, 양, 닭, 말, 당나귀, 노새, 라마, 상인 라마, 낙타, 스트라이더<br />• <strong>야생 · 소형 동물</strong>: 고양이, 오실롯, 앵무새, 토끼, 여우, 판다, 거북, 돌고래, 아홀로틀, 개구리, 올챙이, 스니퍼, 아르마딜로, 알레이, 박쥐<br />• <strong>골렘 · 수중 생물</strong>: 철 골렘, 눈 골렘, 오징어, 발광 오징어, 대구, 연어, 열대어, 복어</span></span></p>
                     </div>
                   </div>
                 </div>
